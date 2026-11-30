@@ -1,0 +1,352 @@
+{
+ "s4_channel_fade": {
+  "strategy": "s4_channel_fade",
+  "signals": 206,
+  "taken": 206,
+  "skipped_cap": 0,
+  "skipped_coin_open": 0,
+  "skipped_min_notional": 0,
+  "skipped_stopped": 0,
+  "lives_used": 2,
+  "lives_burned": 1,
+  "total_final_net": 1.2904379367309091,
+  "win_rate": 0.5339805825242718,
+  "max_dd_pct": 56.485059804379134,
+  "liquidations": 0,
+  "capped_trades": 4,
+  "funded_trades": 24,
+  "total_fees_usd": 0.603579421732663,
+  "total_funding_usd": 0.0005431156456104514,
+  "total_gross_pnl_usd": 0.3942945835494278,
+  "lives": [
+   {
+    "life": 1,
+    "start": "2025-07-01",
+    "end": "2026-03-22",
+    "trades": 119,
+    "wins": 58,
+    "win_rate": 0.48739495798319327,
+    "end_equity": 0.4997341094402469,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 56.485059804379134,
+    "fees_usd": 0.32205456105526464,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": -0.17821132950448934,
+    "gross_final": 0.8217886704955106,
+    "liquidations": 0,
+    "capped_trades": 3
+   },
+   {
+    "life": 2,
+    "start": "2026-03-22",
+    "end": "2026-11-25",
+    "trades": 87,
+    "wins": 52,
+    "win_rate": 0.5977011494252874,
+    "end_equity": 1.2904379367309091,
+    "counted_final": 1.2904379367309091,
+    "burned": false,
+    "max_dd_pct": 13.93667333816088,
+    "fees_usd": 0.2815248606773984,
+    "funding_usd": 0.0005431156456104514,
+    "gross_pnl_usd": 0.5725059130539173,
+    "gross_final": 1.5725059130539174,
+    "liquidations": 0,
+    "capped_trades": 1
+   }
+  ],
+  "accounting_checks": [
+   {
+    "life": 1,
+    "identity_diff": 8.881784197001252e-16,
+    "ok": true
+   },
+   {
+    "life": 2,
+    "identity_diff": 6.661338147750939e-16,
+    "ok": true
+   }
+  ],
+  "counterfactual_threshold_00515": {
+   "total_final_net": 0.4997341094402469,
+   "lives_used": 1,
+   "lives_burned": 0,
+   "taken": 119
+  }
+ },
+ "s5_triple_sweep": {
+  "strategy": "s5_triple_sweep",
+  "signals": 9801,
+  "taken": 1969,
+  "skipped_cap": 7505,
+  "skipped_coin_open": 320,
+  "skipped_min_notional": 7,
+  "skipped_stopped": 0,
+  "lives_used": 2,
+  "lives_burned": 1,
+  "total_final_net": 2.103601223214212,
+  "win_rate": 0.45556119857795835,
+  "max_dd_pct": 80.73401534468395,
+  "liquidations": 0,
+  "capped_trades": 0,
+  "funded_trades": 304,
+  "total_fees_usd": 9.468786214622773,
+  "total_funding_usd": 0.0066900818042340835,
+  "total_gross_pnl_usd": 10.058858660157611,
+  "lives": [
+   {
+    "life": 1,
+    "start": "2025-07-01",
+    "end": "2025-09-09",
+    "trades": 274,
+    "wins": 111,
+    "win_rate": 0.4051094890510949,
+    "end_equity": 0.4797811405163924,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 67.32500945255553,
+    "fees_usd": 0.7532710999724721,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": 0.23305224048886575,
+    "gross_final": 1.2330522404888657,
+    "liquidations": 0,
+    "capped_trades": 0
+   },
+   {
+    "life": 2,
+    "start": "2025-09-09",
+    "end": "2026-11-25",
+    "trades": 1695,
+    "wins": 786,
+    "win_rate": 0.46371681415929206,
+    "end_equity": 2.103601223214212,
+    "counted_final": 2.103601223214212,
+    "burned": false,
+    "max_dd_pct": 80.73401534468395,
+    "fees_usd": 8.715515114650312,
+    "funding_usd": 0.006690081804234088,
+    "gross_pnl_usd": 9.82580641966873,
+    "gross_final": 10.82580641966873,
+    "liquidations": 0,
+    "capped_trades": 0
+   }
+  ],
+  "accounting_checks": [
+   {
+    "life": 1,
+    "identity_diff": -9.992007221626409e-16,
+    "ok": true
+   },
+   {
+    "life": 2,
+    "identity_diff": 1.3322676295501878e-15,
+    "ok": true
+   }
+  ],
+  "counterfactual_threshold_00515": {
+   "total_final_net": 0.4797811405163924,
+   "lives_used": 1,
+   "lives_burned": 0,
+   "taken": 274
+  }
+ },
+ "s6_mom24_fade": {
+  "strategy": "s6_mom24_fade",
+  "signals": 1921,
+  "taken": 453,
+  "skipped_cap": 468,
+  "skipped_coin_open": 0,
+  "skipped_min_notional": 38,
+  "skipped_stopped": 962,
+  "lives_used": 3,
+  "lives_burned": 3,
+  "total_final_net": 0.0,
+  "win_rate": 0.37527593818984545,
+  "max_dd_pct": 52.847043248374746,
+  "liquidations": 0,
+  "capped_trades": 0,
+  "funded_trades": 0,
+  "total_fees_usd": 1.0344880270733787,
+  "total_funding_usd": 0.0,
+  "total_gross_pnl_usd": -0.4943268276886858,
+  "lives": [
+   {
+    "life": 1,
+    "start": "2025-07-01",
+    "end": "2025-11-11",
+    "trades": 276,
+    "wins": 115,
+    "win_rate": 0.4166666666666667,
+    "end_equity": 0.48014791360197145,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 51.98520863980285,
+    "fees_usd": 0.619663129926273,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": 0.09981104352824496,
+    "gross_final": 1.0998110435282449,
+    "liquidations": 0,
+    "capped_trades": 0
+   },
+   {
+    "life": 2,
+    "start": "2025-11-11",
+    "end": "2026-01-16",
+    "trades": 129,
+    "wins": 46,
+    "win_rate": 0.35658914728682173,
+    "end_equity": 0.49800506781125303,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 52.847043248374746,
+    "fees_usd": 0.29879238338352754,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": -0.20320254880521849,
+    "gross_final": 0.7967974511947815,
+    "liquidations": 0,
+    "capped_trades": 0
+   },
+   {
+    "life": 3,
+    "start": "2026-01-16",
+    "end": "2026-02-01",
+    "trades": 48,
+    "wins": 9,
+    "win_rate": 0.1875,
+    "end_equity": 0.4930321638247092,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 50.69678361752907,
+    "fees_usd": 0.11603251376357812,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": -0.3909353224117122,
+    "gross_final": 0.6090646775882878,
+    "liquidations": 0,
+    "capped_trades": 0
+   }
+  ],
+  "accounting_checks": [
+   {
+    "life": 1,
+    "identity_diff": -3.885780586188048e-16,
+    "ok": true
+   },
+   {
+    "life": 2,
+    "identity_diff": -9.43689570931383e-16,
+    "ok": true
+   },
+   {
+    "life": 3,
+    "identity_diff": -3.885780586188048e-16,
+    "ok": true
+   }
+  ],
+  "counterfactual_threshold_00515": {
+   "total_final_net": 0.48014791360197145,
+   "lives_used": 1,
+   "lives_burned": 0,
+   "taken": 276
+  }
+ },
+ "s7_downside_rank": {
+  "strategy": "s7_downside_rank",
+  "signals": 1004,
+  "taken": 200,
+  "skipped_cap": 100,
+  "skipped_coin_open": 0,
+  "skipped_min_notional": 0,
+  "skipped_stopped": 704,
+  "lives_used": 3,
+  "lives_burned": 3,
+  "total_final_net": 0.0,
+  "win_rate": 0.37,
+  "max_dd_pct": 77.18668374571679,
+  "liquidations": 0,
+  "capped_trades": 0,
+  "funded_trades": 0,
+  "total_fees_usd": 0.6010313966033018,
+  "total_funding_usd": 0.0,
+  "total_gross_pnl_usd": -1.1072364630793616,
+  "lives": [
+   {
+    "life": 1,
+    "start": "2025-07-01",
+    "end": "2025-08-12",
+    "trades": 59,
+    "wins": 23,
+    "win_rate": 0.3898305084745763,
+    "end_equity": 0.4585519112827735,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 54.14480887172265,
+    "fees_usd": 0.13129382060632525,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": -0.41015426811090067,
+    "gross_final": 0.5898457318890993,
+    "liquidations": 0,
+    "capped_trades": 0
+   },
+   {
+    "life": 2,
+    "start": "2025-08-12",
+    "end": "2025-10-12",
+    "trades": 61,
+    "wins": 24,
+    "win_rate": 0.39344262295081966,
+    "end_equity": 0.4011437134465003,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 74.90867149099394,
+    "fees_usd": 0.177292624092822,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": -0.42156366246067667,
+    "gross_final": 0.5784363375393233,
+    "liquidations": 0,
+    "capped_trades": 0
+   },
+   {
+    "life": 3,
+    "start": "2025-10-12",
+    "end": "2025-11-20",
+    "trades": 80,
+    "wins": 27,
+    "win_rate": 0.3375,
+    "end_equity": 0.43203651558806255,
+    "counted_final": 0.0,
+    "burned": true,
+    "max_dd_pct": 77.18668374571679,
+    "fees_usd": 0.29244495190415465,
+    "funding_usd": 0.0,
+    "gross_pnl_usd": -0.27551853250778424,
+    "gross_final": 0.7244814674922158,
+    "liquidations": 0,
+    "capped_trades": 0
+   }
+  ],
+  "accounting_checks": [
+   {
+    "life": 1,
+    "identity_diff": -5.551115123125783e-16,
+    "ok": true
+   },
+   {
+    "life": 2,
+    "identity_diff": -9.43689570931383e-16,
+    "ok": true
+   },
+   {
+    "life": 3,
+    "identity_diff": 1.3322676295501878e-15,
+    "ok": true
+   }
+  ],
+  "counterfactual_threshold_00515": {
+   "total_final_net": 0.4585519112827735,
+   "lives_used": 1,
+   "lives_burned": 0,
+   "taken": 59
+  }
+ }
+}

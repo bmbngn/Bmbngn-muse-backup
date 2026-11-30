@@ -1,0 +1,447 @@
+{
+  "results": {
+    "V0_BASE": {
+      "variant": "V0_BASE",
+      "auc": 0.5159,
+      "ci95": [
+        0.4923,
+        0.5377
+      ],
+      "acc": 0.5004,
+      "majority_base": 0.5218,
+      "n_test_rows": 2340,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BNB": 0.514,
+        "BTC": 0.504,
+        "ETH": 0.52,
+        "LINK": 0.513,
+        "PEPE": 0.5,
+        "SOL": 0.527
+      },
+      "pos_rate": 0.4782,
+      "dsr": {
+        "strategy_days": 390,
+        "net_sharpe_ann": -0.958,
+        "net_mean_day_pct": -0.1279,
+        "dsr_N50": 0.0,
+        "dsr_N200": 0.0
+      }
+    },
+    "V1_BASE+FUND": {
+      "variant": "V1_BASE+FUND",
+      "auc": 0.5131,
+      "ci95": [
+        0.4902,
+        0.5372
+      ],
+      "acc": 0.512,
+      "majority_base": 0.5218,
+      "n_test_rows": 2340,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BNB": 0.535,
+        "BTC": 0.504,
+        "ETH": 0.507,
+        "LINK": 0.499,
+        "PEPE": 0.514,
+        "SOL": 0.504
+      },
+      "pos_rate": 0.4782
+    },
+    "V2_BASE+MKT": {
+      "variant": "V2_BASE+MKT",
+      "auc": 0.56,
+      "ci95": [
+        0.5343,
+        0.5791
+      ],
+      "acc": 0.5389,
+      "majority_base": 0.5231,
+      "n_test_rows": 2340,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BNB": 0.568,
+        "BTC": 0.537,
+        "ETH": 0.561,
+        "LINK": 0.57,
+        "PEPE": 0.545,
+        "SOL": 0.576
+      },
+      "pos_rate": 0.4769
+    },
+    "V3_BASE+FUND+MKT": {
+      "variant": "V3_BASE+FUND+MKT",
+      "auc": 0.5595,
+      "ci95": [
+        0.5414,
+        0.5825
+      ],
+      "acc": 0.5466,
+      "majority_base": 0.5231,
+      "n_test_rows": 2340,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BNB": 0.573,
+        "BTC": 0.539,
+        "ETH": 0.563,
+        "LINK": 0.558,
+        "PEPE": 0.553,
+        "SOL": 0.568
+      },
+      "pos_rate": 0.4769,
+      "dsr": {
+        "strategy_days": 390,
+        "net_sharpe_ann": 1.087,
+        "net_mean_day_pct": 0.1706,
+        "dsr_N50": 1.0,
+        "dsr_N200": 1.0
+      }
+    },
+    "V2b_BASE+MKT+PREM<=2026-09-10": {
+      "variant": "V2b",
+      "auc": 0.5188,
+      "ci95": [
+        0.4952,
+        0.5413
+      ],
+      "acc": 0.5029,
+      "majority_base": 0.529,
+      "n_test_rows": 2100,
+      "n_test_days": 350,
+      "per_coin_auc": {
+        "BNB": 0.54,
+        "BTC": 0.497,
+        "ETH": 0.498,
+        "LINK": 0.52,
+        "PEPE": 0.543,
+        "SOL": 0.512
+      },
+      "pos_rate": 0.471
+    },
+    "V0b_BASE<=2026-09-10": {
+      "variant": "V0b",
+      "auc": 0.5121,
+      "ci95": [
+        0.4854,
+        0.5377
+      ],
+      "acc": 0.4991,
+      "majority_base": 0.5286,
+      "n_test_rows": 2130,
+      "n_test_days": 354,
+      "per_coin_auc": {
+        "BNB": 0.511,
+        "BTC": 0.497,
+        "ETH": 0.5,
+        "LINK": 0.511,
+        "PEPE": 0.524,
+        "SOL": 0.514
+      },
+      "pos_rate": 0.4714
+    },
+    "V4a_BTCETH_BASE": {
+      "variant": "V4a_base",
+      "auc": 0.5306,
+      "ci95": [
+        0.4861,
+        0.5781
+      ],
+      "acc": 0.5205,
+      "majority_base": 0.5103,
+      "n_test_rows": 780,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BTC": 0.524,
+        "ETH": 0.535
+      },
+      "pos_rate": 0.4897
+    },
+    "V4b_BTCETH_BASE+ONCHAIN": {
+      "variant": "V4b_onchain",
+      "auc": 0.5313,
+      "ci95": [
+        0.4946,
+        0.5657
+      ],
+      "acc": 0.5205,
+      "majority_base": 0.5103,
+      "n_test_rows": 780,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BTC": 0.524,
+        "ETH": 0.536
+      },
+      "pos_rate": 0.4897
+    },
+    "V4c_BTC_BASE": {
+      "variant": "V4c_btc_base",
+      "auc": 0.4979,
+      "ci95": [
+        0.4437,
+        0.5594
+      ],
+      "acc": 0.4974,
+      "majority_base": 0.5231,
+      "n_test_rows": 390,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BTC": 0.498
+      },
+      "pos_rate": 0.4769
+    },
+    "V4d_BTC_BASE+ONCHAIN+BC": {
+      "variant": "V4d_btc_onchain_bc",
+      "auc": 0.5121,
+      "ci95": [
+        0.4473,
+        0.5685
+      ],
+      "acc": 0.5103,
+      "majority_base": 0.5231,
+      "n_test_rows": 390,
+      "n_test_days": 390,
+      "per_coin_auc": {
+        "BTC": 0.512
+      },
+      "pos_rate": 0.4769
+    },
+    "V5a_SHORT_BASE": {
+      "variant": "V5a_short_base",
+      "auc": 0.5123,
+      "ci95": [
+        0.3994,
+        0.6125
+      ],
+      "acc": 0.4907,
+      "majority_base": 0.5,
+      "n_test_rows": 108,
+      "n_test_days": 18,
+      "per_coin_auc": {},
+      "pos_rate": 0.5
+    },
+    "V5b_SHORT_BASE+OI+FUND": {
+      "variant": "V5b_short_oi",
+      "auc": 0.6024,
+      "ci95": [
+        0.5324,
+        0.6705
+      ],
+      "acc": 0.5741,
+      "majority_base": 0.5519,
+      "n_test_rows": 270,
+      "n_test_days": 45,
+      "per_coin_auc": {},
+      "pos_rate": 0.4481
+    }
+  },
+  "singles": [
+    {
+      "feature": "fund_mean",
+      "logreg_auc": 0.4741,
+      "ci95": [
+        0.4498,
+        0.4972
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "fund_z30",
+      "logreg_auc": 0.4659,
+      "ci95": [
+        0.4428,
+        0.4922
+      ],
+      "n": 2340
+    },
+    {
+      "feature": "fund_chg1",
+      "logreg_auc": 0.4676,
+      "ci95": [
+        0.4466,
+        0.4903
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "fng_lag1",
+      "logreg_auc": 0.4933,
+      "ci95": [
+        0.4688,
+        0.5138
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "fng_chg1_lag1",
+      "logreg_auc": 0.4901,
+      "ci95": [
+        0.4693,
+        0.514
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "fng_chg7_lag1",
+      "logreg_auc": 0.4691,
+      "ci95": [
+        0.4486,
+        0.4921
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "stable_chg1_lag1",
+      "logreg_auc": 0.4656,
+      "ci95": [
+        0.4456,
+        0.4881
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "stable_chg7_lag1",
+      "logreg_auc": 0.4903,
+      "ci95": [
+        0.4661,
+        0.5129
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "cot_hf",
+      "logreg_auc": 0.4827,
+      "ci95": [
+        0.459,
+        0.503
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "cot_inst",
+      "logreg_auc": 0.4733,
+      "ci95": [
+        0.4528,
+        0.495
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "cot_oi_chg",
+      "logreg_auc": 0.5142,
+      "ci95": [
+        0.4913,
+        0.5324
+      ],
+      "n": 2430
+    },
+    {
+      "feature": "prem_btc",
+      "logreg_auc": 0.4817,
+      "ci95": [
+        0.4575,
+        0.5041
+      ],
+      "n": 2190
+    },
+    {
+      "feature": "prem_btc_chg1",
+      "logreg_auc": 0.4673,
+      "ci95": [
+        0.4466,
+        0.4934
+      ],
+      "n": 2190
+    },
+    {
+      "feature": "adr_chg1_lag1",
+      "logreg_auc": 0.4999,
+      "ci95": [
+        0.4652,
+        0.5355
+      ],
+      "n": 810
+    },
+    {
+      "feature": "adr_chg7_lag1",
+      "logreg_auc": 0.5139,
+      "ci95": [
+        0.4799,
+        0.5541
+      ],
+      "n": 800
+    },
+    {
+      "feature": "tx_chg1_lag1",
+      "logreg_auc": 0.4865,
+      "ci95": [
+        0.4458,
+        0.5228
+      ],
+      "n": 810
+    },
+    {
+      "feature": "CapMVRVCur_lag1",
+      "logreg_auc": 0.4802,
+      "ci95": [
+        0.4448,
+        0.5197
+      ],
+      "n": 810
+    },
+    {
+      "feature": "mvrv_chg1_lag1",
+      "logreg_auc": 0.4689,
+      "ci95": [
+        0.4316,
+        0.5039
+      ],
+      "n": 810
+    },
+    {
+      "feature": "netflow_usd_lag1",
+      "logreg_auc": 0.4905,
+      "ci95": [
+        0.454,
+        0.5349
+      ],
+      "n": 810
+    },
+    {
+      "feature": "splyex_chg7_lag1",
+      "logreg_auc": 0.4935,
+      "ci95": [
+        0.4581,
+        0.5273
+      ],
+      "n": 800
+    },
+    {
+      "feature": "oi_chg1",
+      "logreg_auc": 0.6266,
+      "ci95": [
+        0.553,
+        0.6899
+      ],
+      "n": 270
+    },
+    {
+      "feature": "oi_chg7",
+      "logreg_auc": 0.5904,
+      "ci95": [
+        0.5259,
+        0.6599
+      ],
+      "n": 270
+    },
+    {
+      "feature": "okx_fund",
+      "logreg_auc": 0.4676,
+      "ci95": [
+        0.3945,
+        0.5439
+      ],
+      "n": 270
+    }
+  ]
+}

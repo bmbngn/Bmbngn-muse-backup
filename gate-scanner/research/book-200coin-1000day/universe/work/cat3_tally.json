@@ -1,0 +1,898 @@
+{
+ "snapshots": [
+  [
+   "2024-10-23",
+   "LunarCrush Galaxy",
+   [
+    "BIFI",
+    "AAVE",
+    "TAO",
+    "BTC",
+    "SOL",
+    "ETH",
+    "REI",
+    "BNX",
+    "MLN",
+    "LTC"
+   ]
+  ],
+  [
+   "2024-11-02",
+   "LunarCrush Galaxy",
+   [
+    "BTC",
+    "GNO",
+    "SOL",
+    "ETH",
+    "YFI",
+    "TAO",
+    "BNB",
+    "DXD",
+    "XIN",
+    "YFII"
+   ]
+  ],
+  [
+   "2024-11-16",
+   "LunarCrush Galaxy (coinstats)",
+   [
+    "SQT",
+    "DPI",
+    "DXD",
+    "XMR",
+    "AAVE",
+    "ETH",
+    "BTC",
+    "TAO",
+    "LUNA",
+    "KOMA"
+   ]
+  ],
+  [
+   "2024-11-16",
+   "LunarCrush Galaxy (ainvest)",
+   [
+    "CQT",
+    "LTC",
+    "SOL",
+    "ETH",
+    "BNB",
+    "AAVE",
+    "YFI",
+    "BIFI",
+    "TAO",
+    "XMR"
+   ]
+  ],
+  [
+   "2025-01-early",
+   "LunarCrush daily mentions top10",
+   [
+    "BTC",
+    "SOL",
+    "ETH",
+    "DOGE",
+    "XRP",
+    "PEPE",
+    "SUI",
+    "ADA",
+    "LINK",
+    "UFD"
+   ]
+  ],
+  [
+   "2025-02-25",
+   "Santiment top6",
+   [
+    "BTC",
+    "RAY",
+    "FRAX",
+    "ETH",
+    "FXS",
+    "KENDU"
+   ]
+  ],
+  [
+   "2025-03-19",
+   "LunarCrush Galaxy",
+   [
+    "BBL",
+    "GRAIL",
+    "SKY",
+    "BMT",
+    "INSP",
+    "XMR",
+    "VEXT",
+    "FRIEND",
+    "SOL",
+    "ETH"
+   ]
+  ],
+  [
+   "2025-04-16",
+   "LunarCrush Galaxy",
+   [
+    "AERGO",
+    "ETH",
+    "JUP",
+    "BTC",
+    "YFI",
+    "AAVE",
+    "BNB",
+    "XMR",
+    "SKY",
+    "QUICK"
+   ]
+  ],
+  [
+   "2025-06-20",
+   "Santiment top6",
+   [
+    "TRX",
+    "USDT",
+    "DOGE",
+    "BTC",
+    "NEXO",
+    "DOT"
+   ]
+  ],
+  [
+   "2025-06-27",
+   "LunarCrush Galaxy",
+   [
+    "TAO",
+    "VOXEL",
+    "SYLO",
+    "GEL",
+    "ALEPH",
+    "PERP",
+    "SPK",
+    "LUMIA",
+    "KLV",
+    "GTAI"
+   ]
+  ],
+  [
+   "2025-06-28",
+   "LunarCrush AltRank",
+   [
+    "PENGU",
+    "W",
+    "MYX",
+    "POPCAT",
+    "QNT",
+    "BID",
+    "JTO",
+    "LMT",
+    "AGT",
+    "RSR"
+   ]
+  ],
+  [
+   "2025-08",
+   "Santiment top6",
+   [
+    "SOL",
+    "ETH",
+    "XLM",
+    "TRX",
+    "VINE",
+    "OMNI"
+   ]
+  ],
+  [
+   "2025-10-08",
+   "LunarCrush Galaxy",
+   [
+    "QUICK",
+    "XVS",
+    "CAMP",
+    "FORM",
+    "IO",
+    "BSW",
+    "BMT",
+    "BERA",
+    "KERNEL",
+    "SAGA"
+   ]
+  ],
+  [
+   "2025-12-02",
+   "Santiment top6",
+   [
+    "BTC",
+    "MSTR",
+    "USDT",
+    "DENT",
+    "LINK",
+    "DOT"
+   ]
+  ],
+  [
+   "2026-03",
+   "Santiment top6",
+   [
+    "BTC",
+    "AAVE",
+    "UNI",
+    "GME",
+    "VVV",
+    "USDT"
+   ]
+  ],
+  [
+   "2026-10-29",
+   "Santiment top6",
+   [
+    "NEXO",
+    "GME",
+    "CLANKER",
+    "USDT",
+    "USDC",
+    "SOL"
+   ]
+  ],
+  [
+   "2026-11-10",
+   "Santiment top3+jumps",
+   [
+    "BTC",
+    "ETH",
+    "AVAX",
+    "EPIC",
+    "NEAR",
+    "BP"
+   ]
+  ],
+  [
+   "2026-11-17",
+   "Santiment top3+jumps",
+   [
+    "BTC",
+    "SOL",
+    "ANT",
+    "BP",
+    "OPUS",
+    "FOX"
+   ]
+  ],
+  [
+   "2026-11-19",
+   "Santiment top3+jumps",
+   [
+    "BTC",
+    "LINK",
+    "USDC",
+    "VVV",
+    "ATT",
+    "FORT"
+   ]
+  ],
+  [
+   "2026-11-24",
+   "Santiment top3+jumps",
+   [
+    "AAVE",
+    "BTC",
+    "USDT",
+    "ANSEM",
+    "VAL",
+    "SWARMS"
+   ]
+  ],
+  [
+   "2026-11",
+   "Mudrex Nov-2026 top10",
+   [
+    "HYPE",
+    "NEAR",
+    "BEAMX",
+    "ESPORTS",
+    "JST",
+    "ARIA",
+    "HAEDAL",
+    "TA",
+    "LYN",
+    "BIRB"
+   ]
+  ],
+  [
+   "2025-11-02",
+   "LunarCrush Galaxy",
+   [
+    "VIRTUAL",
+    "ZEN",
+    "DASH",
+    "THOR",
+    "AIXBT",
+    "XVG",
+    "ZPAY",
+    "HIVE",
+    "ZK",
+    "BAND"
+   ]
+  ],
+  [
+   "2025-11-09",
+   "LunarCrush Galaxy",
+   [
+    "AERGO",
+    "DFG",
+    "JUP",
+    "BTC",
+    "YFI",
+    "AAVE",
+    "DPI",
+    "BNB",
+    "XMR",
+    "SKY"
+   ]
+  ],
+  [
+   "2025-12-09",
+   "LunarCrush Galaxy (KuCoin)",
+   [
+    "MAGIC",
+    "VELVET",
+    "PAAL",
+    "PLUME",
+    "RDNT",
+    "ZEUS",
+    "RIVER",
+    "DASH",
+    "BARD",
+    "ASTER"
+   ]
+  ],
+  [
+   "2026-03-16",
+   "LunarCrush Galaxy (KuCoin)",
+   [
+    "DIA",
+    "BOSON",
+    "REZ",
+    "EIGEN",
+    "PENGU",
+    "BOBA",
+    "SOL",
+    "CAKE",
+    "SUPRA",
+    "WLD"
+   ]
+  ]
+ ],
+ "scores": {
+  "BIFI": [
+   13,
+   2
+  ],
+  "AAVE": [
+   49,
+   7
+  ],
+  "TAO": [
+   28,
+   5
+  ],
+  "BTC": [
+   121,
+   14
+  ],
+  "SOL": [
+   61,
+   9
+  ],
+  "ETH": [
+   67,
+   10
+  ],
+  "REI": [
+   4,
+   1
+  ],
+  "BNX": [
+   3,
+   1
+  ],
+  "MLN": [
+   2,
+   1
+  ],
+  "LTC": [
+   10,
+   2
+  ],
+  "GNO": [
+   9,
+   1
+  ],
+  "YFI": [
+   22,
+   4
+  ],
+  "BNB": [
+   17,
+   4
+  ],
+  "DXD": [
+   11,
+   2
+  ],
+  "XIN": [
+   2,
+   1
+  ],
+  "YFII": [
+   1,
+   1
+  ],
+  "SQT": [
+   10,
+   1
+  ],
+  "DPI": [
+   13,
+   2
+  ],
+  "XMR": [
+   18,
+   5
+  ],
+  "LUNA": [
+   2,
+   1
+  ],
+  "KOMA": [
+   1,
+   1
+  ],
+  "CQT": [
+   10,
+   1
+  ],
+  "DOGE": [
+   15,
+   2
+  ],
+  "XRP": [
+   6,
+   1
+  ],
+  "PEPE": [
+   5,
+   1
+  ],
+  "SUI": [
+   4,
+   1
+  ],
+  "ADA": [
+   3,
+   1
+  ],
+  "LINK": [
+   17,
+   3
+  ],
+  "UFD": [
+   1,
+   1
+  ],
+  "RAY": [
+   9,
+   1
+  ],
+  "FRAX": [
+   8,
+   1
+  ],
+  "FXS": [
+   6,
+   1
+  ],
+  "KENDU": [
+   5,
+   1
+  ],
+  "BBL": [
+   10,
+   1
+  ],
+  "GRAIL": [
+   9,
+   1
+  ],
+  "SKY": [
+   11,
+   3
+  ],
+  "BMT": [
+   11,
+   2
+  ],
+  "INSP": [
+   6,
+   1
+  ],
+  "VEXT": [
+   4,
+   1
+  ],
+  "FRIEND": [
+   3,
+   1
+  ],
+  "AERGO": [
+   20,
+   2
+  ],
+  "JUP": [
+   16,
+   2
+  ],
+  "QUICK": [
+   11,
+   2
+  ],
+  "TRX": [
+   17,
+   2
+  ],
+  "USDT": [
+   37,
+   5
+  ],
+  "NEXO": [
+   16,
+   2
+  ],
+  "DOT": [
+   10,
+   2
+  ],
+  "VOXEL": [
+   9,
+   1
+  ],
+  "SYLO": [
+   8,
+   1
+  ],
+  "GEL": [
+   7,
+   1
+  ],
+  "ALEPH": [
+   6,
+   1
+  ],
+  "PERP": [
+   5,
+   1
+  ],
+  "SPK": [
+   4,
+   1
+  ],
+  "LUMIA": [
+   3,
+   1
+  ],
+  "KLV": [
+   2,
+   1
+  ],
+  "GTAI": [
+   1,
+   1
+  ],
+  "PENGU": [
+   16,
+   2
+  ],
+  "W": [
+   9,
+   1
+  ],
+  "MYX": [
+   8,
+   1
+  ],
+  "POPCAT": [
+   7,
+   1
+  ],
+  "QNT": [
+   6,
+   1
+  ],
+  "BID": [
+   5,
+   1
+  ],
+  "JTO": [
+   4,
+   1
+  ],
+  "LMT": [
+   3,
+   1
+  ],
+  "AGT": [
+   2,
+   1
+  ],
+  "RSR": [
+   1,
+   1
+  ],
+  "XLM": [
+   8,
+   1
+  ],
+  "VINE": [
+   6,
+   1
+  ],
+  "OMNI": [
+   5,
+   1
+  ],
+  "XVS": [
+   9,
+   1
+  ],
+  "CAMP": [
+   8,
+   1
+  ],
+  "FORM": [
+   7,
+   1
+  ],
+  "IO": [
+   6,
+   1
+  ],
+  "BSW": [
+   5,
+   1
+  ],
+  "BERA": [
+   3,
+   1
+  ],
+  "KERNEL": [
+   2,
+   1
+  ],
+  "SAGA": [
+   1,
+   1
+  ],
+  "MSTR": [
+   9,
+   1
+  ],
+  "DENT": [
+   7,
+   1
+  ],
+  "UNI": [
+   8,
+   1
+  ],
+  "GME": [
+   16,
+   2
+  ],
+  "VVV": [
+   13,
+   2
+  ],
+  "CLANKER": [
+   8,
+   1
+  ],
+  "USDC": [
+   14,
+   2
+  ],
+  "AVAX": [
+   8,
+   1
+  ],
+  "EPIC": [
+   7,
+   1
+  ],
+  "NEAR": [
+   15,
+   2
+  ],
+  "BP": [
+   12,
+   2
+  ],
+  "ANT": [
+   8,
+   1
+  ],
+  "OPUS": [
+   6,
+   1
+  ],
+  "FOX": [
+   5,
+   1
+  ],
+  "ATT": [
+   6,
+   1
+  ],
+  "FORT": [
+   5,
+   1
+  ],
+  "ANSEM": [
+   7,
+   1
+  ],
+  "VAL": [
+   6,
+   1
+  ],
+  "SWARMS": [
+   5,
+   1
+  ],
+  "HYPE": [
+   10,
+   1
+  ],
+  "BEAMX": [
+   8,
+   1
+  ],
+  "ESPORTS": [
+   7,
+   1
+  ],
+  "JST": [
+   6,
+   1
+  ],
+  "ARIA": [
+   5,
+   1
+  ],
+  "HAEDAL": [
+   4,
+   1
+  ],
+  "TA": [
+   3,
+   1
+  ],
+  "LYN": [
+   2,
+   1
+  ],
+  "BIRB": [
+   1,
+   1
+  ],
+  "VIRTUAL": [
+   10,
+   1
+  ],
+  "ZEN": [
+   9,
+   1
+  ],
+  "DASH": [
+   11,
+   2
+  ],
+  "THOR": [
+   7,
+   1
+  ],
+  "AIXBT": [
+   6,
+   1
+  ],
+  "XVG": [
+   5,
+   1
+  ],
+  "ZPAY": [
+   4,
+   1
+  ],
+  "HIVE": [
+   3,
+   1
+  ],
+  "ZK": [
+   2,
+   1
+  ],
+  "BAND": [
+   1,
+   1
+  ],
+  "DFG": [
+   9,
+   1
+  ],
+  "MAGIC": [
+   10,
+   1
+  ],
+  "VELVET": [
+   9,
+   1
+  ],
+  "PAAL": [
+   8,
+   1
+  ],
+  "PLUME": [
+   7,
+   1
+  ],
+  "RDNT": [
+   6,
+   1
+  ],
+  "ZEUS": [
+   5,
+   1
+  ],
+  "RIVER": [
+   4,
+   1
+  ],
+  "BARD": [
+   2,
+   1
+  ],
+  "ASTER": [
+   1,
+   1
+  ],
+  "DIA": [
+   10,
+   1
+  ],
+  "BOSON": [
+   9,
+   1
+  ],
+  "REZ": [
+   8,
+   1
+  ],
+  "EIGEN": [
+   7,
+   1
+  ],
+  "BOBA": [
+   5,
+   1
+  ],
+  "CAKE": [
+   3,
+   1
+  ],
+  "SUPRA": [
+   2,
+   1
+  ],
+  "WLD": [
+   1,
+   1
+  ]
+ }
+}

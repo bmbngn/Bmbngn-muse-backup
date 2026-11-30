@@ -1,0 +1,120 @@
+
+######## 15m ########
+coins=200 bars_pooled=19238354 min=96146 max=96192
+base P(up) 4bar=0.4926 (n=19237554)  1bar=0.4947 (n=19238154)
+book base P(up) 4bar=0.4906  1bar=0.4934
+mismatches=11673110 litgap=1378869 time_gaps={}
+rate-bearing 4-bar cells (n>=100, non-NEUT): 92 of 95
+cells >= +5pp 4-bar: 3 ; >= +5pp 1-bar: 4
+
+-- TOP 10 by (pos4 - base) --
+S04  Bearish Three-Line Strike              CONT-BEAR n=    234 pos4=0.6093 diff=+10.19pp pos1=0.5397 diff1=+3.44pp z=+3.0 split={'first70': 0.6158940397350994, 'last30': 0.59375}
+C26  Bearish Side-by-Side White Lines       CONT-BEAR n=    158 pos4=0.6065 diff=+9.91pp pos1=0.5685 diff1=+6.32pp z=+2.5 split={'first70': 0.5981308411214953, 'last30': 0.625}
+C05  Three Stars in the South               BULL      n=   5820 pos4=0.5431 diff=+5.05pp pos1=0.5797 diff1=+8.50pp z=+7.6 split={'first70': 0.5492851768246803, 'last30': 0.5285126396237507}
+C32  Three Identical Crows                  BEAR      n=    152 pos4=0.5556 diff=+4.82pp pos1=0.5118 diff1=+0.65pp z=+1.2 split=None
+A16  Deliberation (Stalled)                 BEAR      n=  33090 pos4=0.5513 diff=+4.39pp pos1=0.5283 diff1=+2.30pp z=+15.7 split=None
+A11  Homing Pigeon                          BULL      n=  15391 pos4=0.5295 diff=+3.69pp pos1=0.5244 diff1=+2.97pp z=+9.0 split=None
+C06  Three Stars in the North               BEAR      n=   5564 pos4=0.5442 diff=+3.68pp pos1=0.5603 diff1=+5.50pp z=+5.4 split=None
+C15  Matching Low                           BULL      n= 150451 pos4=0.5281 diff=+3.55pp pos1=0.5340 diff1=+3.93pp z=+26.5 split=None
+C16  Matching High                          BEAR      n= 146389 pos4=0.5409 diff=+3.35pp pos1=0.5436 diff1=+3.83pp z=+24.7 split=None
+B19  Three-Line Strike (bullish)            CONT-BULL n=    354 pos4=0.5260 diff=+3.34pp pos1=0.5647 diff1=+7.00pp z=+1.2 split=None
+
+-- BOTTOM 5 --
+B09  Bullish Abandoned Baby                 BULL      n=    541 pos4=0.4137 diff=-7.90pp pos1=0.4368 diff1=-5.79pp
+A20  Falling Window                         CONT-BEAR n= 598542 pos4=0.4525 diff=-5.48pp pos1=0.4398 diff1=-6.55pp
+C27  Two Black Gapping Candles              CONT-BEAR n= 207225 pos4=0.4548 diff=-5.26pp pos1=0.4491 diff1=-5.62pp
+A04  White Marubozu                         BULL      n= 866209 pos4=0.4432 diff=-4.94pp pos1=0.4115 diff1=-8.32pp
+A05  Black Marubozu                         BEAR      n= 897753 pos4=0.4593 diff=-4.81pp pos1=0.4207 diff1=-8.46pp
+
+-- NEUT (P(up)/P(down) 4-bar) --
+A01  Doji (standard)                n=2383371 P(up)=0.4923 P(down)=0.5077 base_up=0.4926
+A03  Spinning Top                   n=4564662 P(up)=0.4915 P(down)=0.5085 base_up=0.4926
+C11  Long-Legged Doji               n= 535567 P(up)=0.4920 P(down)=0.5080 base_up=0.4926
+C12  Rickshaw Man                   n= 594159 P(up)=0.4918 P(down)=0.5082 base_up=0.4926
+C29  High-Wave Candle               n=2068716 P(up)=0.4925 P(down)=0.5075 base_up=0.4926
+
+-- >= +5pp cells, detail (split + per-coin n) --
+S04 Bearish Three-Line Strike n=234 pos4=0.6093 diff=+10.19pp split={'first70': 0.6158940397350994, 'last30': 0.59375} per-coin n BTC/ETH/BNB={'BTC': 1, 'ETH': 0, 'BNB': 0} top=BNT n=7
+C26 Bearish Side-by-Side White Lines n=158 pos4=0.6065 diff=+9.91pp split={'first70': 0.5981308411214953, 'last30': 0.625} per-coin n BTC/ETH/BNB={'BTC': 0, 'ETH': 0, 'BNB': 0} top=GNO n=8
+C05 Three Stars in the South n=5820 pos4=0.5431 diff=+5.05pp split={'first70': 0.5492851768246803, 'last30': 0.5285126396237507} per-coin n BTC/ETH/BNB={'BTC': 42, 'ETH': 56, 'BNB': 49} top=SUI n=59
+
+-- COMPARISON vs book, same cells (book 200-coin incl. partials) --
+Book top cells on this TF (from ranked-patterns.json + book results):
+S04  Bearish Three-Line Strike          book n=    156 pos=0.5800 diff=+7.06pp | FW n=    234 pos=0.6093 diff=+10.19pp
+C26  Bearish Side-by-Side White Lines   book n=    102 pos=0.5800 diff=+7.06pp | FW n=    158 pos=0.6065 diff=+9.91pp
+C05  Three Stars in the South           book n=   5330 pos=0.5435 diff=+5.29pp | FW n=   5820 pos=0.5431 diff=+5.05pp
+B15  Concealing Baby Swallow            book n=   1522 pos=0.5274 diff=+3.68pp | FW n=   1983 pos=0.5195 diff=+2.69pp
+A16  Deliberation (Stalled)             book n=  28908 pos=0.5461 diff=+3.67pp | FW n=  33090 pos=0.5513 diff=+4.39pp
+A11  Homing Pigeon                      book n=  10007 pos=0.5246 diff=+3.40pp | FW n=  15391 pos=0.5295 diff=+3.69pp
+C15  Matching Low                       book n= 121152 pos=0.5214 diff=+3.08pp | FW n= 150451 pos=0.5281 diff=+3.55pp
+C16  Matching High                      book n= 114382 pos=0.5394 diff=+3.00pp | FW n= 146389 pos=0.5409 diff=+3.35pp
+
+Book >=+5pp cells on this TF — survive on full-window coins only?
+S04  Bearish Three-Line Strike          book diff=+7.06pp n=156 | FW diff=+10.19pp n=234 -> SURVIVES (>=+5pp)
+C26  Bearish Side-by-Side White Lines   book diff=+7.06pp n=102 | FW diff=+9.91pp n=158 -> SURVIVES (>=+5pp)
+C05  Three Stars in the South           book diff=+5.29pp n=5330 | FW diff=+5.05pp n=5820 -> SURVIVES (>=+5pp)
+
+FW >=+5pp cells that were below +5pp in the book (new clearers):
+S04  Bearish Three-Line Strike          FW diff=+10.19pp n=234 | book diff=+7.06pp
+C05  Three Stars in the South           FW diff=+5.05pp n=5820 | book diff=+5.29pp
+C26  Bearish Side-by-Side White Lines   FW diff=+9.91pp n=158 | book diff=+7.06pp
+
+######## 1h ########
+coins=200 bars_pooled=4809589 min=24037 max=24048
+base P(up) 4bar=0.4895 (n=4808789)  1bar=0.4938 (n=4809389)
+book base P(up) 4bar=0.4865  1bar=0.4913
+mismatches=2907378 litgap=115330 time_gaps={}
+rate-bearing 4-bar cells (n>=100, non-NEUT): 84 of 95
+cells >= +5pp 4-bar: 2 ; >= +5pp 1-bar: 1
+
+-- TOP 10 by (pos4 - base) --
+B21  Meeting Lines                          BULL      n=    144 pos4=0.5798 diff=+9.03pp pos1=0.4667 diff1=-2.71pp z=+2.0 split={'first70': 0.5862068965517241, 'last30': 0.5625}
+C28  Bearish Meeting Lines                  BEAR      n=    166 pos4=0.5725 diff=+6.20pp pos1=0.5462 diff1=+4.00pp z=+1.5 split={'first70': 0.5979381443298969, 'last30': 0.5121951219512195}
+C06  Three Stars in the North               BEAR      n=   2233 pos4=0.5533 diff=+4.28pp pos1=0.5289 diff1=+2.27pp z=+4.0 split=None
+C05  Three Stars in the South               BULL      n=   2562 pos4=0.5301 diff=+4.06pp pos1=0.5277 diff1=+3.39pp z=+4.1 split=None
+B15  Concealing Baby Swallow                BULL      n=    446 pos4=0.5237 diff=+3.42pp pos1=0.5553 diff1=+6.15pp z=+1.4 split=None
+A16  Deliberation (Stalled)                 BEAR      n=  10569 pos4=0.5359 diff=+2.55pp pos1=0.5484 diff1=+4.21pp z=+5.2 split=None
+C15  Matching Low                           BULL      n=  35084 pos4=0.5129 diff=+2.34pp pos1=0.5186 diff1=+2.48pp z=+8.6 split=None
+B07  Inverted Hammer                        BULL      n= 133379 pos4=0.5129 diff=+2.34pp pos1=0.5292 diff1=+3.55pp z=+16.8 split=None
+A18  Stick Sandwich                         BULL      n=  34609 pos4=0.5112 diff=+2.17pp pos1=0.5111 diff1=+1.73pp z=+8.0 split=None
+S05  Hanging Man                            BEAR      n= 125111 pos4=0.5321 diff=+2.16pp pos1=0.5417 diff1=+3.55pp z=+15.0 split=None
+
+-- BOTTOM 5 --
+C13  Dumpling Top                           BEAR      n=   1260 pos4=0.4381 diff=-7.24pp pos1=0.5432 diff1=+3.70pp
+C14  Frypan Bottom                          BULL      n=   1263 pos4=0.4402 diff=-4.93pp pos1=0.4795 diff1=-1.43pp
+A20  Falling Window                         CONT-BEAR n= 164093 pos4=0.4668 diff=-4.37pp pos1=0.4378 diff1=-6.84pp
+A04  White Marubozu                         BULL      n=  73245 pos4=0.4459 diff=-4.36pp pos1=0.4097 diff1=-8.41pp
+A19  Rising Window                          CONT-BULL n= 149262 pos4=0.4490 diff=-4.05pp pos1=0.4419 diff1=-5.19pp
+
+-- NEUT (P(up)/P(down) 4-bar) --
+A01  Doji (standard)                n= 556075 P(up)=0.4886 P(down)=0.5114 base_up=0.4895
+A03  Spinning Top                   n=1156991 P(up)=0.4874 P(down)=0.5126 base_up=0.4895
+C11  Long-Legged Doji               n= 129089 P(up)=0.4867 P(down)=0.5133 base_up=0.4895
+C12  Rickshaw Man                   n= 153500 P(up)=0.4860 P(down)=0.5140 base_up=0.4895
+C29  High-Wave Candle               n= 631369 P(up)=0.4879 P(down)=0.5121 base_up=0.4895
+
+-- >= +5pp cells, detail (split + per-coin n) --
+B21 Meeting Lines n=144 pos4=0.5798 diff=+9.03pp split={'first70': 0.5862068965517241, 'last30': 0.5625} per-coin n BTC/ETH/BNB={'BTC': 0, 'ETH': 2, 'BNB': 0} top=BTTC n=19
+C28 Bearish Meeting Lines n=166 pos4=0.5725 diff=+6.20pp split={'first70': 0.5979381443298969, 'last30': 0.5121951219512195} per-coin n BTC/ETH/BNB={'BTC': 0, 'ETH': 0, 'BNB': 0} top=BTTC n=16
+
+-- COMPARISON vs book, same cells (book 200-coin incl. partials) --
+Book top cells on this TF (from ranked-patterns.json + book results):
+B06  Three White Soldiers               book n=    231 pos=0.5330 diff=+4.66pp | FW n=    316 pos=0.4967 diff=+0.72pp
+C05  Three Stars in the South           book n=   2238 pos=0.5238 diff=+3.73pp | FW n=   2562 pos=0.5301 diff=+4.06pp
+C06  Three Stars in the North           book n=   1922 pos=0.5469 diff=+3.34pp | FW n=   2233 pos=0.5533 diff=+4.28pp
+A11  Homing Pigeon                      book n=   1258 pos=0.5155 diff=+2.90pp | FW n=   2051 pos=0.5087 diff=+1.92pp
+C04  Unique Three River Bottom          book n=   6751 pos=0.5092 diff=+2.27pp | FW n=   7725 pos=0.5040 diff=+1.44pp
+C15  Matching Low                       book n=  29047 pos=0.5079 diff=+2.15pp | FW n=  35084 pos=0.5129 diff=+2.34pp
+B07  Inverted Hammer                    book n= 109504 pos=0.5078 diff=+2.13pp | FW n= 133379 pos=0.5129 diff=+2.34pp
+A18  Stick Sandwich                     book n=  29482 pos=0.5073 diff=+2.08pp | FW n=  34609 pos=0.5112 diff=+2.17pp
+
+Book >=+5pp cells on this TF — survive on full-window coins only?
+
+FW >=+5pp cells that were below +5pp in the book (new clearers):
+B21  Meeting Lines                      FW diff=+9.03pp n=144 | book diff=+nanpp
+C28  Bearish Meeting Lines              FW diff=+6.20pp n=166 | book diff=+nanpp
+
+######## SCHEMA AUDIT ########
+15m: schema OK — 100 patterns, book keys + 'universe', per-coin BTC/ETH/BNB counts present, small-n counts present
+1h: schema OK — 100 patterns, book keys + 'universe', per-coin BTC/ETH/BNB counts present, small-n counts present
+AUDIT PASSED

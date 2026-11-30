@@ -1,0 +1,425 @@
+{
+ "T1_4h_20d": {
+  "n": 1673,
+  "up_rate": 0.4812,
+  "ci95": [
+   0.4572,
+   0.5051
+  ],
+  "mean_ret_pct": 0.612,
+  "mean_ret_net_fee_pct": 0.462,
+  "halfA_n": 1168,
+  "halfA_up": 0.4829,
+  "halfB_n": 505,
+  "halfB_up": 0.4772,
+  "base_up_rate": 0.4755,
+  "base_n": 114588,
+  "z_vs_base": 0.46
+ },
+ "T1_1h_7d": {
+  "n": 6010,
+  "up_rate": 0.4671,
+  "ci95": [
+   0.4544,
+   0.4797
+  ],
+  "mean_ret_pct": 0.261,
+  "mean_ret_net_fee_pct": 0.111,
+  "halfA_n": 4346,
+  "halfA_up": 0.457,
+  "halfB_n": 1664,
+  "halfB_up": 0.4934,
+  "base_up_rate": 0.4773,
+  "base_n": 465840,
+  "z_vs_base": -1.57
+ },
+ "T1b_tight": {
+  "n": 973,
+  "up_rate": 0.446,
+  "ci95": [
+   0.4148,
+   0.4773
+  ],
+  "mean_ret_pct": -0.036,
+  "mean_ret_net_fee_pct": -0.186,
+  "halfA_n": 757,
+  "halfA_up": 0.4597,
+  "halfB_n": 216,
+  "halfB_up": 0.3981,
+  "z_vs_wide": -1.58
+ },
+ "T1b_wide": {
+  "n": 1522,
+  "up_rate": 0.4783,
+  "ci95": [
+   0.4532,
+   0.5034
+  ],
+  "mean_ret_pct": 0.656,
+  "mean_ret_net_fee_pct": 0.506,
+  "halfA_n": 978,
+  "halfA_up": 0.4714,
+  "halfB_n": 544,
+  "halfB_up": 0.4908
+ },
+ "T1c_sepa": {
+  "n": 54,
+  "up_rate": 0.5185,
+  "ci95": [
+   0.3852,
+   0.6518
+  ],
+  "mean_ret_pct": 4.436,
+  "mean_ret_net_fee_pct": 4.286,
+  "halfA_n": 40,
+  "halfA_up": 0.5,
+  "halfB_n": 14,
+  "halfB_up": 0.5714
+ },
+ "T1c_far": {
+  "n": 696,
+  "up_rate": 0.4626,
+  "ci95": [
+   0.4256,
+   0.4997
+  ],
+  "mean_ret_pct": 0.563,
+  "mean_ret_net_fee_pct": 0.413,
+  "halfA_n": 205,
+  "halfA_up": 0.4341,
+  "halfB_n": 491,
+  "halfB_up": 0.4745
+ },
+ "T2_highvol": {
+  "n": 1355,
+  "up_rate": 0.4863,
+  "ci95": [
+   0.4597,
+   0.513
+  ],
+  "mean_ret_pct": 0.775,
+  "mean_ret_net_fee_pct": 0.625,
+  "halfA_n": 898,
+  "halfA_up": 0.4855,
+  "halfB_n": 457,
+  "halfB_up": 0.488,
+  "z_vs_lowvol": 0.29
+ },
+ "T2_lowvol": {
+  "n": 83,
+  "up_rate": 0.4699,
+  "ci95": [
+   0.3625,
+   0.5773
+  ],
+  "mean_ret_pct": 0.045,
+  "mean_ret_net_fee_pct": -0.105,
+  "halfA_n": 71,
+  "halfA_up": 0.493,
+  "halfB_n": 12,
+  "halfB_up": 0.3333
+ },
+ "T5_trend": {
+  "n": 33998,
+  "up_rate": 0.4779,
+  "ci95": [
+   0.4725,
+   0.4832
+  ],
+  "mean_ret_pct": 0.167,
+  "mean_ret_net_fee_pct": 0.017,
+  "halfA_n": 20837,
+  "halfA_up": 0.4755,
+  "halfB_n": 13161,
+  "halfB_up": 0.4816,
+  "base_up_rate": 0.4754,
+  "z_vs_base": 0.81
+ },
+ "T5_notrend": {
+  "n": 78094,
+  "up_rate": 0.4744,
+  "ci95": [
+   0.4709,
+   0.4779
+  ],
+  "mean_ret_pct": -0.137,
+  "mean_ret_net_fee_pct": -0.287,
+  "halfA_n": 56107,
+  "halfA_up": 0.4763,
+  "halfB_n": 21987,
+  "halfB_up": 0.4696
+ },
+ "T5b_golden": {
+  "n": 1452,
+  "up_rate": 0.4497,
+  "ci95": [
+   0.4241,
+   0.4753
+  ],
+  "mean_ret_pct": -0.139,
+  "mean_ret_net_fee_pct": -0.289,
+  "halfA_n": 1038,
+  "halfA_up": 0.4393,
+  "halfB_n": 414,
+  "halfB_up": 0.4758
+ },
+ "T5b_death": {
+  "n": 1455,
+  "up_rate": 0.4914,
+  "ci95": [
+   0.4657,
+   0.5171
+  ],
+  "mean_ret_pct": 0.016,
+  "mean_ret_net_fee_pct": -0.134,
+  "halfA_n": 1028,
+  "halfA_up": 0.499,
+  "halfB_n": 427,
+  "halfB_up": 0.4731
+ },
+ "T3_Turtle_S1_risk1pct": {
+  "n": 936,
+  "win_rate": 0.197,
+  "total_R": -39.0,
+  "mean_R": -0.042,
+  "median_final_equity_per_coin": 0.959,
+  "mean_final_equity_per_coin": 0.976,
+  "median_maxDD": 0.141,
+  "stop_share": 0.736,
+  "halfA_n": 626,
+  "halfA_total_R": -130.6,
+  "halfA_win": 0.192,
+  "halfB_n": 310,
+  "halfB_total_R": 91.7,
+  "halfB_win": 0.206
+ },
+ "T3_Turtle_S2_risk1pct": {
+  "n": 464,
+  "win_rate": 0.194,
+  "total_R": 41.2,
+  "mean_R": 0.089,
+  "median_final_equity_per_coin": 0.996,
+  "mean_final_equity_per_coin": 1.017,
+  "median_maxDD": 0.082,
+  "stop_share": 0.787,
+  "halfA_n": 295,
+  "halfA_total_R": -55.8,
+  "halfA_win": 0.149,
+  "halfB_n": 169,
+  "halfB_total_R": 97.0,
+  "halfB_win": 0.272
+ },
+ "T3_Turtle_S1_risk2pct": {
+  "n": 936,
+  "win_rate": 0.197,
+  "total_R": -39.0,
+  "mean_R": -0.042,
+  "median_final_equity_per_coin": 0.897,
+  "mean_final_equity_per_coin": 0.939,
+  "median_maxDD": 0.265,
+  "stop_share": 0.736,
+  "halfA_n": 626,
+  "halfA_total_R": -130.6,
+  "halfA_win": 0.192,
+  "halfB_n": 310,
+  "halfB_total_R": 91.7,
+  "halfB_win": 0.206
+ },
+ "T3_Turtle_S2_risk2pct": {
+  "n": 464,
+  "win_rate": 0.194,
+  "total_R": 41.2,
+  "mean_R": 0.089,
+  "median_final_equity_per_coin": 0.984,
+  "mean_final_equity_per_coin": 1.034,
+  "median_maxDD": 0.159,
+  "stop_share": 0.787,
+  "halfA_n": 295,
+  "halfA_total_R": -55.8,
+  "halfA_win": 0.149,
+  "halfB_n": 169,
+  "halfB_total_R": 97.0,
+  "halfB_win": 0.272
+ },
+ "T3_Turtle_S1_risk5pct": {
+  "n": 936,
+  "win_rate": 0.197,
+  "total_R": -39.0,
+  "mean_R": -0.042,
+  "median_final_equity_per_coin": 0.656,
+  "mean_final_equity_per_coin": 0.783,
+  "median_maxDD": 0.557,
+  "stop_share": 0.736,
+  "halfA_n": 626,
+  "halfA_total_R": -130.6,
+  "halfA_win": 0.192,
+  "halfB_n": 310,
+  "halfB_total_R": 91.7,
+  "halfB_win": 0.206
+ },
+ "T3_Turtle_S2_risk5pct": {
+  "n": 464,
+  "win_rate": 0.194,
+  "total_R": 41.2,
+  "mean_R": 0.089,
+  "median_final_equity_per_coin": 0.905,
+  "mean_final_equity_per_coin": 1.098,
+  "median_maxDD": 0.369,
+  "stop_share": 0.787,
+  "halfA_n": 295,
+  "halfA_total_R": -55.8,
+  "halfA_win": 0.149,
+  "halfB_n": 169,
+  "halfB_total_R": 97.0,
+  "halfB_win": 0.272
+ },
+ "T4_random_entry_S1exits": {
+  "seeds": 20,
+  "mean_total_R": -110.1,
+  "sd_total_R": 51.4,
+  "min_total_R": -186.9,
+  "max_total_R": -7.7,
+  "turtle_S1_total_R": -39.0,
+  "turtle_z_vs_random": 1.38,
+  "mean_trades_per_seed": 917
+ },
+ "T6_long": {
+  "n": 1436,
+  "up_rate": 0.5648,
+  "ci95": [
+   0.5391,
+   0.5904
+  ],
+  "mean_ret_pct": 1.161,
+  "mean_ret_net_fee_pct": 1.011,
+  "halfA_n": 1021,
+  "halfA_up": 0.5945,
+  "halfB_n": 415,
+  "halfB_up": 0.4916,
+  "z_vs_control": 3.11
+ },
+ "T6_long_ctrl": {
+  "n": 21521,
+  "up_rate": 0.5225,
+  "ci95": [
+   0.5158,
+   0.5291
+  ],
+  "mean_ret_pct": 0.213,
+  "mean_ret_net_fee_pct": 0.063,
+  "halfA_n": 15449,
+  "halfA_up": 0.5058,
+  "halfB_n": 6072,
+  "halfB_up": 0.5649
+ },
+ "T6_short": {
+  "n": 1225,
+  "up_rate": 0.5159,
+  "ci95": [
+   0.4879,
+   0.5439
+  ],
+  "mean_ret_pct": -0.832,
+  "mean_ret_net_fee_pct": -0.982,
+  "halfA_n": 860,
+  "halfA_up": 0.493,
+  "halfB_n": 365,
+  "halfB_up": 0.5699,
+  "z_vs_control": 0.29
+ },
+ "T6_short_ctrl": {
+  "n": 20600,
+  "up_rate": 0.5117,
+  "ci95": [
+   0.5048,
+   0.5185
+  ],
+  "mean_ret_pct": -0.659,
+  "mean_ret_net_fee_pct": -0.809,
+  "halfA_n": 14779,
+  "halfA_up": 0.507,
+  "halfB_n": 5821,
+  "halfB_up": 0.5234
+ },
+ "T7_above": {
+  "n": 895295,
+  "up_rate": 0.4626,
+  "ci95": [
+   0.4616,
+   0.4637
+  ],
+  "mean_ret_pct": 0.001,
+  "mean_ret_net_fee_pct": -0.149,
+  "halfA_n": 629614,
+  "halfA_up": 0.4685,
+  "halfB_n": 265681,
+  "halfB_up": 0.4487,
+  "base_up_rate": 0.4756,
+  "z_vs_base": -20.28
+ },
+ "T7_below": {
+  "n": 984001,
+  "up_rate": 0.5126,
+  "ci95": [
+   0.5117,
+   0.5136
+  ],
+  "mean_ret_pct": -0.002,
+  "mean_ret_net_fee_pct": -0.152,
+  "halfA_n": 685232,
+  "halfA_up": 0.5111,
+  "halfB_n": 298769,
+  "halfB_up": 0.5161,
+  "z_vs_50": 17.68
+ },
+ "T9_engulfing": {
+  "n": 12296,
+  "up_rate": 0.4698,
+  "ci95": [
+   0.461,
+   0.4786
+  ],
+  "mean_ret_pct": -0.105,
+  "mean_ret_net_fee_pct": -0.255,
+  "halfA_n": 8659,
+  "halfA_up": 0.4745,
+  "halfB_n": 3637,
+  "halfB_up": 0.4586
+ },
+ "T9_engulfing_trend": {
+  "n": 7261,
+  "up_rate": 0.4538,
+  "ci95": [
+   0.4423,
+   0.4652
+  ],
+  "mean_ret_pct": -0.144,
+  "mean_ret_net_fee_pct": -0.294,
+  "halfA_n": 5062,
+  "halfA_up": 0.4627,
+  "halfB_n": 2199,
+  "halfB_up": 0.4334,
+  "z_vs_engulfing_alone": -2.17
+ },
+ "T8_ruin_bootstrap": {
+  "n_trades": 936,
+  "win_rate": 0.197,
+  "avg_win_R": 3.83,
+  "avg_loss_R": 0.99,
+  "payoff_b": 3.87,
+  "kelly_fraction_of_risk_unit": -0.011,
+  "kelly_note": "Kelly here is in units of the 2N-risk unit: f* x (2N risk) of equity",
+  "risk1pct_ruin_lt50pct": 0.083,
+  "risk1pct_median_final": 0.82,
+  "risk1pct_p5_final": 0.47,
+  "risk2pct_ruin_lt50pct": 0.407,
+  "risk2pct_median_final": 0.59,
+  "risk2pct_p5_final": 0.2,
+  "risk5pct_ruin_lt50pct": 0.799,
+  "risk5pct_median_final": 0.13,
+  "risk5pct_p5_final": 0.01,
+  "risk10pct_ruin_lt50pct": 0.96,
+  "risk10pct_median_final": 0.0,
+  "risk10pct_p5_final": 0.0
+ }
+}

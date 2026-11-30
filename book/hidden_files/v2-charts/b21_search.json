@@ -1,0 +1,526 @@
+{
+ "B01": {
+  "found": [
+   {
+    "coin": "ARB",
+    "date_utc": "2026-09-20 01:00",
+    "idx": 22393,
+    "ret4_pct": 2.9981,
+    "score": 0.0,
+    "tf": "1h"
+   },
+   {
+    "coin": "XVG",
+    "date_utc": "2025-05-28 06:45",
+    "idx": 43515,
+    "ret4_pct": 2.9963,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "ARKM",
+    "date_utc": "2025-08-12 12:00",
+    "idx": 3177,
+    "ret4_pct": 2.9963,
+    "score": 0.0,
+    "tf": "4h"
+   },
+   {
+    "coin": "DUSK",
+    "date_utc": "2026-11-04 14:30",
+    "idx": 93946,
+    "ret4_pct": 3.0065,
+    "score": 0.0001,
+    "tf": "15m"
+   }
+  ],
+  "kept": {},
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "tested": 41
+ },
+ "B02": {
+  "found": [
+   {
+    "coin": "GALA",
+    "date_utc": "2025-03-26 23:00",
+    "idx": 9383,
+    "ret4_pct": 3.0005,
+    "score": 0.0,
+    "tf": "1h"
+   },
+   {
+    "coin": "AR",
+    "date_utc": "2025-07-27 09:45",
+    "idx": 49287,
+    "ret4_pct": 2.9987,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "OP",
+    "date_utc": "2026-09-23 01:45",
+    "idx": 89863,
+    "ret4_pct": 2.9985,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "PUNDIX",
+    "date_utc": "2025-03-04 16:30",
+    "idx": 35394,
+    "ret4_pct": 2.9984,
+    "score": 0.0,
+    "tf": "15m"
+   }
+  ],
+  "kept": {
+   "winner1": [
+    "GALA",
+    "1h"
+   ]
+  },
+  "slots": [
+   "winner2"
+  ],
+  "tested": 7
+ },
+ "B03": {
+  "found": [
+   {
+    "coin": "RLC",
+    "date_utc": "2025-07-21 17:00",
+    "idx": 48740,
+    "ret4_pct": 3.0008,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "COTI",
+    "date_utc": "2025-05-05 07:30",
+    "idx": 41310,
+    "ret4_pct": 3.0008,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "SPELL",
+    "date_utc": "2025-07-19 16:00",
+    "idx": 3034,
+    "ret4_pct": 2.9987,
+    "score": 0.0,
+    "tf": "4h"
+   }
+  ],
+  "kept": {},
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "tested": 41
+ },
+ "B04": {
+  "found": [
+   {
+    "coin": "RSR",
+    "date_utc": "2025-08-04 12:00",
+    "idx": 12516,
+    "ret4_pct": 2.9962,
+    "score": 0.0,
+    "tf": "1h"
+   },
+   {
+    "coin": "ENS",
+    "date_utc": "2025-05-11 00:30",
+    "idx": 41858,
+    "ret4_pct": 2.9907,
+    "score": 0.0001,
+    "tf": "15m"
+   }
+  ],
+  "kept": {},
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "tested": 81
+ },
+ "B05": {
+  "found": [
+   {
+    "coin": "COTI",
+    "date_utc": "2025-04-27 16:00",
+    "idx": 10144,
+    "ret4_pct": 2.9885,
+    "score": 0.0001,
+    "tf": "1h"
+   },
+   {
+    "coin": "SUSHI",
+    "date_utc": "2025-10-27 13:00",
+    "idx": 14533,
+    "ret4_pct": 2.9336,
+    "score": 0.0007,
+    "tf": "1h"
+   },
+   {
+    "coin": "XNO",
+    "date_utc": "2025-03-11 14:45",
+    "idx": 36059,
+    "ret4_pct": 3.0681,
+    "score": 0.0007,
+    "tf": "15m"
+   }
+  ],
+  "kept": {},
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "tested": 49
+ },
+ "B06": {
+  "found": [],
+  "kept": {},
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "tested": 116,
+  "full_occ": [],
+  "thin_tested": 116
+ },
+ "B09": {
+  "found": [
+   {
+    "coin": "DYM",
+    "date_utc": "2026-03-01 01:30",
+    "idx": 70086,
+    "ret4_pct": 3.2086,
+    "score": 0.0021,
+    "tf": "15m"
+   },
+   {
+    "coin": "XVS",
+    "date_utc": "2026-03-02 14:00",
+    "idx": 70232,
+    "ret4_pct": 3.4014,
+    "score": 0.004,
+    "tf": "15m"
+   },
+   {
+    "coin": "PYTH",
+    "date_utc": "2026-01-29 00:45",
+    "idx": 67107,
+    "ret4_pct": 2.4615,
+    "score": 0.0054,
+    "tf": "15m"
+   },
+   {
+    "coin": "PHA",
+    "date_utc": "2026-03-01 01:30",
+    "idx": 70086,
+    "ret4_pct": 2.1552,
+    "score": 0.0084,
+    "tf": "15m"
+   }
+  ],
+  "kept": {
+   "winner1": [
+    "DYM",
+    "15m"
+   ]
+  },
+  "slots": [
+   "winner2"
+  ],
+  "tested": 63
+ },
+ "B10": {
+  "found": [
+   {
+    "coin": "APE",
+    "date_utc": "2026-03-01 01:30",
+    "idx": 70086,
+    "ret4_pct": 3.0,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "GALA",
+    "date_utc": "2025-09-02 13:15",
+    "idx": 52853,
+    "ret4_pct": 3.0,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "KNC",
+    "date_utc": "2026-06-07 21:00",
+    "idx": 19893,
+    "ret4_pct": 3.01,
+    "score": 0.0001,
+    "tf": "1h"
+   }
+  ],
+  "kept": {},
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "tested": 16
+ },
+ "B11": {
+  "found": [
+   {
+    "coin": "MOVR",
+    "date_utc": "2026-04-07 20:00",
+    "idx": 4607,
+    "ret4_pct": 3.03,
+    "score": 0.0003,
+    "tf": "4h"
+   },
+   {
+    "coin": "DASH",
+    "date_utc": "2026-04-21 22:00",
+    "idx": 75064,
+    "ret4_pct": 2.97,
+    "score": 0.0003,
+    "tf": "15m"
+   }
+  ],
+  "kept": {},
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "tested": 42
+ },
+ "B13": {
+  "found": [
+   {
+    "coin": "PORTAL",
+    "date_utc": "2025-12-15 18:00",
+    "idx": 62856,
+    "ret4_pct": 3.0,
+    "score": 0.0,
+    "tf": "15m"
+   },
+   {
+    "coin": "LSK",
+    "date_utc": "2025-12-26 08:00",
+    "idx": 15968,
+    "ret4_pct": 3.0,
+    "score": 0.0,
+    "tf": "1h"
+   }
+  ],
+  "kept": {
+   "winner1": [
+    "PORTAL",
+    "15m"
+   ]
+  },
+  "slots": [
+   "winner2"
+  ],
+  "tested": 3
+ },
+ "B17": {
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "kept": {},
+  "tested": 297,
+  "found": [
+   {
+    "score": 0.00011583011583008243,
+    "tf": "1h",
+    "coin": "PROM",
+    "idx": 13500,
+    "ret4_pct": 3.0116,
+    "date_utc": "2025-09-14 12:00"
+   },
+   {
+    "score": 0.0014090637535205744,
+    "tf": "15m",
+    "coin": "DASH",
+    "idx": 59146,
+    "ret4_pct": 2.8591,
+    "date_utc": "2025-11-07 02:30"
+   }
+  ],
+  "ext_tested": 97
+ },
+ "B18": {
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "kept": {},
+  "tested": 61,
+  "found": [
+   {
+    "score": 3.123779773518687e-05,
+    "tf": "1h",
+    "coin": "AAVE",
+    "idx": 23738,
+    "ret4_pct": 2.9969,
+    "date_utc": "2026-11-15 02:00"
+   },
+   {
+    "score": 4.085338175227604e-05,
+    "tf": "1h",
+    "coin": "ENJ",
+    "idx": 23590,
+    "ret4_pct": 2.9959,
+    "date_utc": "2026-11-08 22:00"
+   }
+  ],
+  "found_ext": [
+   {
+    "score": 0.00017973856209149708,
+    "tf": "1h",
+    "coin": "WLD",
+    "idx": 18382,
+    "ret4_pct": 2.982,
+    "date_utc": "2026-04-05 22:00"
+   },
+   {
+    "score": 0.00021824286513703536,
+    "tf": "15m",
+    "coin": "IOTX",
+    "idx": 38206,
+    "ret4_pct": 3.0218,
+    "date_utc": "2025-04-02 23:30"
+   }
+  ],
+  "ext_tested": 72
+ },
+ "B21": {
+  "slots": [
+   "winner2"
+  ],
+  "kept": {
+   "winner1": [
+    "GLM",
+    "15m"
+   ]
+  },
+  "tested": 38,
+  "found": [
+   {
+    "score": 9.259259259249142e-05,
+    "tf": "15m",
+    "coin": "GLM",
+    "idx": 86552,
+    "ret4_pct": 3.0093,
+    "date_utc": "2026-08-19 14:00"
+   },
+   {
+    "score": 0.001428571428571352,
+    "tf": "15m",
+    "coin": "ONE",
+    "idx": 80793,
+    "ret4_pct": 2.8571,
+    "date_utc": "2026-06-20 14:15"
+   },
+   {
+    "score": 0.004654377880184406,
+    "tf": "15m",
+    "coin": "HIVE",
+    "idx": 87778,
+    "ret4_pct": 2.5346,
+    "date_utc": "2026-09-01 08:30"
+   },
+   {
+    "score": 0.008339350180505394,
+    "tf": "15m",
+    "coin": "XVS",
+    "idx": 77111,
+    "ret4_pct": 2.1661,
+    "date_utc": "2026-05-13 05:45"
+   },
+   {
+    "score": 0.010434782608695795,
+    "tf": "15m",
+    "coin": "KNC",
+    "idx": 76028,
+    "ret4_pct": 1.9565,
+    "date_utc": "2026-05-01 23:00"
+   },
+   {
+    "score": 0.010645161290322561,
+    "tf": "15m",
+    "coin": "SNX",
+    "idx": 54828,
+    "ret4_pct": 1.9355,
+    "date_utc": "2025-09-23 03:00"
+   },
+   {
+    "score": 0.011012658227848218,
+    "tf": "15m",
+    "coin": "WOO",
+    "idx": 79170,
+    "ret4_pct": 1.8987,
+    "date_utc": "2026-06-03 16:30"
+   },
+   {
+    "score": 0.012089552238806079,
+    "tf": "15m",
+    "coin": "POLYX",
+    "idx": 87207,
+    "ret4_pct": 1.791,
+    "date_utc": "2026-08-26 09:45"
+   },
+   {
+    "score": 0.012300884955752163,
+    "tf": "1h",
+    "coin": "QI",
+    "idx": 20927,
+    "ret4_pct": 1.7699,
+    "date_utc": "2026-07-20 23:00"
+   }
+  ]
+ },
+ "B14": {
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "kept": {},
+  "tested": null,
+  "full_occ": [
+   {
+    "score": 0.01305084745762703,
+    "tf": "15m",
+    "coin": "XNO",
+    "idx": 33512,
+    "ret4_pct": 1.6949,
+    "date_utc": "2025-02-13 02:00"
+   },
+   {
+    "score": 0.022890995260663412,
+    "tf": "15m",
+    "coin": "SUPER",
+    "idx": 73738,
+    "ret4_pct": 0.7109,
+    "date_utc": "2026-04-08 02:30"
+   }
+  ],
+  "thin_tested": 8
+ },
+ "B16": {
+  "slots": [
+   "winner1",
+   "winner2"
+  ],
+  "kept": {},
+  "tested": null,
+  "full_occ": [],
+  "thin_tested": 13
+ }
+}

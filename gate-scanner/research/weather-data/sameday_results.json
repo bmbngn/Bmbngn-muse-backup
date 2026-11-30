@@ -1,0 +1,215 @@
+{
+  "n_days": 817,
+  "n_features": 16,
+  "bonferroni_threshold": 0.003125,
+  "mean_daily_return": 5.831817366456398e-05,
+  "up_day_share": 0.5189718482252142,
+  "correlations": [
+    {
+      "feature": "lon_tmax",
+      "day_pearson_r": 0.030342005157791646,
+      "day_pearson_p": 0.38641145304737945,
+      "day_spearman_r": 0.036312915749695265,
+      "day_spearman_p": 0.29987917483543824,
+      "pooled_pearson_r": 0.021952003643712366,
+      "pooled_pearson_p": 2.1028382790588314e-09,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_tmin",
+      "day_pearson_r": 0.0162855129099524,
+      "day_pearson_p": 0.6420672459517707,
+      "day_spearman_r": 0.01299679432336919,
+      "day_spearman_p": 0.71068444370054,
+      "pooled_pearson_r": 0.01249240592777904,
+      "pooled_pearson_p": 0.0006536769366860843,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_tmean",
+      "day_pearson_r": 0.02863337243115998,
+      "day_pearson_p": 0.41372943394959855,
+      "day_spearman_r": 0.030894848280358725,
+      "day_spearman_p": 0.3778133221873547,
+      "pooled_pearson_r": 0.020423765371555914,
+      "pooled_pearson_p": 2.5098924685216733e-08,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_prcp",
+      "day_pearson_r": -0.028862439956191494,
+      "day_pearson_p": 0.4100021891367288,
+      "day_spearman_r": -0.02492433344417847,
+      "day_spearman_p": 0.47681331252678805,
+      "pooled_pearson_r": -0.021506088394342364,
+      "pooled_pearson_p": 4.411905007816766e-09,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_rain",
+      "day_pearson_r": -0.028108706871525564,
+      "day_pearson_p": 0.42234153581356565,
+      "day_spearman_r": -0.02532109051910134,
+      "day_spearman_p": 0.46982374611876704,
+      "pooled_pearson_r": -0.02099176284514187,
+      "pooled_pearson_p": 1.0186494656081586e-08,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_snow",
+      "day_pearson_r": -0.017860024846143217,
+      "day_pearson_p": 0.6102224652770541,
+      "day_spearman_r": -0.02482500329316974,
+      "day_spearman_p": 0.47857203961881695,
+      "pooled_pearson_r": -0.012616434726133862,
+      "pooled_pearson_p": 0.0005771168238854398,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_wind",
+      "day_pearson_r": -0.028953022342563393,
+      "day_pearson_p": 0.40853380316505,
+      "day_spearman_r": -0.029935844948961947,
+      "day_spearman_p": 0.39280361701278493,
+      "pooled_pearson_r": -0.0169480015562248,
+      "pooled_pearson_p": 3.762682286158462e-06,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_humidity",
+      "day_pearson_r": -0.022783710413367766,
+      "day_pearson_p": 0.5154862129510006,
+      "day_spearman_r": -0.016718323775515614,
+      "day_spearman_p": 0.633244561977879,
+      "pooled_pearson_r": -0.017584032497582155,
+      "pooled_pearson_p": 1.6054719301675892e-06,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_cloud",
+      "day_pearson_r": 0.011921602851390708,
+      "day_pearson_p": 0.7336697217097745,
+      "day_spearman_r": 0.019435817882913653,
+      "day_spearman_p": 0.5790725571230375,
+      "pooled_pearson_r": 0.004742539419152792,
+      "pooled_pearson_p": 0.19571216438369202,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_sunshine",
+      "day_pearson_r": 0.016229028344903768,
+      "day_pearson_p": 0.6432224261243775,
+      "day_spearman_r": -0.0006012077783248203,
+      "day_spearman_p": 0.986310456451633,
+      "pooled_pearson_r": 0.013193011774877413,
+      "pooled_pearson_p": 0.0003188688620709442,
+      "n_days": 817
+    },
+    {
+      "feature": "ny_tmax",
+      "day_pearson_r": 0.0709282653457793,
+      "day_pearson_p": 0.04332365836308949,
+      "day_spearman_r": 0.062090656634215105,
+      "day_spearman_p": 0.07701207744418154,
+      "pooled_pearson_r": 0.048324281222400046,
+      "pooled_pearson_p": 1.7675283390222874e-39,
+      "n_days": 812
+    },
+    {
+      "feature": "ny_tmin",
+      "day_pearson_r": 0.0664756960876276,
+      "day_pearson_p": 0.05829906852695684,
+      "day_spearman_r": 0.05520732166871794,
+      "day_spearman_p": 0.11596400335678707,
+      "pooled_pearson_r": 0.04517071094868383,
+      "pooled_pearson_p": 1.047333218945152e-34,
+      "n_days": 812
+    },
+    {
+      "feature": "ny_tmean",
+      "day_pearson_r": 0.06952871338412386,
+      "day_pearson_p": 0.047635190896076915,
+      "day_spearman_r": 0.05811073633483272,
+      "day_spearman_p": 0.09797549142820627,
+      "pooled_pearson_r": 0.047312056672227425,
+      "pooled_pearson_p": 6.518123865097784e-38,
+      "n_days": 812
+    },
+    {
+      "feature": "ny_prcp",
+      "day_pearson_r": 0.05294256667689369,
+      "day_pearson_p": 0.13171735324046024,
+      "day_spearman_r": 0.05592572915182581,
+      "day_spearman_p": 0.11128825574495248,
+      "pooled_pearson_r": 0.036133896214749675,
+      "pooled_pearson_p": 8.523253506196586e-23,
+      "n_days": 812
+    },
+    {
+      "feature": "ny_snow",
+      "day_pearson_r": -0.05872053239977887,
+      "day_pearson_p": 0.09449613644379877,
+      "day_spearman_r": -0.014708555996152358,
+      "day_spearman_p": 0.6755769815871774,
+      "pooled_pearson_r": -0.039588417290972504,
+      "pooled_pearson_p": 4.854860036704048e-27,
+      "n_days": 812
+    },
+    {
+      "feature": "ny_wind",
+      "day_pearson_r": 0.0035831710863475598,
+      "day_pearson_p": 0.9188481903360153,
+      "day_spearman_r": -0.01648678798938595,
+      "day_spearman_p": 0.6391986930086794,
+      "pooled_pearson_r": 0.0038696934986449487,
+      "pooled_pearson_p": 0.29303384987779196,
+      "n_days": 811
+    }
+  ],
+  "deciles": [
+    {
+      "variable": "London cloud cover",
+      "bottom_decile_mean_ret": -0.003545548641125821,
+      "top_decile_mean_ret": -0.0019211450490697582,
+      "diff_top_minus_bottom": 0.001624403592056063,
+      "welch_t": 0.2599969947328985,
+      "welch_p": 0.7951824602778048,
+      "n_bottom": 83,
+      "n_top": 89
+    },
+    {
+      "variable": "London sunshine duration",
+      "bottom_decile_mean_ret": -0.004394458499903449,
+      "top_decile_mean_ret": -0.0004898834906823785,
+      "diff_top_minus_bottom": 0.0039045750092210705,
+      "welch_t": 0.6749094919133908,
+      "welch_p": 0.5007583297585632,
+      "n_bottom": 82,
+      "n_top": 82
+    }
+  ],
+  "rain_vs_dry": [
+    {
+      "variable": "London rain",
+      "wet_days": 455,
+      "wet_mean_ret": -0.0007086570691943515,
+      "dry_days": 362,
+      "dry_mean_ret": 0.0010223340175894438,
+      "diff_wet_minus_dry": -0.0017309910867837953,
+      "welch_t": -0.6432363962327068,
+      "welch_p": 0.5202609885576587
+    },
+    {
+      "variable": "New York precip",
+      "wet_days": 268,
+      "wet_mean_ret": 0.002320228333100112,
+      "dry_days": 544,
+      "dry_mean_ret": -0.0011411997331091713,
+      "diff_wet_minus_dry": 0.003461428066209283,
+      "welch_t": 1.227748689296713,
+      "welch_p": 0.22006631339993446
+    }
+  ],
+  "morning_hourly_attempted": true,
+  "morning_hourly_status": "HTTP 429 daily limit on shared IP for both cities; not retried"
+}

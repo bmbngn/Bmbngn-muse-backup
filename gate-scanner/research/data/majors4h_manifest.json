@@ -1,0 +1,301 @@
+{
+  "interval": "4h",
+  "window": "2024-09 to 2026-11-25 (daily)",
+  "source": "data.binance.vision",
+  "coins": {
+    "BTCUSDT": {
+      "dir": "btc_klines4h",
+      "files_downloaded": 51,
+      "file_list": [
+        "BTCUSDT-4h-2024-09.zip",
+        "BTCUSDT-4h-2024-10.zip",
+        "BTCUSDT-4h-2024-11.zip",
+        "BTCUSDT-4h-2024-12.zip",
+        "BTCUSDT-4h-2025-01.zip",
+        "BTCUSDT-4h-2025-02.zip",
+        "BTCUSDT-4h-2025-03.zip",
+        "BTCUSDT-4h-2025-04.zip",
+        "BTCUSDT-4h-2025-05.zip",
+        "BTCUSDT-4h-2025-06.zip",
+        "BTCUSDT-4h-2025-07.zip",
+        "BTCUSDT-4h-2025-08.zip",
+        "BTCUSDT-4h-2025-09.zip",
+        "BTCUSDT-4h-2025-10.zip",
+        "BTCUSDT-4h-2025-11.zip",
+        "BTCUSDT-4h-2025-12.zip",
+        "BTCUSDT-4h-2026-01.zip",
+        "BTCUSDT-4h-2026-02.zip",
+        "BTCUSDT-4h-2026-03.zip",
+        "BTCUSDT-4h-2026-04.zip",
+        "BTCUSDT-4h-2026-05.zip",
+        "BTCUSDT-4h-2026-06.zip",
+        "BTCUSDT-4h-2026-07.zip",
+        "BTCUSDT-4h-2026-08.zip",
+        "BTCUSDT-4h-2026-09.zip",
+        "BTCUSDT-4h-2026-10.zip",
+        "BTCUSDT-4h-2026-11-01.zip",
+        "BTCUSDT-4h-2026-11-02.zip",
+        "BTCUSDT-4h-2026-11-03.zip",
+        "BTCUSDT-4h-2026-11-04.zip",
+        "BTCUSDT-4h-2026-11-05.zip",
+        "BTCUSDT-4h-2026-11-06.zip",
+        "BTCUSDT-4h-2026-11-07.zip",
+        "BTCUSDT-4h-2026-11-08.zip",
+        "BTCUSDT-4h-2026-11-09.zip",
+        "BTCUSDT-4h-2026-11-10.zip",
+        "BTCUSDT-4h-2026-11-11.zip",
+        "BTCUSDT-4h-2026-11-12.zip",
+        "BTCUSDT-4h-2026-11-13.zip",
+        "BTCUSDT-4h-2026-11-14.zip",
+        "BTCUSDT-4h-2026-11-15.zip",
+        "BTCUSDT-4h-2026-11-16.zip",
+        "BTCUSDT-4h-2026-11-17.zip",
+        "BTCUSDT-4h-2026-11-18.zip",
+        "BTCUSDT-4h-2026-11-19.zip",
+        "BTCUSDT-4h-2026-11-20.zip",
+        "BTCUSDT-4h-2026-11-21.zip",
+        "BTCUSDT-4h-2026-11-22.zip",
+        "BTCUSDT-4h-2026-11-23.zip",
+        "BTCUSDT-4h-2026-11-24.zip",
+        "BTCUSDT-4h-2026-11-25.zip"
+      ],
+      "first_open_time_utc": "2024-09-01 00:00:00 UTC",
+      "first_open_time_wib": "2024-09-01 07:00:00 WIB",
+      "last_open_time_utc": "2026-11-25 20:00:00 UTC",
+      "last_open_time_wib": "2026-11-26 03:00:00 WIB",
+      "bar_count": 4896,
+      "expected_count": 4896,
+      "count_match": true,
+      "gaps": [],
+      "http_404s": [
+        "BTCUSDT-4h-2026-11-26.zip",
+        "BTCUSDT-4h-2026-11-27.zip"
+      ],
+      "corrupt_files": [],
+      "one_hour_consistency_spot_checks": [
+        {
+          "open_time_utc": "2024-09-01 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2025-03-24 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2025-10-14 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2026-05-06 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2026-11-25 20:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        }
+      ],
+      "last_daily_downloaded": "2026-11-25"
+    },
+    "ETHUSDT": {
+      "dir": "eth_klines4h",
+      "files_downloaded": 51,
+      "file_list": [
+        "ETHUSDT-4h-2024-09.zip",
+        "ETHUSDT-4h-2024-10.zip",
+        "ETHUSDT-4h-2024-11.zip",
+        "ETHUSDT-4h-2024-12.zip",
+        "ETHUSDT-4h-2025-01.zip",
+        "ETHUSDT-4h-2025-02.zip",
+        "ETHUSDT-4h-2025-03.zip",
+        "ETHUSDT-4h-2025-04.zip",
+        "ETHUSDT-4h-2025-05.zip",
+        "ETHUSDT-4h-2025-06.zip",
+        "ETHUSDT-4h-2025-07.zip",
+        "ETHUSDT-4h-2025-08.zip",
+        "ETHUSDT-4h-2025-09.zip",
+        "ETHUSDT-4h-2025-10.zip",
+        "ETHUSDT-4h-2025-11.zip",
+        "ETHUSDT-4h-2025-12.zip",
+        "ETHUSDT-4h-2026-01.zip",
+        "ETHUSDT-4h-2026-02.zip",
+        "ETHUSDT-4h-2026-03.zip",
+        "ETHUSDT-4h-2026-04.zip",
+        "ETHUSDT-4h-2026-05.zip",
+        "ETHUSDT-4h-2026-06.zip",
+        "ETHUSDT-4h-2026-07.zip",
+        "ETHUSDT-4h-2026-08.zip",
+        "ETHUSDT-4h-2026-09.zip",
+        "ETHUSDT-4h-2026-10.zip",
+        "ETHUSDT-4h-2026-11-01.zip",
+        "ETHUSDT-4h-2026-11-02.zip",
+        "ETHUSDT-4h-2026-11-03.zip",
+        "ETHUSDT-4h-2026-11-04.zip",
+        "ETHUSDT-4h-2026-11-05.zip",
+        "ETHUSDT-4h-2026-11-06.zip",
+        "ETHUSDT-4h-2026-11-07.zip",
+        "ETHUSDT-4h-2026-11-08.zip",
+        "ETHUSDT-4h-2026-11-09.zip",
+        "ETHUSDT-4h-2026-11-10.zip",
+        "ETHUSDT-4h-2026-11-11.zip",
+        "ETHUSDT-4h-2026-11-12.zip",
+        "ETHUSDT-4h-2026-11-13.zip",
+        "ETHUSDT-4h-2026-11-14.zip",
+        "ETHUSDT-4h-2026-11-15.zip",
+        "ETHUSDT-4h-2026-11-16.zip",
+        "ETHUSDT-4h-2026-11-17.zip",
+        "ETHUSDT-4h-2026-11-18.zip",
+        "ETHUSDT-4h-2026-11-19.zip",
+        "ETHUSDT-4h-2026-11-20.zip",
+        "ETHUSDT-4h-2026-11-21.zip",
+        "ETHUSDT-4h-2026-11-22.zip",
+        "ETHUSDT-4h-2026-11-23.zip",
+        "ETHUSDT-4h-2026-11-24.zip",
+        "ETHUSDT-4h-2026-11-25.zip"
+      ],
+      "first_open_time_utc": "2024-09-01 00:00:00 UTC",
+      "first_open_time_wib": "2024-09-01 07:00:00 WIB",
+      "last_open_time_utc": "2026-11-25 20:00:00 UTC",
+      "last_open_time_wib": "2026-11-26 03:00:00 WIB",
+      "bar_count": 4896,
+      "expected_count": 4896,
+      "count_match": true,
+      "gaps": [],
+      "http_404s": [
+        "ETHUSDT-4h-2026-11-26.zip",
+        "ETHUSDT-4h-2026-11-27.zip"
+      ],
+      "corrupt_files": [],
+      "one_hour_consistency_spot_checks": [
+        {
+          "open_time_utc": "2024-09-01 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2025-03-24 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2025-10-14 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2026-05-06 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2026-11-25 20:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        }
+      ],
+      "last_daily_downloaded": "2026-11-25"
+    },
+    "BNBUSDT": {
+      "dir": "bnb_klines4h",
+      "files_downloaded": 51,
+      "file_list": [
+        "BNBUSDT-4h-2024-09.zip",
+        "BNBUSDT-4h-2024-10.zip",
+        "BNBUSDT-4h-2024-11.zip",
+        "BNBUSDT-4h-2024-12.zip",
+        "BNBUSDT-4h-2025-01.zip",
+        "BNBUSDT-4h-2025-02.zip",
+        "BNBUSDT-4h-2025-03.zip",
+        "BNBUSDT-4h-2025-04.zip",
+        "BNBUSDT-4h-2025-05.zip",
+        "BNBUSDT-4h-2025-06.zip",
+        "BNBUSDT-4h-2025-07.zip",
+        "BNBUSDT-4h-2025-08.zip",
+        "BNBUSDT-4h-2025-09.zip",
+        "BNBUSDT-4h-2025-10.zip",
+        "BNBUSDT-4h-2025-11.zip",
+        "BNBUSDT-4h-2025-12.zip",
+        "BNBUSDT-4h-2026-01.zip",
+        "BNBUSDT-4h-2026-02.zip",
+        "BNBUSDT-4h-2026-03.zip",
+        "BNBUSDT-4h-2026-04.zip",
+        "BNBUSDT-4h-2026-05.zip",
+        "BNBUSDT-4h-2026-06.zip",
+        "BNBUSDT-4h-2026-07.zip",
+        "BNBUSDT-4h-2026-08.zip",
+        "BNBUSDT-4h-2026-09.zip",
+        "BNBUSDT-4h-2026-10.zip",
+        "BNBUSDT-4h-2026-11-01.zip",
+        "BNBUSDT-4h-2026-11-02.zip",
+        "BNBUSDT-4h-2026-11-03.zip",
+        "BNBUSDT-4h-2026-11-04.zip",
+        "BNBUSDT-4h-2026-11-05.zip",
+        "BNBUSDT-4h-2026-11-06.zip",
+        "BNBUSDT-4h-2026-11-07.zip",
+        "BNBUSDT-4h-2026-11-08.zip",
+        "BNBUSDT-4h-2026-11-09.zip",
+        "BNBUSDT-4h-2026-11-10.zip",
+        "BNBUSDT-4h-2026-11-11.zip",
+        "BNBUSDT-4h-2026-11-12.zip",
+        "BNBUSDT-4h-2026-11-13.zip",
+        "BNBUSDT-4h-2026-11-14.zip",
+        "BNBUSDT-4h-2026-11-15.zip",
+        "BNBUSDT-4h-2026-11-16.zip",
+        "BNBUSDT-4h-2026-11-17.zip",
+        "BNBUSDT-4h-2026-11-18.zip",
+        "BNBUSDT-4h-2026-11-19.zip",
+        "BNBUSDT-4h-2026-11-20.zip",
+        "BNBUSDT-4h-2026-11-21.zip",
+        "BNBUSDT-4h-2026-11-22.zip",
+        "BNBUSDT-4h-2026-11-23.zip",
+        "BNBUSDT-4h-2026-11-24.zip",
+        "BNBUSDT-4h-2026-11-25.zip"
+      ],
+      "first_open_time_utc": "2024-09-01 00:00:00 UTC",
+      "first_open_time_wib": "2024-09-01 07:00:00 WIB",
+      "last_open_time_utc": "2026-11-25 20:00:00 UTC",
+      "last_open_time_wib": "2026-11-26 03:00:00 WIB",
+      "bar_count": 4896,
+      "expected_count": 4896,
+      "count_match": true,
+      "gaps": [],
+      "http_404s": [
+        "BNBUSDT-4h-2026-11-26.zip",
+        "BNBUSDT-4h-2026-11-27.zip"
+      ],
+      "corrupt_files": [],
+      "one_hour_consistency_spot_checks": [
+        {
+          "open_time_utc": "2024-09-01 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2025-03-24 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2025-10-14 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2026-05-06 00:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        },
+        {
+          "open_time_utc": "2026-11-25 20:00:00 UTC",
+          "status": "MATCH",
+          "detail": null
+        }
+      ],
+      "last_daily_downloaded": "2026-11-25"
+    }
+  }
+}

@@ -1,0 +1,352 @@
+[
+ {
+  "base": "GLW",
+  "tv": "BINANCE:GLWBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "GME",
+  "tv": "BINANCE:GMEBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "GOOGL",
+  "tv": "BINANCE:GOOGLBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "GS",
+  "tv": "BINANCE:GSBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "HOOD",
+  "tv": "BINANCE:HOODBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "IBM",
+  "tv": "BINANCE:IBMBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "INTC",
+  "tv": "BINANCE:INTCBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "INTW",
+  "tv": "BINANCE:INTWBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "IREN",
+  "tv": "BINANCE:IRENBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "KORU",
+  "tv": "BINANCE:KORUBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "LITE",
+  "tv": "BINANCE:LITEBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "META",
+  "tv": "BINANCE:METABUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "MRVL",
+  "tv": "BINANCE:MRVLBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "MSFT",
+  "tv": "BINANCE:MSFTBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "MSTR",
+  "tv": "BINANCE:MSTRBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "MU",
+  "tv": "BINANCE:MUBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "MUU",
+  "tv": "BINANCE:MUUBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "MVLL",
+  "tv": "BINANCE:MVLLBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "NBIS",
+  "tv": "BINANCE:NBISBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "NFLX",
+  "tv": "BINANCE:NFLXBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "NOK",
+  "tv": "BINANCE:NOKBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "NVDA",
+  "tv": "BINANCE:NVDABUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "ORCL",
+  "tv": "BINANCE:ORCLBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "PLTR",
+  "tv": "BINANCE:PLTRBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "PYPL",
+  "tv": "BINANCE:PYPLBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "QCOM",
+  "tv": "BINANCE:QCOMBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "QNT",
+  "tv": "BINANCE:QNTBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "QQQ",
+  "tv": "BINANCE:QQQBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "RKLB",
+  "tv": "BINANCE:RKLBBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SKHY",
+  "tv": "BINANCE:SKHYBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SMCI",
+  "tv": "BINANCE:SMCIBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SMH",
+  "tv": "BINANCE:SMHBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SNDK",
+  "tv": "BINANCE:SNDKBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SNXX",
+  "tv": "BINANCE:SNXXBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SOXL",
+  "tv": "BINANCE:SOXLBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SOXS",
+  "tv": "BINANCE:SOXSBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SPCX",
+  "tv": "BINANCE:SPCXBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SPY",
+  "tv": "BINANCE:SPYBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "TQQQ",
+  "tv": "BINANCE:TQQQBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "TSLA",
+  "tv": "BINANCE:TSLABUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "TSM",
+  "tv": "BINANCE:TSMBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "USAR",
+  "tv": "BINANCE:USARBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "WDC",
+  "tv": "BINANCE:WDCBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "ARTY",
+  "tv": "BINANCE:ARTYBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "FRHC",
+  "tv": "BINANCE:FRHCBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "IBIT",
+  "tv": "BINANCE:IBITBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "IGV",
+  "tv": "BINANCE:IGVBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "SOXX",
+  "tv": "BINANCE:SOXXBUSDT",
+  "venue": "spot",
+  "atlas_underlying": "bstock",
+  "atlas_listed": null
+ },
+ {
+  "base": "PAXG",
+  "tv": "BINANCE:PAXGUSDT",
+  "venue": "spot",
+  "atlas_underlying": "tokenized-gold",
+  "atlas_listed": null
+ },
+ {
+  "base": "XAUT",
+  "tv": "BINANCE:XAUTUSDT",
+  "venue": "spot",
+  "atlas_underlying": "tokenized-gold",
+  "atlas_listed": null
+ }
+]
