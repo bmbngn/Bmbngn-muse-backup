@@ -1,0 +1,23 @@
+name: paper_runner_trading
+title: Paper Runner Trading
+description: Paper trade new BSC and Robinhood meme runners with a tiered rug check, a delayed recheck, adaptive tiered exits and loss brakes, without ever placing a real trade.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - scheduler_job:paper-runner-digest
+  - message:assistant-msg-3852d3e8-8199-36f8-3f7a-ad8872a5292e
+  - /home/hatch/workspace/paper-scanner/paper_trade.py
+  - message:eafc70c7
+  - message:38164f72
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no paper entry opens while the excluded Blockscout largest holder is above 50 percent, and a two-loss brake never crosses a WIB day boundary with no open position.
+    window_days: 30
+  needs_review: false
+  rationale: The paper skill was installed 2026-11-23T02:16:39Z and the engine changed twice later that day, so it codifies pre-fix logic. The two-loss brake deadlocked with no open positions until John chose daily decay, and the Blockscout Top1 exclusions approved that evening move BANDAR from 89.6 percent to 5.2 percent while CUMROCKET still blocks at 59.6 percent. The 50 percent line stays unchanged.
+  review_after: 2026-12-24T01:57:24.578623+00:00
+  reviewed_at: 2026-11-24T01:57:24.578623+00:00
+  run_id: sirun_dde6c24fb9e3474fa85cbbb8e3d1d4fc

@@ -1,0 +1,142 @@
+{
+ "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa": {
+  "name": "MOW / WETH",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "13329",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x4db7374e966097be94c6680d49156d580f097bbf": {
+  "name": "TIBBIR / WETH 0.3%",
+  "total_supply": "999904783401367999458008098",
+  "holders_count": "4758",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x39dbed3a2bd333467115de45665cc57f813c4571": {
+  "name": "PONS / USDG 0.3%",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "105517",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x020bfc650a365f8bb26819deaabf3e21291018b4": {
+  "name": "CASHCAT / WETH 0.3%",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "114521",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0xb0007d59fe4050a1636c2fa19038973d16481337": {
+  "name": "RYFT / WETH",
+  "total_supply": "750000000000000000000000000",
+  "holders_count": "1952",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0xca9c78dd337a67f6e0077f65f5e9218719d30edf": {
+  "name": "NET / USDG 0.9%",
+  "total_supply": "120194937610909",
+  "holders_count": "11285",
+  "decimals": "9",
+  "type": "ERC-20"
+ },
+ "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": {
+  "name": "AI / NVDA",
+  "total_supply": "990482234313223112091544859",
+  "holders_count": "59949",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": {
+  "name": "ORBIO / USDG 0.8%",
+  "total_supply": "949999903734776003197520940",
+  "holders_count": "16394",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x18e674231a58c239dc7daedcffe15ec3a24cff5c": {
+  "name": "HOOKR / WETH 0.25%",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "10506",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x0339f5459fc690ac85f1782e15782a151b4a9e1b": {
+  "name": "WALLET / WETH 1%",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "10029",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0xf3dd8ff1f7982c2eb34f3424ec2f256c0c81c982": {
+  "name": "Claude / USDG",
+  "total_supply": "100000000000000000000000000000",
+  "holders_count": "3291",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0xedbf91223639800bcd5756815caf908df3b890be": {
+  "name": "PRIORS / USDG 1%",
+  "total_supply": "999999915949015500000000000",
+  "holders_count": "5302",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x000050e18ffa3f8f7ad170eb9cef160eb3ed1111": {
+  "name": "TORCH / WETH 0.3%",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "4136",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0xb63d07cef74be747231d601bb2faa6b252c68106": {
+  "name": "FABLES / USDG",
+  "total_supply": "161047172697756496463176329",
+  "holders_count": "4661",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x385f4f8ae47651ce5f58f5265395a669f8281e18": {
+  "name": "MEME / amc",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "28440",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x94641b97010608c3827fb058074889f19868ff33": {
+  "name": "VRAX / USDG",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "7195",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0xe8ffd7e24187f72afb08d75b1bb13088a989a791": {
+  "name": "DELTA / WETH 1%",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "16981",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x98096d17e191b3da1d5f99a6d7b3584351b11e18": {
+  "name": "BONER / HIMS",
+  "total_supply": "999946321609311065068912732",
+  "holders_count": "21755",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x5cb6f181081301b44905f3ae15419112ecabd8a6": {
+  "name": "PIPEDOG / WETH 1%",
+  "total_supply": "12345678912000000000000000000",
+  "holders_count": "8863",
+  "decimals": "18",
+  "type": "ERC-20"
+ },
+ "0x5d102d1e69e77591d486aa4f663b3645151bbdf6": {
+  "name": "VOLT / WETH",
+  "total_supply": "1000000000000000000000000000",
+  "holders_count": "2841",
+  "decimals": "18",
+  "type": "ERC-20"
+ }
+}

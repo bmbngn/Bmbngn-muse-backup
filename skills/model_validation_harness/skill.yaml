@@ -1,0 +1,22 @@
+name: model_validation_harness
+title: Model Validation Harness
+description: Validate a trading model with purged walk-forward testing and Deflated Sharpe before believing its edge.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - /home/hatch/workspace/gate-scanner/research/flores-harness-2026-11-27.md
+  - /home/hatch/workspace/gate-scanner/research/mdpi-multitimeframe-2026-11-27.md
+  - /home/hatch/workspace/gate-scanner/research/ml-multitimeframe-2026-11-27.md
+  - /home/hatch/workspace/gate-scanner/research/validation-harness/harness.py
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no trading model is reported believable on shuffled, in-sample or unshifted evidence, and any model claimed believable has a purged AUC and a net-of-fees Deflated Sharpe on record.
+    window_days: 30
+  needs_review: false
+  rationale: 'The 2026-11-27 evidence shows the same fake-edge failure three ways. The Flores harness run found shuffled cross validation at 0.609 AUC against 0.524 to 0.529 purged, gross Sharpe plus 0.73 becoming minus 0.74 net, and Deflated Sharpe 0.001 at 50 trials and 0.000 at 200 trials. The MDPI replication found unshifted higher timeframe candles inflating AUC by 0.13 for Random Forest and 0.24 for Logistic Regression, with best honest AUC 0.534 against the paper 0.6087. The multi timeframe batch found shuffled 0.75 to 0.78 collapsing to 0.50 to 0.55 chronological. The gate scanner skill reports walk-forward accuracy but contains no purged embargo, no Deflated Sharpe, no shifted feature check and no shuffled comparison, and a search found no skill covering purged walk-forward validation. The rule that every future model must pass the harness currently lives only in MEMORY.md, so a future session building the Guo spillover test or the BTC and BNB downside follow-up could repeat the same error. This new skill codifies the harness that already exists at validation-harness/harness.py. Checked and not proposed: the two managed skills are inside their measurement windows with review after 2026-12-24 for paper_runner_trading and 2026-12-25 for makefun_bounty_submission, the gate scanner skill is custom but not managed so it cannot be updated by this loop, the stale widget rule is already recorded in AGENTS.md, the beacon lesson belongs to the makefun skill inside its window, and the open user decisions on Guo, COOLDOG, Top1 and the v9 lateness gate are not skill fixes.'
+  review_after: 2026-12-27T02:01:40.867796+00:00
+  reviewed_at: 2026-11-27T02:01:40.867796+00:00
+  run_id: sirun_6e96e5ec29814293ba861315a2f0c817

@@ -1,0 +1,142 @@
+{
+ "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa": {
+  "pool": "robinhood_0x5291cfd042d8a771a510534ee31090bc4f4dc72724871e8f321aecfd12332a9a",
+  "name": "MOW / WETH",
+  "fdv": 186842008.7,
+  "vol24": 6001817.15186283,
+  "reserve": 18313216.672
+ },
+ "0x4db7374e966097be94c6680d49156d580f097bbf": {
+  "pool": "robinhood_0xbf7dc545ff6d3b0e23f6264f7c23d4fa16a0f3bb1b26eda350593bd63a94da97",
+  "name": "TIBBIR / WETH 0.3%",
+  "fdv": 125613367.612332,
+  "vol24": 45733.5395769889,
+  "reserve": 569867.7873
+ },
+ "0x39dbed3a2bd333467115de45665cc57f813c4571": {
+  "pool": "robinhood_0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+  "name": "PONS / USDG 0.3%",
+  "fdv": 63033975.1289741,
+  "vol24": 840434.015181827,
+  "reserve": 313641.1513
+ },
+ "0x020bfc650a365f8bb26819deaabf3e21291018b4": {
+  "pool": "robinhood_0xd42a491087a15e5afd51feb3606066cc152d2b09",
+  "name": "CASHCAT / WETH 0.3%",
+  "fdv": 41316626.1168211,
+  "vol24": 1239973.8860241,
+  "reserve": 658677.8483
+ },
+ "0xb0007d59fe4050a1636c2fa19038973d16481337": {
+  "pool": "robinhood_0x41e8c3ce4c5da156c67a7706b8970fe2341f344a205392c3e9e8da679b62f5ad",
+  "name": "RYFT / WETH",
+  "fdv": 20162377.1925,
+  "vol24": 22529.6129710027,
+  "reserve": 660226.1172
+ },
+ "0xca9c78dd337a67f6e0077f65f5e9218719d30edf": {
+  "pool": "robinhood_0x0d662a58507a46cd6a22632228306dc0d9c26f5fce90c37ced3b8358db33deb3",
+  "name": "NET / USDG 0.9%",
+  "fdv": 18208866.9772161,
+  "vol24": 159154.856744959,
+  "reserve": 214004.7712
+ },
+ "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": {
+  "pool": "robinhood_0xcbdfea90430a30ee4469c9902e120a77e7c7e4711d5643671c1d1957f2f1ce27",
+  "name": "AI / NVDA",
+  "fdv": 17540087.1332556,
+  "vol24": 129543.232177311,
+  "reserve": 1057149.3196
+ },
+ "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": {
+  "pool": "robinhood_0xea9f200e13055b82f175f44f592c4c13dd8c9d9320a66487d3c5cd90d68550ef",
+  "name": "ORBIO / USDG 0.8%",
+  "fdv": 12555059.8919778,
+  "vol24": 121761.254211401,
+  "reserve": 447684.786
+ },
+ "0xc3e24cefe40ea0a87fec278db817843dab1d5111": {
+  "pool": "robinhood_0xc1d72b00b30de1f842488ccb0b122d518816082b1d5b03c2fa06e959daa41f87",
+  "name": "NVDA / USDG",
+  "fdv": 10197045.27,
+  "vol24": 23970256.2657222,
+  "reserve": 10267250.3977
+ },
+ "0x18e674231a58c239dc7daedcffe15ec3a24cff5c": {
+  "pool": "robinhood_0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+  "name": "HOOKR / WETH 0.25%",
+  "fdv": 9610584.69790253,
+  "vol24": 238904.213086873,
+  "reserve": 655824.1699
+ },
+ "0x0339f5459fc690ac85f1782e15782a151b4a9e1b": {
+  "pool": "robinhood_0x9501a20bedb8bea0798fe5d4c411f5e270965d49",
+  "name": "WALLET / WETH 1%",
+  "fdv": 9491815.267,
+  "vol24": 37665.8210680591,
+  "reserve": 1147729.8686
+ },
+ "0xf3dd8ff1f7982c2eb34f3424ec2f256c0c81c982": {
+  "pool": "robinhood_0xb835054a5047aa53295f4992b80f414eaceba166d15c06f087a4cb720eae8cd2",
+  "name": "Claude / USDG",
+  "fdv": 5615866.781,
+  "vol24": 1988.829583122,
+  "reserve": 0.0
+ },
+ "0xedbf91223639800bcd5756815caf908df3b890be": {
+  "pool": "robinhood_0x9be7ab27227e115085b0949a819a73f6963ddc6da0c6204d37757c24297706e8",
+  "name": "PRIORS / USDG 1%",
+  "fdv": 3365308.36411176,
+  "vol24": 119791.78434255,
+  "reserve": 106576.7837
+ },
+ "0x000050e18ffa3f8f7ad170eb9cef160eb3ed1111": {
+  "pool": "robinhood_0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d",
+  "name": "TORCH / WETH 0.3%",
+  "fdv": 3152295.89806297,
+  "vol24": 65042.1479229722,
+  "reserve": 1005668.9164
+ },
+ "0xb63d07cef74be747231d601bb2faa6b252c68106": {
+  "pool": "robinhood_0xcce8dcf7c4dcfee6b6588db724240d9d6a22ee456f9387bb831c8fcea970869e",
+  "name": "FABLES / USDG",
+  "fdv": 3075737.6098211,
+  "vol24": 28781.1231585023,
+  "reserve": 209228.1737
+ },
+ "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373": {
+  "pool": "robinhood_0x75ae79fd767a7cc410ab4eed13f8d3498e878d6a",
+  "name": "ANT / USDG 0.05%",
+  "fdv": 2973880.72594629,
+  "vol24": 11291492.4377622,
+  "reserve": 840865.7694
+ },
+ "0x385f4f8ae47651ce5f58f5265395a669f8281e18": {
+  "pool": "robinhood_0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071",
+  "name": "MEME / amc",
+  "fdv": 2589712.61917257,
+  "vol24": 43912.9377521851,
+  "reserve": 594763.0641
+ },
+ "0x94641b97010608c3827fb058074889f19868ff33": {
+  "pool": "robinhood_0x338fce553e60c8b0acccde1956bc378586ef6f2935339ebae5804d429d461e44",
+  "name": "VRAX / USDG",
+  "fdv": 2447416.7994426,
+  "vol24": 89415.6398896453,
+  "reserve": 127138.9819
+ },
+ "0xe8ffd7e24187f72afb08d75b1bb13088a989a791": {
+  "pool": "robinhood_0xd64fbda67e1015df43fa5e49f02ca844729e5f94",
+  "name": "DELTA / WETH 1%",
+  "fdv": 2348382.71727806,
+  "vol24": 23271.7146028051,
+  "reserve": 274741.8628
+ },
+ "0x98096d17e191b3da1d5f99a6d7b3584351b11e18": {
+  "pool": "robinhood_0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d",
+  "name": "BONER / HIMS",
+  "fdv": 2280242.89207473,
+  "vol24": 75259.3107110883,
+  "reserve": 360408.0788
+ }
+}

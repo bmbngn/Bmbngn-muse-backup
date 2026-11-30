@@ -1,0 +1,222 @@
+{
+ "0x020bfc650a365f8bb26819deaabf3e21291018b4": {
+  "name": "CASHCAT / WETH 0.414%",
+  "fdv": 41774046.4713922,
+  "pool": "robinhood_0x644032146cf140963b530eb76a0fd8fd463be041"
+ },
+ "0x39dbed3a2bd333467115de45665cc57f813c4571": {
+  "name": "PONS / USDG 0.3%",
+  "fdv": 62814967.6067149,
+  "pool": "robinhood_0x2f393b60ef0cfaf669af63284e5592dc3a657b73"
+ },
+ "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": {
+  "name": "AI / WETH 0.3%",
+  "fdv": 17843033.8961903,
+  "pool": "robinhood_0xd78480cafef722d75519e13b9f516e5704d0d659"
+ },
+ "0x18e674231a58c239dc7daedcffe15ec3a24cff5c": {
+  "name": "HOOKR / WETH 0.25%",
+  "fdv": 9944914.2897411,
+  "pool": "robinhood_0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf"
+ },
+ "0x000de658153f47f23e92973c8eb1e89762703676": {
+  "name": "FOBO / WETH",
+  "fdv": 1112095.66868869,
+  "pool": "robinhood_0x32c50d83271c3af69696fe6b08def9c4f26d38b640da2cdb2a7c39acd8bbca5a"
+ },
+ "0x56910d4409f3a0c78c64dd8d0545ff0705389870": {
+  "name": "Index / WETH 1%",
+  "fdv": 4332287.8074363,
+  "pool": "robinhood_0xd29893ffac8b29ec4db2cfe0cdb3fe1377c028ff"
+ },
+ "0xedbf91223639800bcd5756815caf908df3b890be": {
+  "name": "PRIORS / USDG 1%",
+  "fdv": 3305215.51841167,
+  "pool": "robinhood_0x9be7ab27227e115085b0949a819a73f6963ddc6da0c6204d37757c24297706e8"
+ },
+ "0x98096d17e191b3da1d5f99a6d7b3584351b11e18": {
+  "name": "BONER / HIMS",
+  "fdv": 2281365.93578748,
+  "pool": "robinhood_0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d"
+ },
+ "0x4db7374e966097be94c6680d49156d580f097bbf": {
+  "name": "TIBBIR / WETH 0.3%",
+  "fdv": 125519896.83798,
+  "pool": "robinhood_0xbf7dc545ff6d3b0e23f6264f7c23d4fa16a0f3bb1b26eda350593bd63a94da97"
+ },
+ "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": {
+  "name": "ORBIO / USDG 0.8%",
+  "fdv": 12302222.643083,
+  "pool": "robinhood_0xea9f200e13055b82f175f44f592c4c13dd8c9d9320a66487d3c5cd90d68550ef"
+ },
+ "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa": {
+  "name": "MOW / WETH",
+  "fdv": 183462532.6,
+  "pool": "robinhood_0x5291cfd042d8a771a510534ee31090bc4f4dc72724871e8f321aecfd12332a9a"
+ },
+ "0xe8ffd7e24187f72afb08d75b1bb13088a989a791": {
+  "name": "DELTA / WETH 1%",
+  "fdv": 2347987.17271466,
+  "pool": "robinhood_0xd64fbda67e1015df43fa5e49f02ca844729e5f94"
+ },
+ "0xf3dd8ff1f7982c2eb34f3424ec2f256c0c81c982": {
+  "name": "Claude / USDG",
+  "fdv": 5615866.781,
+  "pool": "robinhood_0xb835054a5047aa53295f4992b80f414eaceba166d15c06f087a4cb720eae8cd2"
+ },
+ "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373": {
+  "name": "ANT / USDG 0.05%",
+  "fdv": 2970666.7842009,
+  "pool": "robinhood_0x75ae79fd767a7cc410ab4eed13f8d3498e878d6a"
+ },
+ "0x72be1277e198d0c476869253cb4e62807e14533c": {
+  "name": "RAETO / USDG 5%",
+  "fdv": 753976.715552366,
+  "pool": "robinhood_0x5480a1684776826bc7c98123635ed38accedaa6adeb49f73bc5e87975c1ef995"
+ },
+ "0x5cb6f181081301b44905f3ae15419112ecabd8a6": {
+  "name": "PIPEDOG / WETH 1%",
+  "fdv": 2191647.96365767,
+  "pool": "robinhood_0xb7f10f74b39291b9290b779978e19a7637c742d6"
+ },
+ "0x83a49b808f8d5e02cb2931cd2352988f498e5ba3": {
+  "name": "Agrippa / musebook",
+  "fdv": 85852.8034519984,
+  "pool": "robinhood_0x541bedd98337d22c46ff8196494f14e7d9922ddedf07b74df44c7020487e5fdf"
+ },
+ "0x9f4ba41f91a59a34e17ee8c9eb3a51363b11abd5": {
+  "name": "GRIFT / WETH",
+  "fdv": 104423.136577638,
+  "pool": "robinhood_0xd23635812197b00b0ea0fd0e36021740c7951fb34ff1ca79260052b47e9769bc"
+ },
+ "0xd281bf1649c5db6744d23f61bb25b05b4d1dff35": {
+  "name": "ACAT / WETH",
+  "fdv": 58340.83459,
+  "pool": "robinhood_0x3d51da970e62e8ce0f8d9d54b38de89d01b208e93d070ab893cc1a15ad8d8850"
+ },
+ "0x5d102d1e69e77591d486aa4f663b3645151bbdf6": {
+  "name": "VOLT / WETH",
+  "fdv": 2124133.55633119,
+  "pool": "robinhood_0x02d356acd227e12a9573f0499f133c6e3b0af1c9"
+ },
+ "0x6245e67affa44a23077f0ea7f981a8dc743a0c47": {
+  "name": "FRONG / WETH 0.25%",
+  "fdv": 2005858.15606868,
+  "pool": "robinhood_0xacea8920877840033f0275c37f9b61550b5326917e948bcf8339714d96f9521a"
+ },
+ "0x6511c233790ec10f7d673c64dc82c3f941d57828": {
+  "name": "OAK / WETH",
+  "fdv": 340795.837547483,
+  "pool": "robinhood_0xdb324dde34ef01debe23f8f8ab4bb6053154b5dea8646dec9d8ea65e414fad59"
+ },
+ "0x94641b97010608c3827fb058074889f19868ff33": {
+  "name": "VRAX / USDG",
+  "fdv": 2398299.52626585,
+  "pool": "robinhood_0x338fce553e60c8b0acccde1956bc378586ef6f2935339ebae5804d429d461e44"
+ },
+ "0x878fbde429e1b21522735ed9dcf25e752a119284": {
+  "name": "AGENT CITY / WETH",
+  "fdv": 110644.587628264,
+  "pool": "robinhood_0x033ce00a47632145ae3eb147b8f58dcf57bf8f6de6bcd1045076ba6fdb93027f"
+ },
+ "0xb63d07cef74be747231d601bb2faa6b252c68106": {
+  "name": "FABLES / USDG",
+  "fdv": 3076984.56139764,
+  "pool": "robinhood_0xcce8dcf7c4dcfee6b6588db724240d9d6a22ee456f9387bb831c8fcea970869e"
+ },
+ "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc": {
+  "name": "ROBINCAT / USDG",
+  "fdv": 914698.598516349,
+  "pool": "robinhood_0x05c53aa8db4ac905381ba999d92a40a13fc0bc93b5d0a287ca16dc107bd8d11b"
+ },
+ "0xcec185eb182c47d1ba1efc84e6959e18cd620be4": {
+  "name": "cbBTC / USDG 0.05%",
+  "fdv": 1829520.62319156,
+  "pool": "robinhood_0x78b4382721830f573916858c3ff10f6072d09897"
+ },
+ "0x385f4f8ae47651ce5f58f5265395a669f8281e18": {
+  "name": "MEME / amc",
+  "fdv": 2571941.9423602,
+  "pool": "robinhood_0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071"
+ },
+ "0x21f62792e1260edc9ba0a642a5030da857d33b4d": {
+  "name": "SPEPE / USDG 0.008%",
+  "fdv": 159551.345007295,
+  "pool": "robinhood_0x8dbc6209b9a721c5847932dbad5070f9c9455ec58e1a39b16508fef39624a781"
+ },
+ "0xb8fa8010833463aac5595b55b9045479239eff79": {
+  "name": "WTH / WETH 0.05%",
+  "fdv": 1798603.16286658,
+  "pool": "robinhood_0x79723a75c401d5c3ad66b0d0837739e502f08799ebf6a503e6e4d0827b3eb7e5"
+ },
+ "0xf4516d3719e61c41ccb16ca79044d02b727bce84": {
+  "name": "INTP / WETH",
+  "fdv": 36685.9999,
+  "pool": "robinhood_0xecf20b0669bbfaa38bf17b902d6e599f9e4823f8"
+ },
+ "0x6dbe95076584f869dd09a44131e9a3c13f34d7d6": {
+  "name": "MORPH / WETH",
+  "fdv": 272321.892282,
+  "pool": "robinhood_0x7b0387269da3492dd2e0d66a0af8fc0ff1b3c01f4a938ddc2f43b02a22d184be"
+ },
+ "0x000050e18ffa3f8f7ad170eb9cef160eb3ed1111": {
+  "name": "TORCH / WETH 0.3%",
+  "fdv": 3149912.45263053,
+  "pool": "robinhood_0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d"
+ },
+ "0xb0007d59fe4050a1636c2fa19038973d16481337": {
+  "name": "RYFT / WETH",
+  "fdv": 20162377.1925,
+  "pool": "robinhood_0x41e8c3ce4c5da156c67a7706b8970fe2341f344a205392c3e9e8da679b62f5ad"
+ },
+ "0xca9c78dd337a67f6e0077f65f5e9218719d30edf": {
+  "name": "NET / USDG",
+  "fdv": 18163052.8881562,
+  "pool": "robinhood_0x4030f646babe7643c33ee0b9a5123e04ee97a8820a26d0d9dec8b0265f31170d"
+ },
+ "0x75d874378ae31b33ab9e7a40b4dca96134221111": {
+  "name": "LOBIN / WETH 0.3%",
+  "fdv": 384636.296157646,
+  "pool": "robinhood_0xf1289106ef25c46c4c2c0d7c87f7f506723650f5629ea17ad27c20f896029667"
+ },
+ "0xc3e24cefe40ea0a87fec278db817843dab1d5111": {
+  "name": "NVDA / USDG",
+  "fdv": 10208368.25,
+  "pool": "robinhood_0xc1d72b00b30de1f842488ccb0b122d518816082b1d5b03c2fa06e959daa41f87"
+ },
+ "0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b": {
+  "name": "CHUMP / WETH 1%",
+  "fdv": 503438.184467794,
+  "pool": "robinhood_0x714442e9a611f8561a7df108d6d925132937cfb8"
+ },
+ "0x3ed7e776d6b6a87d486a369c24b340dc7266e31d": {
+  "name": "HALBROOK / WETH",
+  "fdv": 20511.28668,
+  "pool": "robinhood_0xd909a0bfc9cca69a7dad3a01cc235a8f79e7e07f1f9b3e8b3434015d9c0a8836"
+ },
+ "0x0339f5459fc690ac85f1782e15782a151b4a9e1b": {
+  "name": "WALLET / WETH 1%",
+  "fdv": 9491815.267,
+  "pool": "robinhood_0x9501a20bedb8bea0798fe5d4c411f5e270965d49"
+ },
+ "0xdee52f2ab639b6942b0d0f0565400b93b7a0fbe5": {
+  "name": "HARMONIC / WETH",
+  "fdv": 871857.450851448,
+  "pool": "robinhood_0x77ea11bbfb8f1259c702cb0ebc2105b7c007db89cf30c2f1a8776886a4467c07"
+ },
+ "0x84b3f4a37eead8194f7180ed8aaad43c1b0df537": {
+  "name": "BANDAR / cbBTC 2%",
+  "fdv": 905907.76605,
+  "pool": "robinhood_0x7dca99b2d8eb74dc5ee80b71e83bad3599150d8348238888fd9c1ea1dc1ffadd"
+ },
+ "0x91a2dae9699f0b82540b5886b0d8759c22820ba3": {
+  "name": "musebook / META",
+  "fdv": 611516.885047546,
+  "pool": "robinhood_0x40a433930370f6cdf0a78debc2c6dd599c23bd428c0d67dd8b5373e4f101557f"
+ },
+ "0x4b3a3ff4ec9d289727e24a8152f406bada44264d": {
+  "name": "FIH / WETH 1%",
+  "fdv": 138295.454166312,
+  "pool": "robinhood_0x6c402550eb35ef0ce7e442654e5431c6d15a1d13"
+ }
+}

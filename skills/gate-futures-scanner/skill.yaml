@@ -1,0 +1,5 @@
+name: "gate-futures-scanner"
+title: "Gate.io Futures Scanner"
+description: "Scan Gate.io USDT perpetuals by 7-day volume, map monthly support and resistance with a dynamic hourly lookback, and build 24-hour long or short setups with honest confidence and risk math. Use when the user asks for a Gate.io futures scan, top 25 futures, monthly S/R setups, or a 24-hour long or short call."
+category: "Work and knowledge"
+include_in_prompt: true
