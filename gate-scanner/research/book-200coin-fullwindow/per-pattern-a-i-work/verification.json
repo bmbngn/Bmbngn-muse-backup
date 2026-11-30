@@ -1,0 +1,83 @@
+{
+ "rate_mismatches": [],
+ "diff_checks": {
+  "1d": 147,
+  "3d": 141
+ },
+ "diff_mismatches": [],
+ "cells_checked": 1200,
+ "headlines": [
+  {
+   "tf": "12h",
+   "pattern": "C22",
+   "name": "Downside Gap Three Methods",
+   "win_pct": 69.3157,
+   "n": 457,
+   "n_4bar": 457,
+   "expected_win_pct": 69.32,
+   "expected_n": 457,
+   "match": true,
+   "diff_pp": 16.0474
+  },
+  {
+   "tf": "15m",
+   "pattern": "S04",
+   "name": "Bearish Three-Line Strike",
+   "win_pct": 60.9302,
+   "n": 234,
+   "n_4bar": 234,
+   "expected_win_pct": 60.93,
+   "expected_n": 234,
+   "match": true,
+   "diff_pp": 10.1919
+  },
+  {
+   "tf": "15m",
+   "pattern": "C05",
+   "name": "Three Stars in the South",
+   "win_pct": 54.3073,
+   "n": 5820,
+   "n_4bar": 5820,
+   "expected_win_pct": 54.31,
+   "expected_n": 5820,
+   "match": true,
+   "diff_pp": 5.0456
+  },
+  {
+   "tf": "12h",
+   "pattern": "C05",
+   "name": "Three Stars in the South",
+   "win_pct": 61.6099,
+   "n": 324,
+   "n_4bar": 324,
+   "expected_win_pct": 61.61,
+   "expected_n": 324,
+   "match": true,
+   "diff_pp": 14.8781
+  },
+  {
+   "tf": "4h",
+   "pattern": "C22",
+   "name": "Downside Gap Three Methods",
+   "win_pct": 57.4603,
+   "n": 958,
+   "n_4bar": 958,
+   "expected_win_pct": 57.46,
+   "expected_n": 958,
+   "match": true,
+   "diff_pp": 5.4757
+  },
+  {
+   "tf": "4h",
+   "pattern": "C05",
+   "name": "Three Stars in the South",
+   "win_pct": 53.8991,
+   "n": 881,
+   "n_4bar": 881,
+   "expected_win_pct": 53.9,
+   "expected_n": 881,
+   "match": true,
+   "diff_pp": 5.8837
+  }
+ ]
+}

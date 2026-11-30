@@ -1,0 +1,19 @@
+{
+ "coin": "LINK",
+ "evals": 49152,
+ "events": 1020,
+ "fail_anchor": 30100,
+ "fail_conf": 43553,
+ "fail_exp": 6723,
+ "fail_ratio": 32246,
+ "fail_bias": 6001,
+ "fail_reversal": 424,
+ "fail_late": 7822,
+ "long": 675,
+ "short": 345,
+ "events_fail_ev": 0,
+ "events_ob_used": 66,
+ "events_ob_gap": 860,
+ "seconds": 14.6,
+ "evals_15m": 49152
+}

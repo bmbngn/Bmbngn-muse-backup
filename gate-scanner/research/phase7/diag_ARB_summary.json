@@ -1,0 +1,19 @@
+{
+ "coin": "ARB",
+ "evals": 49152,
+ "events": 901,
+ "fail_anchor": 21251,
+ "fail_conf": 43633,
+ "fail_exp": 902,
+ "fail_ratio": 34635,
+ "fail_bias": 10730,
+ "fail_reversal": 427,
+ "fail_late": 9461,
+ "long": 334,
+ "short": 567,
+ "events_fail_ev": 0,
+ "events_ob_used": 152,
+ "events_ob_gap": 677,
+ "seconds": 14.8,
+ "evals_15m": 49152
+}

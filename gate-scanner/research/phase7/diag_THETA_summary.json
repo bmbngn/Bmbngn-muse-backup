@@ -1,0 +1,19 @@
+{
+ "coin": "THETA",
+ "evals": 49152,
+ "events": 696,
+ "fail_anchor": 26151,
+ "fail_conf": 44803,
+ "fail_exp": 1500,
+ "fail_ratio": 31854,
+ "fail_bias": 9513,
+ "fail_reversal": 442,
+ "fail_late": 8076,
+ "long": 668,
+ "short": 28,
+ "events_fail_ev": 0,
+ "events_ob_used": 14,
+ "events_ob_gap": 467,
+ "seconds": 14.5,
+ "evals_15m": 49152
+}

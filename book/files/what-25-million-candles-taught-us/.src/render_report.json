@@ -1,0 +1,119 @@
+{
+  "ok": true,
+  "pdf": "/home/hatch/workspace/goals/sellable-crypto-trading-book/files/what-25-million-candles-taught-us/what-25-million-candles-taught-us.pdf",
+  "pages": 0,
+  "pngs": [],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Noto Serif",
+      "Liberation Sans",
+      "DejaVu Sans Mono",
+      "Liberation Serif"
+    ],
+    "expected": [
+      "Liberation Sans:400",
+      "Liberation Sans:700",
+      "Noto Serif:400"
+    ]
+  },
+  "overflow": [],
+  "text_floor": [
+    {
+      "index": 0,
+      "runs": [
+        {
+          "pt": 8,
+          "chars": 4527,
+          "max_node_chars": 32,
+          "sample": "Rank"
+        },
+        {
+          "pt": 8.5,
+          "chars": 250,
+          "max_node_chars": 250,
+          "sample": "Data: Binance Vision public spot klines,"
+        },
+        {
+          "pt": 9,
+          "chars": 670,
+          "max_node_chars": 76,
+          "sample": "research/book-200coin-1000day-2026-11-28"
+        },
+        {
+          "pt": 10.5,
+          "chars": 82921,
+          "max_node_chars": 874,
+          "sample": "100 candlestick patterns, 200 coins, 1,0"
+        },
+        {
+          "pt": 13,
+          "chars": 2139,
+          "max_node_chars": 102,
+          "sample": "The Crypto Trading Patterns That Don't W"
+        },
+        {
+          "pt": 20,
+          "chars": 536,
+          "max_node_chars": 62,
+          "sample": "What 25 Million Candles Taught Us"
+        }
+      ]
+    }
+  ],
+  "image_resolution": [
+    {
+      "index": 0,
+      "images": [
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        },
+        {
+          "rendered_w": 453.5,
+          "natural_w": 1800,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        }
+      ]
+    }
+  ],
+  "gate_failures": [],
+  "advisories": []
+}

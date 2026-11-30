@@ -1,0 +1,12 @@
+{
+  "contract": "HOT_USDT",
+  "coin": "HOT",
+  "from": 1780358400,
+  "to": 1795824000,
+  "from_utc": "2026-06-02T00:00:00Z",
+  "to_utc": "2026-11-28T00:00:00Z",
+  "fetched_utc": "2026-11-28T00:43:51.678026+00:00",
+  "endpoint": "/api/v4/futures/usdt/funding_rate",
+  "n_settlements": 0,
+  "settlements": []
+}

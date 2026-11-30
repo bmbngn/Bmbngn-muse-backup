@@ -1,0 +1,14 @@
+{
+ "coin": "BTC",
+ "n_1h": 19584,
+ "n_15m": 78336,
+ "n_daily": 816,
+ "n_4h": 4896,
+ "n_train": 7176,
+ "frozen_acc": 0.502556950255695,
+ "frozen_base": 0.5722919572291958,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 1.4779288903810084e-12,
+ "ml_edge_ok": true,
+ "prep_seconds": 8.0
+}

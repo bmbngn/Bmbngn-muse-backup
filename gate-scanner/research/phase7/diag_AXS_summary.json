@@ -1,0 +1,19 @@
+{
+ "coin": "AXS",
+ "evals": 49152,
+ "events": 0,
+ "fail_anchor": 35600,
+ "fail_conf": 49152,
+ "fail_exp": 3280,
+ "fail_ratio": 30991,
+ "fail_bias": 7238,
+ "fail_reversal": 547,
+ "fail_late": 8475,
+ "long": 0,
+ "short": 0,
+ "events_fail_ev": 0,
+ "events_ob_used": 0,
+ "events_ob_gap": 0,
+ "seconds": 14.8,
+ "evals_15m": 49152
+}

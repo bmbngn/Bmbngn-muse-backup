@@ -1,0 +1,397 @@
+{
+ "1000SATS": [
+  "1000sats-ordinals"
+ ],
+ "ACE": [
+  "ace-data-cloud-2",
+  "endurance"
+ ],
+ "ACH": [
+  "alchemy-pay"
+ ],
+ "ACM": [
+  "ac-milan-fan-token"
+ ],
+ "ADX": [
+  "adex"
+ ],
+ "AGLD": [
+  "adventure-gold",
+  "spdr-gold-shares-astock"
+ ],
+ "AI": [
+  "ai-community",
+  "ai-pin",
+  "american-intelligence",
+  "any-inu",
+  "ape-intelligence",
+  "arc-inu",
+  "artificial-intelligence",
+  "artificial-inu",
+  "artificial-inu-2",
+  "artificial-inu-3",
+  "flourishing-ai-token",
+  "gensyn",
+  "sleepless-ai"
+ ],
+ "ALICE": [
+  "alice-2",
+  "alice-4",
+  "my-neighbor-alice"
+ ],
+ "ALPINE": [
+  "alpine-f1-team-fan-token"
+ ],
+ "ALT": [
+  "alt",
+  "altcoin-2",
+  "altdeer",
+  "altlayer"
+ ],
+ "API3": [
+  "api3"
+ ],
+ "ARK": [
+  "ark",
+  "ark-3",
+  "arken-world"
+ ],
+ "ARKM": [
+  "arkham"
+ ],
+ "ARPA": [
+  "arpa"
+ ],
+ "ASTR": [
+  "astar",
+  "soneium-bridged-astar-soneium"
+ ],
+ "AUCTION": [
+  "auction",
+  "house-3"
+ ],
+ "AUDIO": [
+  "audius"
+ ],
+ "BAND": [
+  "bandforband-fun",
+  "band-protocol"
+ ],
+ "BAR": [
+  "fc-barcelona-fan-token",
+  "gold-standard"
+ ],
+ "BEL": [
+  "bella-protocol",
+  "bellscoin-2",
+  "bellscoin-3"
+ ],
+ "BICO": [
+  "biconomy"
+ ],
+ "BLUR": [
+  "blur"
+ ],
+ "CELO": [
+  "celo"
+ ],
+ "CELR": [
+  "celer-network"
+ ],
+ "CHR": [
+  "chromaway"
+ ],
+ "CITY": [
+  "alpha-city-2",
+  "manchester-city-fan-token"
+ ],
+ "CKB": [
+  "nervos-network"
+ ],
+ "COTI": [
+  "coti"
+ ],
+ "CTK": [
+  "certik",
+  "cortik-ai"
+ ],
+ "CTSI": [
+  "cartesi"
+ ],
+ "CYBER": [
+  "cyberconnect",
+  "cyberpunk-city"
+ ],
+ "DEXE": [
+  "dexe"
+ ],
+ "DGB": [
+  "digibyte"
+ ],
+ "DYDX": [
+  "dydx-chain",
+  "dydx-wormhole"
+ ],
+ "DYM": [
+  "dymension"
+ ],
+ "EDU": [
+  "edu-coin"
+ ],
+ "EGLD": [
+  "elrond-erd-2"
+ ],
+ "FIDA": [
+  "bonfida"
+ ],
+ "FLOW": [
+  "flow",
+  "flow-state",
+  "pulsechain-flow",
+  "robinflow"
+ ],
+ "FLUX": [
+  "flux",
+  "zelcash"
+ ],
+ "FTT": [
+  "ftx-token"
+ ],
+ "GAS": [
+  "gas",
+  "gas-2",
+  "gas-3",
+  "gas-town"
+ ],
+ "GLMR": [
+  "moonbeam"
+ ],
+ "HIVE": [
+  "hive",
+  "hive-3",
+  "hive-protocol-2",
+  "hive-token",
+  "project-hive",
+  "solhive"
+ ],
+ "ILV": [
+  "illuvium"
+ ],
+ "IOST": [
+  "iostoken"
+ ],
+ "IOTX": [
+  "binance-peg-iotex",
+  "iotex",
+  "samsara-xstock"
+ ],
+ "IQ": [
+  "everipedia",
+  "iq6900",
+  "iq6900-2",
+  "the-xrp-bull"
+ ],
+ "JOE": [
+  "emotiguy",
+  "joe",
+  "joe-2",
+  "joe-coin"
+ ],
+ "JUV": [
+  "juventus-fan-token"
+ ],
+ "KAVA": [
+  "kava"
+ ],
+ "KNC": [
+  "kyber-network-crystal"
+ ],
+ "KSM": [
+  "kusama"
+ ],
+ "LAZIO": [
+  "lazio-fan-token"
+ ],
+ "LQTY": [
+  "liquity"
+ ],
+ "LSK": [
+  "lisk"
+ ],
+ "LUNA": [
+  "luna-by-virtuals",
+  "terra-luna-2"
+ ],
+ "MANTA": [
+  "manta-network"
+ ],
+ "MASK": [
+  "catwifmask",
+  "mask-network",
+  "nullmask"
+ ],
+ "MBL": [
+  "moviebloc"
+ ],
+ "MEME": [
+  "1-meme-can-change-your-life",
+  "memecoin-2",
+  "most-elegant-monkey-ever",
+  "mpx6900"
+ ],
+ "MINA": [
+  "mina-protocol"
+ ],
+ "MOVR": [
+  "moonriver"
+ ],
+ "MTL": [
+  "metal"
+ ],
+ "NMR": [
+  "numeraire"
+ ],
+ "OGN": [
+  "origin-protocol"
+ ],
+ "ONG": [
+  "ong"
+ ],
+ "ONT": [
+  "binance-peg-ontology",
+  "ontology"
+ ],
+ "ORDI": [
+  "ordinals"
+ ],
+ "OSMO": [
+  "osmosis"
+ ],
+ "PEOPLE": [
+  "constitutiondao",
+  "constitutiondao-wormhole"
+ ],
+ "PHA": [
+  "pha"
+ ],
+ "PIXEL": [
+  "pixelization",
+  "pixels"
+ ],
+ "PORTO": [
+  "fc-porto"
+ ],
+ "POWR": [
+  "power-ledger"
+ ],
+ "PSG": [
+  "paris-saint-germain-fan-token"
+ ],
+ "PUNDIX": [
+  "pundi-x-2"
+ ],
+ "QI": [
+  "benqi",
+  "lifemaxxing",
+  "qi-dao",
+  "qiswap",
+  "quantum-inu",
+  "quantum-inu-2"
+ ],
+ "QKC": [
+  "quark-chain"
+ ],
+ "QTUM": [
+  "qtum"
+ ],
+ "RAD": [
+  "radicle"
+ ],
+ "RARE": [
+  "superrare",
+  "superrarebears-rare"
+ ],
+ "RLC": [
+  "iexec-rlc"
+ ],
+ "RONIN": [
+  "ronin-2"
+ ],
+ "ROSE": [
+  "missrose",
+  "oasis-network",
+  "onlyrose",
+  "rosecoin",
+  "rose-finance"
+ ],
+ "RPL": [
+  "planet-labs-rstock",
+  "rocket-pool"
+ ],
+ "RVN": [
+  "ravencoin",
+  "rovyn-fi"
+ ],
+ "SANTOS": [
+  "santos-fc-fan-token"
+ ],
+ "SC": [
+  "safecircle-2",
+  "shark-cat",
+  "siacoin",
+  "silverchat",
+  "star-cat",
+  "super-cat"
+ ],
+ "SKL": [
+  "skale"
+ ],
+ "SPELL": [
+  "spell-token"
+ ],
+ "SSV": [
+  "ssv-network"
+ ],
+ "STEEM": [
+  "steem"
+ ],
+ "T": [
+  "threshold-network-token"
+ ],
+ "TFUEL": [
+  "theta-fuel"
+ ],
+ "TKO": [
+  "tokocrypto"
+ ],
+ "TRB": [
+  "tellor"
+ ],
+ "UMA": [
+  "uma"
+ ],
+ "VTHO": [
+  "vethor-token"
+ ],
+ "WAXP": [
+  "wax"
+ ],
+ "WOO": [
+  "woo",
+  "woo-network"
+ ],
+ "XAI": [
+  "sideshift-token",
+  "xai-blockchain",
+  "xai-corp"
+ ],
+ "XNO": [
+  "nano"
+ ],
+ "YGG": [
+  "yield-guild-games"
+ ],
+ "ZIL": [
+  "zilliqa"
+ ]
+}

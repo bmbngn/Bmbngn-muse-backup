@@ -1,0 +1,19 @@
+{
+ "coin": "UNI",
+ "evals": 49152,
+ "events": 0,
+ "fail_anchor": 39611,
+ "fail_conf": 49152,
+ "fail_exp": 620,
+ "fail_ratio": 31692,
+ "fail_bias": 2992,
+ "fail_reversal": 305,
+ "fail_late": 8681,
+ "long": 0,
+ "short": 0,
+ "events_fail_ev": 0,
+ "events_ob_used": 0,
+ "events_ob_gap": 0,
+ "seconds": 14.3,
+ "evals_15m": 49152
+}

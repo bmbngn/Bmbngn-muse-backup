@@ -1,0 +1,49 @@
+{
+ "strategy": "smoke-cd-probe",
+ "lives": [
+  {
+   "life": 1,
+   "start": 1.0,
+   "final": 0.987,
+   "trades": 1,
+   "wins": 0,
+   "fees_usd": 0.003,
+   "funding_usd": 0.0,
+   "gross_usd": -0.010000000000000009,
+   "net_usd": -0.013000000000000012,
+   "max_dd_pct": 1.3000000000000012,
+   "min_equity": 0.987,
+   "end_reason": "window_end",
+   "accounting_err": 0.0
+  }
+ ],
+ "counters": {
+  "events": 1,
+  "outside_window": 0,
+  "no_entry_candle": 0,
+  "entry_mismatch": 0,
+  "no_data": 0,
+  "traded": 1,
+  "skipped_coin_open": 0,
+  "skipped_cooldown": 0,
+  "skipped_cap4": 0,
+  "skipped_min_notional": 0,
+  "skipped_lives_out": 0,
+  "sl_capped_all": 0,
+  "sl_capped_traded": 0,
+  "liquidations": 0,
+  "funded_trades": 0,
+  "data_end_exits": 0
+ },
+ "total_final": 0.987,
+ "lives_used": 1,
+ "lives_burned": 0,
+ "total_deployed_usd": 1.0,
+ "return_on_deployed_pct": -1.3000000000000012,
+ "total_fees_usd": 0.003,
+ "total_funding_usd": 0.0,
+ "total_gross_usd": -0.010000000000000009,
+ "total_net_usd": -0.013000000000000012,
+ "liq_source": "phase4/liquidation.py (imported)",
+ "curve_points": 512
+}

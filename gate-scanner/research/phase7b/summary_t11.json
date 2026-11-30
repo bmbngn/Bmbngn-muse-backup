@@ -1,0 +1,49 @@
+{
+ "strategy": "t11",
+ "lives": [
+  {
+   "life": 1,
+   "start": 1.0,
+   "final": 0.6509625183119664,
+   "trades": 89,
+   "wins": 37,
+   "fees_usd": 0.2548450072909622,
+   "funding_usd": -5.621206194021844e-05,
+   "gross_usd": -0.09413626233513213,
+   "net_usd": -0.34903748168803433,
+   "max_dd_pct": 46.991876794526455,
+   "min_equity": 0.626775911008678,
+   "end_reason": "window_end",
+   "accounting_err": 7.216449660063518e-16
+  }
+ ],
+ "counters": {
+  "events": 91,
+  "outside_window": 0,
+  "no_entry_candle": 0,
+  "entry_mismatch": 0,
+  "no_data": 0,
+  "traded": 89,
+  "skipped_coin_open": 0,
+  "skipped_cooldown": 2,
+  "skipped_cap4": 0,
+  "skipped_min_notional": 0,
+  "skipped_lives_out": 0,
+  "sl_capped_all": 53,
+  "sl_capped_traded": 53,
+  "liquidations": 0,
+  "funded_trades": 49,
+  "data_end_exits": 0
+ },
+ "total_final": 0.6509625183119664,
+ "lives_used": 1,
+ "lives_burned": 0,
+ "total_deployed_usd": 1.0,
+ "return_on_deployed_pct": -34.90374816880336,
+ "total_fees_usd": 0.2548450072909622,
+ "total_funding_usd": -5.621206194021844e-05,
+ "total_gross_usd": -0.09413626233513213,
+ "total_net_usd": -0.34903748168803433,
+ "liq_source": "phase4/liquidation.py (imported)",
+ "curve_points": 512
+}

@@ -1,0 +1,19 @@
+{
+ "coin": "BTC",
+ "evals": 49152,
+ "events": 99,
+ "fail_anchor": 22387,
+ "fail_conf": 43627,
+ "fail_exp": 40681,
+ "fail_ratio": 43605,
+ "fail_bias": 9159,
+ "fail_reversal": 309,
+ "fail_late": 8269,
+ "long": 16,
+ "short": 83,
+ "events_fail_ev": 0,
+ "events_ob_used": 11,
+ "events_ob_gap": 60,
+ "seconds": 14.6,
+ "evals_15m": 49152
+}

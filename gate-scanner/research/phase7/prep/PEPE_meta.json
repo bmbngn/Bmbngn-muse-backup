@@ -1,0 +1,14 @@
+{
+ "coin": "PEPE",
+ "n_1h": 19584,
+ "n_15m": 78336,
+ "n_daily": 816,
+ "n_4h": 4896,
+ "n_train": 7176,
+ "frozen_acc": 0.4662947466294747,
+ "frozen_base": 0.5216178521617852,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 4.241940132487798e-12,
+ "ml_edge_ok": false,
+ "prep_seconds": 3.8
+}

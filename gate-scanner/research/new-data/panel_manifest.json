@@ -1,0 +1,132 @@
+{
+  "vision_funding_BTC": {
+    "rows_raw": 2373,
+    "days": 791,
+    "first": "2024-09-01",
+    "last": "2026-10-31"
+  },
+  "vision_funding_ETH": {
+    "rows_raw": 2373,
+    "days": 791,
+    "first": "2024-09-01",
+    "last": "2026-10-31"
+  },
+  "vision_funding_BNB": {
+    "rows_raw": 2373,
+    "days": 791,
+    "first": "2024-09-01",
+    "last": "2026-10-31"
+  },
+  "vision_funding_PEPE": {
+    "rows_raw": 2373,
+    "days": 791,
+    "first": "2024-09-01",
+    "last": "2026-10-31"
+  },
+  "vision_funding_SOL": {
+    "rows_raw": 2373,
+    "days": 791,
+    "first": "2024-09-01",
+    "last": "2026-10-31"
+  },
+  "vision_funding_LINK": {
+    "rows_raw": 2373,
+    "days": 791,
+    "first": "2024-09-01",
+    "last": "2026-10-31"
+  },
+  "fear_greed": {
+    "rows": 3218,
+    "first": "2018-02-01",
+    "last": "2026-11-27"
+  },
+  "defillama_stablecoins": {
+    "rows": 3286,
+    "first": "2017-11-29",
+    "last": "2026-11-27"
+  },
+  "premium_columns": [
+    "date",
+    "symbol",
+    "us_close_usd",
+    "global_close_usd",
+    "premium_pct",
+    "source"
+  ],
+  "cot_columns": [
+    "report_date",
+    "market_code",
+    "market_name",
+    "open_interest",
+    "hedge_fund_long",
+    "hedge_fund_short",
+    "institutional_long",
+    "institutional_short",
+    "other_reportable_long",
+    "other_reportable_short",
+    "small_trader_long",
+    "small_trader_short",
+    "source"
+  ],
+  "okx_nov_fill_BTC": {
+    "filled_days": 25
+  },
+  "okx_nov_fill_ETH": {
+    "filled_days": 25
+  },
+  "okx_nov_fill_BNB": {
+    "filled_days": 25
+  },
+  "okx_nov_fill_PEPE": {
+    "filled_days": 25
+  },
+  "okx_nov_fill_SOL": {
+    "filled_days": 25
+  },
+  "okx_nov_fill_LINK": {
+    "filled_days": 25
+  },
+  "premium": {
+    "rows": 6622,
+    "first": "2017-08-17",
+    "last": "2026-09-09",
+    "symbols": [
+      "BTC",
+      "ETH"
+    ]
+  },
+  "cot": {
+    "rows": 439,
+    "first": "2018-04-10",
+    "last": "2026-09-01"
+  },
+  "coinmetrics": {
+    "rows": 1634,
+    "coins": [
+      "BTC",
+      "ETH"
+    ]
+  },
+  "blockchain": {
+    "series_points": {
+      "blockchain_n-unique-addresses.json": 1627,
+      "blockchain_hash-rate.json": 1634,
+      "blockchain_transactions-per-second.json": 1500
+    }
+  },
+  "okx_short": {
+    "rows": 594,
+    "dates": [
+      "2026-08-19",
+      "2026-11-25"
+    ],
+    "coins": [
+      "BNB",
+      "BTC",
+      "ETH",
+      "LINK",
+      "PEPE",
+      "SOL"
+    ]
+  }
+}

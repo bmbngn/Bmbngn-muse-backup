@@ -1,0 +1,53 @@
+{
+  "n_days": 817,
+  "n_features": 2,
+  "bonferroni_threshold": 0.002777777777777778,
+  "bonferroni_note": "0.05/18: 16 same-day tests + 2 morning tests",
+  "mean_daily_return": 5.831817366456398e-05,
+  "up_day_share": 0.5189718482252142,
+  "correlations": [
+    {
+      "feature": "ny_morning_cloud",
+      "day_pearson_r": -0.00011406165802890314,
+      "day_pearson_p": 0.9974026853721921,
+      "day_spearman_r": 0.010005252205065443,
+      "day_spearman_p": 0.7752216293544846,
+      "pooled_pearson_r": 0.0027887139781335524,
+      "pooled_pearson_p": 0.44676629731821327,
+      "n_days": 817
+    },
+    {
+      "feature": "lon_morning_cloud",
+      "day_pearson_r": 0.026442088583083122,
+      "day_pearson_p": 0.4503842291432678,
+      "day_spearman_r": 0.03504906728091998,
+      "day_spearman_p": 0.3170257909599184,
+      "pooled_pearson_r": 0.015372554660477756,
+      "pooled_pearson_p": 2.7385918015943238e-05,
+      "n_days": 817
+    }
+  ],
+  "deciles": [
+    {
+      "variable": "London morning cloud cover",
+      "clearest_decile_mean_ret": -0.004272413077378466,
+      "cloudiest_decile_mean_ret": 0.0011114789825855086,
+      "diff_cloudiest_minus_clearest": 0.005383892059963974,
+      "welch_t": 1.1377926874414774,
+      "welch_p": 0.256677162121435,
+      "n_clearest": 83,
+      "n_cloudiest": 158
+    },
+    {
+      "variable": "New York morning cloud cover",
+      "clearest_decile_mean_ret": 0.00038524373455023174,
+      "cloudiest_decile_mean_ret": 0.002032642042899454,
+      "diff_cloudiest_minus_clearest": 0.001647398308349222,
+      "welch_t": 0.2882610262822519,
+      "welch_p": 0.7735028300736109,
+      "n_clearest": 85,
+      "n_cloudiest": 138
+    }
+  ],
+  "fetch": "one batched Open-Meteo archive call, both cities, hourly cloud_cover, timezone=auto, HTTP 200 first try"
+}

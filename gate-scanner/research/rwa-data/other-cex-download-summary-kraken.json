@@ -1,0 +1,26 @@
+{
+  "kraken|PAXG|spot|PAXGUSD": {
+    "venue": "kraken",
+    "base": "PAXG",
+    "kind": "spot",
+    "instrument": "PAXGUSD",
+    "type": "metals",
+    "status": "ok",
+    "first": "2026-10-29T05:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 715,
+    "missing_hours": 0
+  },
+  "kraken|XAUT|spot|XAUTUSD": {
+    "venue": "kraken",
+    "base": "XAUT",
+    "kind": "spot",
+    "instrument": "XAUTUSD",
+    "type": "metals",
+    "status": "ok",
+    "first": "2026-10-29T05:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 715,
+    "missing_hours": 0
+  }
+}

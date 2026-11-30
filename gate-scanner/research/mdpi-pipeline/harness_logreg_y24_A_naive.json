@@ -1,0 +1,246 @@
+{
+ "per_coin": {
+  "BTC": {
+   "n": 5220,
+   "auc": 0.49174554268994103,
+   "auc_lo": 0.47641042003104467,
+   "auc_hi": 0.5060575918140049,
+   "acc": 0.49444444444444446,
+   "acc_lo": 0.48089025975345906,
+   "acc_hi": 0.5080068002186503,
+   "baseline": 0.5022988505747126,
+   "n_pos": 2598,
+   "test_days": 220
+  },
+  "ETH": {
+   "n": 5220,
+   "auc": 0.5533735497422996,
+   "auc_lo": 0.5379307191994251,
+   "auc_hi": 0.5691093025861738,
+   "acc": 0.5515325670498085,
+   "acc_lo": 0.5380077178033419,
+   "acc_hi": 0.5649816224553674,
+   "baseline": 0.5021072796934866,
+   "n_pos": 2599,
+   "test_days": 220
+  },
+  "BNB": {
+   "n": 5220,
+   "auc": 0.5349742370194214,
+   "auc_lo": 0.5197662183957684,
+   "auc_hi": 0.5495541011637637,
+   "acc": 0.5164750957854406,
+   "acc_lo": 0.5029112306631838,
+   "acc_hi": 0.5300147294195262,
+   "baseline": 0.5,
+   "n_pos": 2610,
+   "test_days": 220
+  },
+  "PEPE": {
+   "n": 5220,
+   "auc": 0.524966928086633,
+   "auc_lo": 0.5084231389641432,
+   "auc_hi": 0.5418886287231691,
+   "acc": 0.5346743295019157,
+   "acc_lo": 0.5211223431976638,
+   "acc_hi": 0.548175316976412,
+   "baseline": 0.5432950191570881,
+   "n_pos": 2384,
+   "test_days": 220
+  },
+  "SOL": {
+   "n": 5220,
+   "auc": 0.4895449902676868,
+   "auc_lo": 0.4751287710400334,
+   "auc_hi": 0.5055758418953777,
+   "acc": 0.5193486590038314,
+   "acc_lo": 0.5057854720177222,
+   "acc_hi": 0.532883388079414,
+   "baseline": 0.5231800766283525,
+   "n_pos": 2489,
+   "test_days": 220
+  },
+  "LINK": {
+   "n": 5220,
+   "auc": 0.5400779171138325,
+   "auc_lo": 0.5239681744214856,
+   "auc_hi": 0.5553602454742108,
+   "acc": 0.5291187739463602,
+   "acc_lo": 0.5155612496538916,
+   "acc_hi": 0.5426334704922936,
+   "baseline": 0.5191570881226053,
+   "n_pos": 2510,
+   "test_days": 220
+  }
+ },
+ "pooled": {
+  "n": 31320,
+  "auc": 0.5218794627424396,
+  "auc_lo": 0.5153318535462186,
+  "auc_hi": 0.52866748999205,
+  "acc": 0.5242656449553001,
+  "acc_lo": 0.5187320138083845,
+  "acc_hi": 0.5297933241565476,
+  "baseline": 0.5150063856960408,
+  "n_pos": 15190,
+  "test_days": 1320
+ },
+ "accounting": {
+  "BTC": [
+   {
+    "fold": 0,
+    "b": 0.6,
+    "test_n": 1740,
+    "train_before": 10440,
+    "train_after": 10440,
+    "purged_rows": 0
+   },
+   {
+    "fold": 1,
+    "b": 0.75,
+    "test_n": 1740,
+    "train_before": 13050,
+    "train_after": 13050,
+    "purged_rows": 0
+   },
+   {
+    "fold": 2,
+    "b": 0.9,
+    "test_n": 1740,
+    "train_before": 15660,
+    "train_after": 15660,
+    "purged_rows": 0
+   }
+  ],
+  "ETH": [
+   {
+    "fold": 0,
+    "b": 0.6,
+    "test_n": 1740,
+    "train_before": 10440,
+    "train_after": 10440,
+    "purged_rows": 0
+   },
+   {
+    "fold": 1,
+    "b": 0.75,
+    "test_n": 1740,
+    "train_before": 13050,
+    "train_after": 13050,
+    "purged_rows": 0
+   },
+   {
+    "fold": 2,
+    "b": 0.9,
+    "test_n": 1740,
+    "train_before": 15660,
+    "train_after": 15660,
+    "purged_rows": 0
+   }
+  ],
+  "BNB": [
+   {
+    "fold": 0,
+    "b": 0.6,
+    "test_n": 1740,
+    "train_before": 10440,
+    "train_after": 10440,
+    "purged_rows": 0
+   },
+   {
+    "fold": 1,
+    "b": 0.75,
+    "test_n": 1740,
+    "train_before": 13050,
+    "train_after": 13050,
+    "purged_rows": 0
+   },
+   {
+    "fold": 2,
+    "b": 0.9,
+    "test_n": 1740,
+    "train_before": 15660,
+    "train_after": 15660,
+    "purged_rows": 0
+   }
+  ],
+  "PEPE": [
+   {
+    "fold": 0,
+    "b": 0.6,
+    "test_n": 1740,
+    "train_before": 10440,
+    "train_after": 10440,
+    "purged_rows": 0
+   },
+   {
+    "fold": 1,
+    "b": 0.75,
+    "test_n": 1740,
+    "train_before": 13050,
+    "train_after": 13050,
+    "purged_rows": 0
+   },
+   {
+    "fold": 2,
+    "b": 0.9,
+    "test_n": 1740,
+    "train_before": 15660,
+    "train_after": 15660,
+    "purged_rows": 0
+   }
+  ],
+  "SOL": [
+   {
+    "fold": 0,
+    "b": 0.6,
+    "test_n": 1740,
+    "train_before": 10440,
+    "train_after": 10440,
+    "purged_rows": 0
+   },
+   {
+    "fold": 1,
+    "b": 0.75,
+    "test_n": 1740,
+    "train_before": 13050,
+    "train_after": 13050,
+    "purged_rows": 0
+   },
+   {
+    "fold": 2,
+    "b": 0.9,
+    "test_n": 1740,
+    "train_before": 15660,
+    "train_after": 15660,
+    "purged_rows": 0
+   }
+  ],
+  "LINK": [
+   {
+    "fold": 0,
+    "b": 0.6,
+    "test_n": 1740,
+    "train_before": 10440,
+    "train_after": 10440,
+    "purged_rows": 0
+   },
+   {
+    "fold": 1,
+    "b": 0.75,
+    "test_n": 1740,
+    "train_before": 13050,
+    "train_after": 13050,
+    "purged_rows": 0
+   },
+   {
+    "fold": 2,
+    "b": 0.9,
+    "test_n": 1740,
+    "train_before": 15660,
+    "train_after": 15660,
+    "purged_rows": 0
+   }
+  ]
+ }
+}

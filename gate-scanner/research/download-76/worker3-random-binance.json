@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "SUN",
+    "category": "random",
+    "rank": 130,
+    "note": "Draw 3. Sun Token (sun-token). Binance SUNUSDT TRADING. Monthly 1h klines continuous 2024-09..2026-10 (26/26 months) \u2014 full coverage back to Sep 2024."
+  },
+  {
+    "symbol": "2Z",
+    "category": "random",
+    "rank": 251,
+    "note": "Draw 5. DoubleZero (doublezero). Binance 2ZUSDT TRADING. Monthly 1h klines continuous 2025-10..2026-10 (13 months) \u2014 listed Oct 2025, no data before that."
+  },
+  {
+    "symbol": "PROS",
+    "category": "random",
+    "rank": 252,
+    "note": "Draw 6. Pharos (pharos-network). Binance PROSUSDT exists but status BREAK (halted/delisted). Monthly 1h klines continuous 2024-09..2025-04 only (8 months), nothing after Apr 2025 \u2014 PARTIAL COVERAGE, delisted ~May 2025. Coordinator: consider swapping for next reserve (JUP) if full-window coverage is required."
+  },
+  {
+    "symbol": "S",
+    "category": "random",
+    "rank": 207,
+    "note": "Draw 8. Sonic (sonic-3, ex-Fantom). Binance SUSDT TRADING. Monthly 1h klines continuous 2025-01..2026-10 (22 months) \u2014 listed Jan 2025 at the FTM->S rebrand, no data before that."
+  },
+  {
+    "symbol": "POL",
+    "category": "random",
+    "rank": 76,
+    "note": "Draw 9. POL ex-MATIC (polygon-ecosystem-token). Binance POLUSDT TRADING. Monthly 1h klines continuous 2024-09..2026-10 (26/26 months) \u2014 full coverage back to Sep 2024."
+  },
+  {
+    "symbol": "TRUMP",
+    "category": "random",
+    "rank": 137,
+    "note": "Draw 11, replacement for CRX (draw 1, no Binance pair). Official Trump (official-trump). Binance TRUMPUSDT TRADING. Monthly 1h klines continuous 2025-01..2026-10 (22 months) \u2014 launched Jan 2025, no data before that."
+  },
+  {
+    "symbol": "PYTH",
+    "category": "random",
+    "rank": 111,
+    "note": "Draw 13, replacement for BDX (draw 2, no Binance pair). Pyth Network (pyth-network). Binance PYTHUSDT TRADING. Monthly 1h klines continuous 2024-09..2026-10 (26/26 months) \u2014 full coverage back to Sep 2024."
+  },
+  {
+    "symbol": "TWT",
+    "category": "random",
+    "rank": 205,
+    "note": "Draw 15, replacement for KOGE (draw 4, no Binance pair). Trust Wallet (trust-wallet-token). Binance TWTUSDT TRADING. Monthly 1h klines continuous 2024-09..2026-10 (26/26 months) \u2014 full coverage back to Sep 2024."
+  },
+  {
+    "symbol": "BONK",
+    "category": "random",
+    "rank": 155,
+    "note": "Draw 16, replacement for PI (draw 7, no Binance pair). Bonk (bonk). Binance BONKUSDT TRADING. Monthly 1h klines continuous 2024-09..2026-10 (26/26 months) \u2014 full coverage back to Sep 2024."
+  },
+  {
+    "symbol": "ENA",
+    "category": "random",
+    "rank": 54,
+    "note": "Draw 17, replacement for RLB (draw 10, no Binance pair). Ethena (ethena). Binance ENAUSDT TRADING. Monthly 1h klines continuous 2024-09..2026-10 (26/26 months) \u2014 full coverage back to Sep 2024."
+  }
+]

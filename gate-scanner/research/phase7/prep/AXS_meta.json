@@ -1,0 +1,14 @@
+{
+ "coin": "AXS",
+ "n_1h": 19608,
+ "n_15m": 78432,
+ "n_daily": 817,
+ "n_4h": 4902,
+ "n_train": 7176,
+ "frozen_acc": 0.4904695490469549,
+ "frozen_base": 0.5611343561134357,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 9.379164112033322e-12,
+ "ml_edge_ok": false,
+ "prep_seconds": 3.8
+}

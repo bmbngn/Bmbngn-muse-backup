@@ -1,0 +1,14 @@
+{
+ "coin": "QNT",
+ "n_1h": 19608,
+ "n_15m": 78432,
+ "n_daily": 817,
+ "n_4h": 4902,
+ "n_train": 7176,
+ "frozen_acc": 0.48953974895397484,
+ "frozen_base": 0.5848442584844258,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 1.9610979506978765e-12,
+ "ml_edge_ok": false,
+ "prep_seconds": 3.9
+}

@@ -1,0 +1,81 @@
+{
+ "btc_1h": {
+  "label": "btc_1h",
+  "channels": 11,
+  "touches_total": 18,
+  "touches_resolved": 12,
+  "lower": {
+   "n": 5,
+   "rate": 1.0
+  },
+  "upper": {
+   "n": 7,
+   "rate": 0.7142857142857143
+  },
+  "pooled": {
+   "n": 12,
+   "rate": 0.8333333333333334
+  },
+  "lower_split": [
+   [
+    5,
+    1.0
+   ],
+   [
+    0,
+    null
+   ]
+  ],
+  "upper_split": [
+   [
+    5,
+    0.6
+   ],
+   [
+    2,
+    1.0
+   ]
+  ],
+  "breakouts": 11,
+  "breakouts_scored": 11,
+  "breakout_acc": 0.2727272727272727,
+  "breakout_mean_signed_ret": -0.007602163570759252,
+  "breakout_acc_split": [
+   9,
+   0.2222222222222222,
+   2,
+   0.5
+  ],
+  "base_24h_up": 0.5126278118609406,
+  "breakout_up_acc": 0.6,
+  "breakout_up_n": 5,
+  "breakout_dn_acc": 0.0,
+  "breakout_dn_n": 6,
+  "months": 26.773981603153743,
+  "bars": 19584,
+  "random_pooled": {
+   "n": 12,
+   "rate": 0.9166666666666666
+  },
+  "flat_pooled": {
+   "n": 11,
+   "rate": 0.9090909090909091
+  },
+  "random_lower": {
+   "n": 7,
+   "rate": 0.8571428571428571
+  },
+  "random_upper": {
+   "n": 5,
+   "rate": 1.0
+  },
+  "flat_lower": {
+   "n": 4,
+   "rate": 1.0
+  },
+  "flat_upper": {
+   "n": 7,
+   "rate": 0.8571428571428571
+  }
+ }
+}

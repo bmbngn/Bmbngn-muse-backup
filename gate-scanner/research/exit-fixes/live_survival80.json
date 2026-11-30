@@ -1,0 +1,58 @@
+{
+ "ETH": {
+  "n_entries": 1598,
+  "dist_80pct_survival": 4.3,
+  "bars": 19608,
+  "first_bar": "2024-09-01T00:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ },
+ "SOL": {
+  "n_entries": 1879,
+  "dist_80pct_survival": 4.67,
+  "bars": 19608,
+  "first_bar": "2024-09-01T00:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ },
+ "XRP": {
+  "n_entries": 1797,
+  "dist_80pct_survival": 4.34,
+  "bars": 19608,
+  "first_bar": "2024-09-01T00:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ },
+ "HYPE": {
+  "n_entries": 145,
+  "dist_80pct_survival": 5.71,
+  "bars": 1525,
+  "first_bar": "2026-09-24T11:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ },
+ "NEAR": {
+  "n_entries": 2069,
+  "dist_80pct_survival": 6.58,
+  "bars": 19608,
+  "first_bar": "2024-09-01T00:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ },
+ "UNI": {
+  "n_entries": 1845,
+  "dist_80pct_survival": 6.32,
+  "bars": 19608,
+  "first_bar": "2024-09-01T00:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ },
+ "INIT": {
+  "n_entries": 1338,
+  "dist_80pct_survival": 8.57,
+  "bars": 13957,
+  "first_bar": "2025-04-24T11:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ },
+ "PYTH": {
+  "n_entries": 1974,
+  "dist_80pct_survival": 6.82,
+  "bars": 19608,
+  "first_bar": "2024-09-01T00:00:00+00:00",
+  "last_bar": "2026-11-26T23:00:00+00:00"
+ }
+}

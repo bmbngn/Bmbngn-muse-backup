@@ -1,0 +1,140 @@
+{
+ "s2_cot_trio": {
+  "strategy": "s2_cot_trio",
+  "kind": "s2",
+  "life_threshold": 0.5,
+  "signals_total": 2872,
+  "candidates_slot": 2872,
+  "dropped_no_bars": 0,
+  "skips": {
+   "cap4": 421
+  },
+  "stopped_all_lives_burned": true,
+  "lives_used": 3,
+  "lives": [
+   {
+    "life": 1,
+    "final_capital_net": 0.483561,
+    "burned": true,
+    "stranded_zombie": false,
+    "trades": 20,
+    "win_rate": 0.25,
+    "max_dd_pct": 52.88,
+    "gross_usd": -0.469291,
+    "fees_usd": 0.047148,
+    "funding_usd": 0.0,
+    "net_usd": -0.516439
+   },
+   {
+    "life": 2,
+    "final_capital_net": 0.472225,
+    "burned": true,
+    "stranded_zombie": false,
+    "trades": 49,
+    "win_rate": 0.3061,
+    "max_dd_pct": 64.05,
+    "gross_usd": -0.401648,
+    "fees_usd": 0.126127,
+    "funding_usd": 0.0,
+    "net_usd": -0.527775
+   },
+   {
+    "life": 3,
+    "final_capital_net": 0.4528,
+    "burned": true,
+    "stranded_zombie": false,
+    "trades": 148,
+    "win_rate": 0.4054,
+    "max_dd_pct": 82.32,
+    "gross_usd": 0.066122,
+    "fees_usd": 0.613322,
+    "funding_usd": 0.0,
+    "net_usd": -0.5472
+   }
+  ],
+  "total_final_net_across_lives": 1.408586,
+  "trades": 217,
+  "wins": 80,
+  "win_rate": 0.3687,
+  "max_dd_pct": 82.32,
+  "gross_usd": -0.804817,
+  "fees_usd": 0.786597,
+  "funding_usd": 0.0,
+  "net_usd": -1.591414,
+  "liquidations": 0,
+  "sl_exits": 97,
+  "stops_tightened": 217,
+  "accounting_verification": [
+   {
+    "life": 1,
+    "sum_net": -0.516439,
+    "final_minus_1": -0.516439,
+    "residual": 0.0,
+    "ok_4dp": true
+   },
+   {
+    "life": 2,
+    "sum_net": -0.527775,
+    "final_minus_1": -0.527775,
+    "residual": -0.0,
+    "ok_4dp": true
+   },
+   {
+    "life": 3,
+    "sum_net": -0.5472,
+    "final_minus_1": -0.5472,
+    "residual": -0.0,
+    "ok_4dp": true
+   }
+  ]
+ },
+ "s3_okx_oi": {
+  "strategy": "s3_okx_oi",
+  "kind": "s3",
+  "life_threshold": 0.5,
+  "signals_total": 61,
+  "candidates_slot": 61,
+  "dropped_no_bars": 0,
+  "skips": {
+   "cap4": 3
+  },
+  "stopped_all_lives_burned": false,
+  "lives_used": 1,
+  "lives": [
+   {
+    "life": 1,
+    "final_capital_net": 1.103086,
+    "burned": false,
+    "stranded_zombie": false,
+    "trades": 58,
+    "win_rate": 0.431,
+    "max_dd_pct": 35.96,
+    "gross_usd": 0.290785,
+    "fees_usd": 0.183294,
+    "funding_usd": 0.004405,
+    "net_usd": 0.103086
+   }
+  ],
+  "total_final_net_across_lives": 1.103086,
+  "trades": 58,
+  "wins": 25,
+  "win_rate": 0.431,
+  "max_dd_pct": 35.96,
+  "gross_usd": 0.290785,
+  "fees_usd": 0.183294,
+  "funding_usd": 0.004405,
+  "net_usd": 0.103086,
+  "liquidations": 0,
+  "sl_exits": 28,
+  "stops_tightened": 23,
+  "accounting_verification": [
+   {
+    "life": 1,
+    "sum_net": 0.103086,
+    "final_minus_1": 0.103086,
+    "residual": 0.0,
+    "ok_4dp": true
+   }
+  ]
+ }
+}

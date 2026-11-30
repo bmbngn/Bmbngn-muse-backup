@@ -1,0 +1,46 @@
+{
+ "s1_control": {
+  "n": 8,
+  "wins": 6,
+  "win_rate": 0.75,
+  "max_dd_pct": 0.08418238993710292,
+  "skipped": 3,
+  "final_net": 1.0195956791601317,
+  "final_gross": 1.0208168722501316,
+  "mean_pnl_net_pct": 2.4313532713476596,
+  "identity_diff": 1.942890293094024e-16
+ },
+ "s8_w80": {
+  "n": 8,
+  "wins": 4,
+  "win_rate": 0.5,
+  "max_dd_pct": 0.19719937152750736,
+  "skipped": 3,
+  "final_net": 1.0115334557604785,
+  "final_gross": 1.0127461959686375,
+  "mean_pnl_net_pct": 1.4370536702019252,
+  "identity_diff": -3.712308238590367e-16
+ },
+ "s4_channel_fade": {
+  "n": 189,
+  "wins": 103,
+  "win_rate": 0.544973544973545,
+  "max_dd_pct": 3.1231413854567043,
+  "skipped": 17,
+  "final_net": 0.991876888470256,
+  "final_gross": 1.020398097705008,
+  "mean_pnl_net_pct": -0.0421115142989035,
+  "identity_diff": 4.683753385137379e-16
+ },
+ "s5_triple_sweep": {
+  "n": 1658,
+  "wins": 726,
+  "win_rate": 0.4378769601930036,
+  "max_dd_pct": 5.5057251745537705,
+  "skipped": 8143,
+  "final_net": 0.9792866366832277,
+  "final_gross": 1.249032326662312,
+  "mean_pnl_net_pct": -0.011881785283474028,
+  "identity_diff": -6.501743587961073e-15
+ }
+}

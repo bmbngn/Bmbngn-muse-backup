@@ -1,0 +1,51 @@
+{
+ "method": "DOOR 1b forward test. Frozen S1 rule from workerB1_s1_design.md (A1 variant (c)): 4h single-bar drop <= -10%, tradeable only if >=1 prior such signal (any coin, strictly earlier ts) in the last 16h; 1% of equity per trade, no concurrent cap, one position per coin, hold exactly 4 bars, exit at close; 0.15% round-trip fees (0.075%/leg); fill at close, zero slippage; kill-switch equity < $8. Forward run: fresh $10, entries only for signals with close-time >= 2026-11-26 00:00 UTC; priors from full global signal history (B1 second-half convention). Positions whose i+4 exit bar does not exist are liquidated at the last in-window close (forced-end, B1 convention). NO rule was changed, tuned, or re-derived.",
+ "data": {
+  "location": "~/workspace/gate-scanner/research/data/ (daily zips 2026-11-26 and 2026-11-27 added per coin/interval; 2026-11-28 daily zips 404 on Binance Vision \u2014 not published yet)",
+  "forward_window_bars": "4h bars opening 2026-11-26 00:00 UTC through 2026-11-27 20:00 UTC (last close 2026-11-28 00:00 UTC)",
+  "last_4h_bar_open": "2026-11-27 20:00 UTC",
+  "last_4h_bar_close": "2026-11-27 23:59 UTC",
+  "coins_with_4h_data": 100,
+  "total_signals_all_history": 664,
+  "forward_signals_all": 0,
+  "forward_first_legs": 0,
+  "forward_later_legs": 0
+ },
+ "replication_check_original_window": {
+  "b1_reference": {
+   "final_capital": 13.6564,
+   "trades": 371,
+   "win_rate": 0.7709,
+   "max_drawdown_pct": -0.9
+  },
+  "this_run": {
+   "final_capital": 13.6564,
+   "trades": 371,
+   "wins": 286,
+   "signals_seen": 664,
+   "skipped_first_legs": 266,
+   "skipped_holding": 27
+  },
+  "note": "Replication run uses the extended data but entries/exits capped at the original window end (26 Nov 2026 00:00 UTC); small differences vs B1 would come only from exit-bar availability at the window edge."
+ },
+ "forward": {
+  "variant": "forward_2026-11-26_to_last_bar",
+  "final_capital": 10.0,
+  "return_pct": 0.0,
+  "trades": 0,
+  "wins_count": 0,
+  "losses_count": 0,
+  "mean_net_per_trade": null,
+  "worst_trade": null,
+  "best_trade": null,
+  "signals_seen": 0,
+  "skipped_rule_first_legs": 0,
+  "skipped_holding": 0,
+  "forced_end_exits": 0,
+  "kill_switch_triggered": false,
+  "kill_switch_time": null,
+  "peak_concurrent_positions": 0,
+  "signals_detail": [],
+  "trades_detail": []
+ }
+}

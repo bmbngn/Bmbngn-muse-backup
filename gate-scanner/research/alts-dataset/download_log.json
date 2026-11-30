@@ -1,0 +1,182 @@
+{
+ "TAOUSDT": {
+  "category": "AI",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 50.5
+ },
+ "RENDERUSDT": {
+  "category": "AI",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 101.9
+ },
+ "FETUSDT": {
+  "category": "AI",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 153.0
+ },
+ "AXSUSDT": {
+  "category": "Gaming",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 203.8
+ },
+ "SANDUSDT": {
+  "category": "Gaming",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 254.3
+ },
+ "IMXUSDT": {
+  "category": "Gaming",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 304.6
+ },
+ "ARBUSDT": {
+  "category": "Layer-2",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 355.9
+ },
+ "OPUSDT": {
+  "category": "Layer-2",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 408.9
+ },
+ "STRKUSDT": {
+  "category": "Layer-2",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 459.1
+ },
+ "PENDLEUSDT": {
+  "category": "RWA",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 508.5
+ },
+ "QNTUSDT": {
+  "category": "RWA",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 557.7
+ },
+ "POLYXUSDT": {
+  "category": "RWA",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 605.7
+ },
+ "FILUSDT": {
+  "category": "DePIN",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 653.4
+ },
+ "ARUSDT": {
+  "category": "DePIN",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 704.5
+ },
+ "THETAUSDT": {
+  "category": "DePIN",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 758.0
+ },
+ "UNIUSDT": {
+  "category": "DeFi",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 810.7
+ },
+ "AAVEUSDT": {
+  "category": "DeFi",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 862.0
+ },
+ "INJUSDT": {
+  "category": "DeFi",
+  "downloaded": 156,
+  "already_present": 0,
+  "failures": {
+   "http404": 3
+  },
+  "total_jobs": 159,
+  "elapsed_s": 911.9
+ }
+}

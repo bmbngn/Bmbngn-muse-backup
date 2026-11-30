@@ -1,0 +1,106 @@
+{
+ "v1_feat_maxdiff": {
+  "BTC": 1.4779288903810084e-12,
+  "ETH": 4.440892098500626e-12,
+  "BNB": 2.5721647034515627e-12,
+  "PEPE": 4.241940132487798e-12,
+  "SOL": 1.3073986337985843e-12,
+  "LINK": 7.403855306620244e-12,
+  "TAO": 4.68247662865906e-12,
+  "RENDER": 7.965184067870723e-12,
+  "FET": 6.45172804070171e-12,
+  "AXS": 9.379164112033322e-12,
+  "SAND": 5.8832938520936295e-12,
+  "IMX": 1.9703350062627578e-11,
+  "ARB": 4.980904577678302e-12,
+  "OP": 4.931166586175095e-12,
+  "STRK": 8.363087999896379e-12,
+  "PENDLE": 5.286437954055145e-12,
+  "QNT": 1.9610979506978765e-12,
+  "POLYX": 8.427036846114788e-12,
+  "FIL": 1.0537348771322286e-11,
+  "AR": 5.343281372915953e-12,
+  "THETA": 4.916955731459893e-12,
+  "UNI": 2.7782220968219917e-12,
+  "AAVE": 3.346656285430072e-12,
+  "INJ": 3.637978807091713e-12
+ },
+ "v2": {
+  "acc_mine": 0.6121212121212122,
+  "acc_real": 0.6121212121212122,
+  "base_mine": 0.596969696969697,
+  "base_real": 0.596969696969697,
+  "diff": 0.0
+ },
+ "v3": {
+  "n": 195,
+  "mismatches": [],
+  "max_rel_price_diff": 1.5641536459304307e-13,
+  "max_conf_diff": 0.049645736582697,
+  "n_events_mine": 75,
+  "n_events_scan": 75,
+  "n_events_both": 75,
+  "n_events_mine_only": 0,
+  "n_events_scan_only_ev": 0,
+  "n_mismatch_points": 0
+ },
+ "v4": {
+  "checked": 200,
+  "mismatches": 0
+ },
+ "v5": {
+  "checked": 60,
+  "max_abs_diff": 4.0101255649460654e-13,
+  "max_rsi_abs_diff": 0.0
+ },
+ "v6": [
+  {
+   "coin": "BTC",
+   "ts": "2025-11-08T13:00:00Z",
+   "side": "SHORT",
+   "entry": 102065.14,
+   "raw_15m_close": 102065.14,
+   "entry_matches_raw_close": true,
+   "sl_correct_side": true,
+   "tps_correct_side": true,
+   "tier_bar_met": true,
+   "conf": 72.9,
+   "exp": 1.93,
+   "ratio": 1.07,
+   "N": 130,
+   "bias": "SHORT"
+  },
+  {
+   "coin": "ETH",
+   "ts": "2025-11-02T21:15:00Z",
+   "side": "SHORT",
+   "entry": 3851.24,
+   "raw_15m_close": 3851.24,
+   "entry_matches_raw_close": true,
+   "sl_correct_side": true,
+   "tps_correct_side": true,
+   "tier_bar_met": true,
+   "conf": 75.8,
+   "exp": 2.47,
+   "ratio": 2.56,
+   "N": 121,
+   "bias": "SHORT"
+  },
+  {
+   "coin": "SOL",
+   "ts": "2025-12-17T08:30:00Z",
+   "side": "LONG",
+   "entry": 127.3,
+   "raw_15m_close": 127.3,
+   "entry_matches_raw_close": true,
+   "sl_correct_side": true,
+   "tps_correct_side": true,
+   "tier_bar_met": true,
+   "conf": 75.7,
+   "exp": 2.57,
+   "ratio": 1.21,
+   "N": 17,
+   "bias": "LONG"
+  }
+ ]
+}

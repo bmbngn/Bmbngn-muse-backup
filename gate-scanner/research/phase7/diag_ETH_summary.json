@@ -1,0 +1,19 @@
+{
+ "coin": "ETH",
+ "evals": 49152,
+ "events": 322,
+ "fail_anchor": 31519,
+ "fail_conf": 44548,
+ "fail_exp": 22143,
+ "fail_ratio": 32606,
+ "fail_bias": 5621,
+ "fail_reversal": 508,
+ "fail_late": 7657,
+ "long": 120,
+ "short": 202,
+ "events_fail_ev": 0,
+ "events_ob_used": 16,
+ "events_ob_gap": 290,
+ "seconds": 14.5,
+ "evals_15m": 49152
+}

@@ -1,0 +1,14 @@
+{
+ "coin": "SOL",
+ "n_1h": 19584,
+ "n_15m": 78336,
+ "n_daily": 816,
+ "n_4h": 4896,
+ "n_train": 7176,
+ "frozen_acc": 0.5118549511854952,
+ "frozen_base": 0.5174337517433751,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 1.3073986337985843e-12,
+ "ml_edge_ok": true,
+ "prep_seconds": 4.0
+}

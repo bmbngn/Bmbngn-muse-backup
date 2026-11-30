@@ -1,0 +1,14 @@
+{
+ "coin": "LINK",
+ "n_1h": 19584,
+ "n_15m": 78336,
+ "n_daily": 816,
+ "n_4h": 4896,
+ "n_train": 7176,
+ "frozen_acc": 0.5253370525337052,
+ "frozen_base": 0.5332403533240353,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 7.403855306620244e-12,
+ "ml_edge_ok": true,
+ "prep_seconds": 4.0
+}

@@ -1,0 +1,224 @@
+{
+ "C01": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C02": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C03": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C04": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C05": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C06": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C07": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C08": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C09": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C10": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C11": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C12": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C13": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C14": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C15": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C16": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C17": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C18": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C19": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C20": {
+  "replaced": {
+   "winner1": "UNI 4h 2026-06-17 08:00",
+   "winner2": "ADA 15m 2026-02-11 14:15"
+  },
+  "missing": [],
+  "loads": 90
+ },
+ "C21": {
+  "replaced": {
+   "winner2": "ADA 15m 2026-09-11 13:00"
+  },
+  "missing": [],
+  "loads": 41
+ },
+ "C22": {
+  "replaced": {},
+  "missing": [
+   "winner2"
+  ],
+  "loads": 90
+ },
+ "C23": {
+  "replaced": {},
+  "note": "SHORTFALL: no v2.1 winner exists (pooled WITH n=0); winners kept as shape examples only, shortfall recorded"
+ },
+ "C24": {
+  "replaced": {},
+  "missing": [
+   "winner1",
+   "winner2"
+  ],
+  "loads": 90
+ },
+ "C25": {
+  "replaced": {
+   "winner1": "SOL 15m 2026-03-15 21:45"
+  },
+  "missing": [],
+  "loads": 23
+ },
+ "C26": {
+  "replaced": {},
+  "missing": [
+   "winner2"
+  ],
+  "loads": 90
+ },
+ "C27": {
+  "replaced": {
+   "winner1": "ETH 1h 2026-02-05 12:00"
+  },
+  "missing": [],
+  "loads": 11
+ },
+ "C28": {
+  "replaced": {},
+  "missing": [
+   "winner1"
+  ],
+  "loads": 90
+ },
+ "C29": {
+  "replaced": {
+   "winner2": "BTC 1h 2026-09-02 18:00"
+  },
+  "missing": [],
+  "loads": 1
+ },
+ "C30": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C31": {
+  "replaced": {
+   "winner1": "BTC 12h 2026-05-26 12:00",
+   "winner2": "BTC 1d 2026-03-26 00:00"
+  },
+  "missing": [],
+  "loads": 4
+ },
+ "C32": {
+  "replaced": {},
+  "missing": [
+   "winner1"
+  ],
+  "loads": 90
+ },
+ "C33": {
+  "replaced": {
+   "winner2": "BNB 12h 2026-02-19 12:00"
+  },
+  "missing": [],
+  "loads": 14
+ },
+ "C34": {
+  "replaced": {
+   "winner1": "SOL 1h 2026-01-08 14:00",
+   "winner2": "SOL 4h 2026-07-13 20:00"
+  },
+  "missing": [],
+  "loads": 21
+ },
+ "C35": {
+  "replaced": {},
+  "note": "all charts kept"
+ },
+ "C36": {
+  "replaced": {
+   "winner1": "ATOM 1h 2025-04-30 11:00",
+   "winner2": "ATOM 4h 2025-08-17 20:00"
+  },
+  "missing": [],
+  "loads": 90
+ },
+ "C37": {
+  "replaced": {
+   "winner1": "AVAX 15m 2025-08-20 14:15",
+   "winner2": "AVAX 1h 2026-04-16 15:00"
+  },
+  "missing": [],
+  "loads": 54
+ },
+ "C38": {
+  "replaced": {
+   "winner1": "BTC 1h 2026-02-12 14:00",
+   "winner2": "BTC 4h 2026-04-01 16:00"
+  },
+  "missing": [],
+  "loads": 6
+ },
+ "C39": {
+  "replaced": {
+   "winner2": "BTC 1h 2026-06-07 20:00"
+  },
+  "missing": [],
+  "loads": 5
+ },
+ "C40": {
+  "replaced": {
+   "winner1": "ETH 15m 2025-06-22 13:00",
+   "winner2": "XRP 1h 2026-11-13 00:00"
+  },
+  "missing": [],
+  "loads": 26
+ }
+}

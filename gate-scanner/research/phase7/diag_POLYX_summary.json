@@ -1,0 +1,19 @@
+{
+ "coin": "POLYX",
+ "evals": 49152,
+ "events": 454,
+ "fail_anchor": 36456,
+ "fail_conf": 46843,
+ "fail_exp": 1764,
+ "fail_ratio": 30959,
+ "fail_bias": 5624,
+ "fail_reversal": 673,
+ "fail_late": 7021,
+ "long": 454,
+ "short": 0,
+ "events_fail_ev": 0,
+ "events_ob_used": 25,
+ "events_ob_gap": 382,
+ "seconds": 14.9,
+ "evals_15m": 49152
+}

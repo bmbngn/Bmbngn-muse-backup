@@ -1,0 +1,35 @@
+{
+  "PEPE": {
+    "symbol": "PEPE",
+    "files": 51,
+    "rows_raw": 1175040,
+    "grid_rows": 1175040,
+    "missing_bars_filled": 0,
+    "first": "2024-09-01 00:00:00+00:00",
+    "last": "2026-11-25 23:59:00+00:00",
+    "close_first": 7.59e-06,
+    "close_last": 3.49e-06
+  },
+  "SOL": {
+    "symbol": "SOL",
+    "files": 52,
+    "rows_raw": 1176480,
+    "grid_rows": 1175040,
+    "missing_bars_filled": 0,
+    "first": "2024-09-01 00:00:00+00:00",
+    "last": "2026-11-25 23:59:00+00:00",
+    "close_first": 135.28,
+    "close_last": 70.47
+  },
+  "LINK": {
+    "symbol": "LINK",
+    "files": 52,
+    "rows_raw": 1176480,
+    "grid_rows": 1175040,
+    "missing_bars_filled": 0,
+    "first": "2024-09-01 00:00:00+00:00",
+    "last": "2026-11-25 23:59:00+00:00",
+    "close_first": 11.02,
+    "close_last": 9.056
+  }
+}

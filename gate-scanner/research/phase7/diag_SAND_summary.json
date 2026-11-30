@@ -1,0 +1,19 @@
+{
+ "coin": "SAND",
+ "evals": 49152,
+ "events": 84,
+ "fail_anchor": 43015,
+ "fail_conf": 47813,
+ "fail_exp": 2360,
+ "fail_ratio": 30174,
+ "fail_bias": 3349,
+ "fail_reversal": 430,
+ "fail_late": 8294,
+ "long": 84,
+ "short": 0,
+ "events_fail_ev": 0,
+ "events_ob_used": 1,
+ "events_ob_gap": 83,
+ "seconds": 14.3,
+ "evals_15m": 49152
+}

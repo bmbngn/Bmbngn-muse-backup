@@ -1,0 +1,19 @@
+{
+ "coin": "RENDER",
+ "evals": 49152,
+ "events": 330,
+ "fail_anchor": 37811,
+ "fail_conf": 47294,
+ "fail_exp": 3304,
+ "fail_ratio": 31624,
+ "fail_bias": 5349,
+ "fail_reversal": 360,
+ "fail_late": 8979,
+ "long": 283,
+ "short": 47,
+ "events_fail_ev": 0,
+ "events_ob_used": 16,
+ "events_ob_gap": 305,
+ "seconds": 14.6,
+ "evals_15m": 49152
+}

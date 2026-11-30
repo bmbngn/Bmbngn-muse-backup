@@ -1,0 +1,19 @@
+{
+ "coin": "FIL",
+ "evals": 49152,
+ "events": 278,
+ "fail_anchor": 43783,
+ "fail_conf": 48018,
+ "fail_exp": 531,
+ "fail_ratio": 30857,
+ "fail_bias": 3696,
+ "fail_reversal": 670,
+ "fail_late": 6031,
+ "long": 276,
+ "short": 2,
+ "events_fail_ev": 0,
+ "events_ob_used": 2,
+ "events_ob_gap": 276,
+ "seconds": 14.6,
+ "evals_15m": 49152
+}

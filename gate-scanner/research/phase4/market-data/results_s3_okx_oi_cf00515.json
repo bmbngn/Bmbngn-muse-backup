@@ -1,0 +1,49 @@
+{
+ "strategy": "s3_okx_oi",
+ "kind": "s3",
+ "life_threshold": 0.0515,
+ "signals_total": 61,
+ "candidates_slot": 61,
+ "dropped_no_bars": 0,
+ "skips": {
+  "cap4": 3
+ },
+ "stopped_all_lives_burned": false,
+ "lives_used": 1,
+ "lives": [
+  {
+   "life": 1,
+   "final_capital_net": 1.103086,
+   "burned": false,
+   "stranded_zombie": false,
+   "trades": 58,
+   "win_rate": 0.431,
+   "max_dd_pct": 35.96,
+   "gross_usd": 0.290785,
+   "fees_usd": 0.183294,
+   "funding_usd": 0.004405,
+   "net_usd": 0.103086
+  }
+ ],
+ "total_final_net_across_lives": 1.103086,
+ "trades": 58,
+ "wins": 25,
+ "win_rate": 0.431,
+ "max_dd_pct": 35.96,
+ "gross_usd": 0.290785,
+ "fees_usd": 0.183294,
+ "funding_usd": 0.004405,
+ "net_usd": 0.103086,
+ "liquidations": 0,
+ "sl_exits": 28,
+ "stops_tightened": 23,
+ "accounting_verification": [
+  {
+   "life": 1,
+   "sum_net": 0.103086,
+   "final_minus_1": 0.103086,
+   "residual": 0.0,
+   "ok_4dp": true
+  }
+ ]
+}

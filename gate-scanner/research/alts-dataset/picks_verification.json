@@ -1,0 +1,332 @@
+{
+ "TAOUSDT": {
+  "category": "AI",
+  "perp": true,
+  "perp_vol24h_usd": 23526820.14825,
+  "spot_vol24h_usd": 10565178.69806,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "RENDERUSDT": {
+  "category": "AI",
+  "perp": true,
+  "perp_vol24h_usd": 3044514.4272,
+  "spot_vol24h_usd": 1628343.35975,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "FETUSDT": {
+  "category": "AI",
+  "perp": true,
+  "perp_vol24h_usd": 20361742.490000002,
+  "spot_vol24h_usd": 9675533.65143,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "AXSUSDT": {
+  "category": "Gaming",
+  "perp": true,
+  "perp_vol24h_usd": 1423715.27,
+  "spot_vol24h_usd": 365358.72443,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "SANDUSDT": {
+  "category": "Gaming",
+  "perp": true,
+  "perp_vol24h_usd": 3838221.69624,
+  "spot_vol24h_usd": 1407235.41205,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "IMXUSDT": {
+  "category": "Gaming",
+  "perp": true,
+  "perp_vol24h_usd": 594838.956,
+  "spot_vol24h_usd": 148457.170461,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "ARBUSDT": {
+  "category": "Layer-2",
+  "perp": true,
+  "perp_vol24h_usd": 17160893.538666077,
+  "spot_vol24h_usd": 3639198.94766,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "OPUSDT": {
+  "category": "Layer-2",
+  "perp": true,
+  "perp_vol24h_usd": 6501241.459200064,
+  "spot_vol24h_usd": 1047428.231222,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "STRKUSDT": {
+  "category": "Layer-2",
+  "perp": true,
+  "perp_vol24h_usd": 4462174.59542402,
+  "spot_vol24h_usd": 1871735.895793,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "ONDOUSDT": {
+  "category": "RWA",
+  "perp": true,
+  "perp_vol24h_usd": 10863941.583890082,
+  "spot_vol24h_usd": 3285087.35882,
+  "sep2024": {
+   "15m": 404,
+   "1h": 404,
+   "4h": 404
+  }
+ },
+ "OMUSDT": {
+  "category": "RWA",
+  "perp": false,
+  "perp_vol24h_usd": null,
+  "spot_vol24h_usd": 570825.51308,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "PENDLEUSDT": {
+  "category": "RWA",
+  "perp": true,
+  "perp_vol24h_usd": 3164165.16,
+  "spot_vol24h_usd": 1450196.9629,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "FILUSDT": {
+  "category": "DePIN",
+  "perp": true,
+  "perp_vol24h_usd": 16921673.282590054,
+  "spot_vol24h_usd": 3052481.461045,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "ARUSDT": {
+  "category": "DePIN",
+  "perp": true,
+  "perp_vol24h_usd": 1577256.408,
+  "spot_vol24h_usd": 731128.07634,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "HNTUSDT": {
+  "category": "DePIN",
+  "perp": false,
+  "perp_vol24h_usd": null,
+  "spot_vol24h_usd": 27.6931,
+  "sep2024": {
+   "15m": 404,
+   "1h": 404,
+   "4h": 404
+  }
+ },
+ "UNIUSDT": {
+  "category": "DeFi",
+  "perp": true,
+  "perp_vol24h_usd": 67720294.32800001,
+  "spot_vol24h_usd": 25321369.15262,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "AAVEUSDT": {
+  "category": "DeFi",
+  "perp": true,
+  "perp_vol24h_usd": 27643672.187999997,
+  "spot_vol24h_usd": 12713688.19091,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "INJUSDT": {
+  "category": "DeFi",
+  "perp": true,
+  "perp_vol24h_usd": 24316667.1594,
+  "spot_vol24h_usd": 8535932.4697,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "WLDUSDT": {
+  "category": "AI (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 30767350.5523,
+  "spot_vol24h_usd": 9696731.39617,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "GRTUSDT": {
+  "category": "AI (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 599838.44179,
+  "spot_vol24h_usd": 406434.62335,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "MANAUSDT": {
+  "category": "Gaming (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 808963.1126999999,
+  "spot_vol24h_usd": 187167.5568,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "GALAUSDT": {
+  "category": "Gaming (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 4224253.817028,
+  "spot_vol24h_usd": 862561.411045,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "ZROUSDT": {
+  "category": "Layer-2 (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 14757159.110820001,
+  "spot_vol24h_usd": 9614329.15992,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "MNTUSDT": {
+  "category": "Layer-2 (bkp)",
+  "perp": false,
+  "perp_vol24h_usd": null,
+  "spot_vol24h_usd": null,
+  "sep2024": {
+   "15m": 404,
+   "1h": 404,
+   "4h": 404
+  }
+ },
+ "MKRUSDT": {
+  "category": "RWA (bkp)",
+  "perp": false,
+  "perp_vol24h_usd": null,
+  "spot_vol24h_usd": 440708.83626,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "CFGUSDT": {
+  "category": "RWA (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 7369711.31358,
+  "spot_vol24h_usd": 2579293.98249,
+  "sep2024": {
+   "15m": 404,
+   "1h": 404,
+   "4h": 404
+  }
+ },
+ "IOTXUSDT": {
+  "category": "DePIN (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 177711.131969,
+  "spot_vol24h_usd": 42052.300122,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "THETAUSDT": {
+  "category": "DePIN (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 1172760.5678700001,
+  "spot_vol24h_usd": 704916.33521,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "CRVUSDT": {
+  "category": "DeFi (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 4731092.456160013,
+  "spot_vol24h_usd": 1192826.92204,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ },
+ "LDOUSDT": {
+  "category": "DeFi (bkp)",
+  "perp": true,
+  "perp_vol24h_usd": 4276467.8255,
+  "spot_vol24h_usd": 1162864.92002,
+  "sep2024": {
+   "15m": 200,
+   "1h": 200,
+   "4h": 200
+  }
+ }
+}

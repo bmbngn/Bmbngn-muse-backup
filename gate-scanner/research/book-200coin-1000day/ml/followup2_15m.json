@@ -1,0 +1,206 @@
+{
+ "LOGREG_POOL": {
+  "auc": 0.5357362356482481,
+  "overall": {
+   "n": 6395920,
+   "mean_net_pct": -0.1414,
+   "mean_gross_pct": 0.0086,
+   "win_rate_net": 0.3291,
+   "total_net_pct": -904662.9
+  },
+  "by_conf_decile": [
+   {
+    "decile": 1,
+    "conf_min": 0.0,
+    "n": 639588,
+    "hit": 0.5134,
+    "mean_net_pct": -0.151,
+    "mean_gross_pct": -0.001,
+    "win_rate_net": 0.3346
+   },
+   {
+    "decile": 2,
+    "conf_min": 0.0085,
+    "n": 639593,
+    "hit": 0.532,
+    "mean_net_pct": -0.155,
+    "mean_gross_pct": -0.005,
+    "win_rate_net": 0.3209
+   },
+   {
+    "decile": 3,
+    "conf_min": 0.0158,
+    "n": 639594,
+    "hit": 0.545,
+    "mean_net_pct": -0.1561,
+    "mean_gross_pct": -0.0061,
+    "win_rate_net": 0.3114
+   },
+   {
+    "decile": 4,
+    "conf_min": 0.0221,
+    "n": 639590,
+    "hit": 0.5552,
+    "mean_net_pct": -0.1543,
+    "mean_gross_pct": -0.0043,
+    "win_rate_net": 0.309
+   },
+   {
+    "decile": 5,
+    "conf_min": 0.0276,
+    "n": 639585,
+    "hit": 0.5654,
+    "mean_net_pct": -0.1494,
+    "mean_gross_pct": 0.0006,
+    "win_rate_net": 0.3121
+   },
+   {
+    "decile": 6,
+    "conf_min": 0.0328,
+    "n": 639600,
+    "hit": 0.5726,
+    "mean_net_pct": -0.1445,
+    "mean_gross_pct": 0.0055,
+    "win_rate_net": 0.3161
+   },
+   {
+    "decile": 7,
+    "conf_min": 0.038,
+    "n": 639593,
+    "hit": 0.5819,
+    "mean_net_pct": -0.1385,
+    "mean_gross_pct": 0.0115,
+    "win_rate_net": 0.3235
+   },
+   {
+    "decile": 8,
+    "conf_min": 0.0435,
+    "n": 639591,
+    "hit": 0.5929,
+    "mean_net_pct": -0.1311,
+    "mean_gross_pct": 0.0189,
+    "win_rate_net": 0.3335
+   },
+   {
+    "decile": 9,
+    "conf_min": 0.0498,
+    "n": 639588,
+    "hit": 0.6016,
+    "mean_net_pct": -0.1262,
+    "mean_gross_pct": 0.0238,
+    "win_rate_net": 0.3483
+   },
+   {
+    "decile": 10,
+    "conf_min": 0.0583,
+    "n": 639598,
+    "hit": 0.6104,
+    "mean_net_pct": -0.1082,
+    "mean_gross_pct": 0.0418,
+    "win_rate_net": 0.3821
+   }
+  ]
+ },
+ "LGBM_POOL": {
+  "auc": 0.5537353837986325,
+  "overall": {
+   "n": 6395920,
+   "mean_net_pct": -0.1412,
+   "mean_gross_pct": 0.0088,
+   "win_rate_net": 0.3311,
+   "total_net_pct": -902970.5
+  },
+  "by_conf_decile": [
+   {
+    "decile": 1,
+    "conf_min": 0.0,
+    "n": 639589,
+    "hit": 0.5072,
+    "mean_net_pct": -0.1517,
+    "mean_gross_pct": -0.0017,
+    "win_rate_net": 0.3377
+   },
+   {
+    "decile": 2,
+    "conf_min": 0.0079,
+    "n": 639594,
+    "hit": 0.5227,
+    "mean_net_pct": -0.1515,
+    "mean_gross_pct": -0.0015,
+    "win_rate_net": 0.3324
+   },
+   {
+    "decile": 3,
+    "conf_min": 0.0157,
+    "n": 639590,
+    "hit": 0.5331,
+    "mean_net_pct": -0.1516,
+    "mean_gross_pct": -0.0016,
+    "win_rate_net": 0.3281
+   },
+   {
+    "decile": 4,
+    "conf_min": 0.0231,
+    "n": 639595,
+    "hit": 0.5434,
+    "mean_net_pct": -0.1511,
+    "mean_gross_pct": -0.0011,
+    "win_rate_net": 0.3266
+   },
+   {
+    "decile": 5,
+    "conf_min": 0.0301,
+    "n": 639590,
+    "hit": 0.5536,
+    "mean_net_pct": -0.1493,
+    "mean_gross_pct": 0.0007,
+    "win_rate_net": 0.3296
+   },
+   {
+    "decile": 6,
+    "conf_min": 0.038,
+    "n": 639593,
+    "hit": 0.5624,
+    "mean_net_pct": -0.1459,
+    "mean_gross_pct": 0.0041,
+    "win_rate_net": 0.3293
+   },
+   {
+    "decile": 7,
+    "conf_min": 0.0466,
+    "n": 639593,
+    "hit": 0.5767,
+    "mean_net_pct": -0.141,
+    "mean_gross_pct": 0.009,
+    "win_rate_net": 0.3385
+   },
+   {
+    "decile": 8,
+    "conf_min": 0.056,
+    "n": 639592,
+    "hit": 0.5892,
+    "mean_net_pct": -0.1393,
+    "mean_gross_pct": 0.0107,
+    "win_rate_net": 0.3351
+   },
+   {
+    "decile": 9,
+    "conf_min": 0.0665,
+    "n": 639591,
+    "hit": 0.608,
+    "mean_net_pct": -0.1364,
+    "mean_gross_pct": 0.0136,
+    "win_rate_net": 0.3265
+   },
+   {
+    "decile": 10,
+    "conf_min": 0.082,
+    "n": 639593,
+    "hit": 0.677,
+    "mean_net_pct": -0.094,
+    "mean_gross_pct": 0.056,
+    "win_rate_net": 0.3275
+   }
+  ]
+ }
+}

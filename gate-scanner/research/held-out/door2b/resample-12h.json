@@ -1,0 +1,72 @@
+{
+  "STX": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "BEL": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "GALA": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "MBL": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "CTSI": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "ADX": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "SEI": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "BICO": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "STEEM": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "IO": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  }
+}

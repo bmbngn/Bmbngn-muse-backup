@@ -1,0 +1,98 @@
+{
+  "kucoin|AAOI|perp|AAOIUSDTM": {
+    "venue": "kucoin",
+    "base": "AAOI",
+    "kind": "perp",
+    "instrument": "AAOIUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-05-18T09:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 4646,
+    "missing_hours": 1
+  },
+  "kucoin|AAPL|perp|AAPLUSDTM": {
+    "venue": "kucoin",
+    "base": "AAPL",
+    "kind": "perp",
+    "instrument": "AAPLUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-04-06T14:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 5580,
+    "missing_hours": 70
+  },
+  "kucoin|ADBE|perp|ADBEUSDTM": {
+    "venue": "kucoin",
+    "base": "ADBE",
+    "kind": "perp",
+    "instrument": "ADBEUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-06-11T09:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 4066,
+    "missing_hours": 5
+  },
+  "kucoin|AGPU|perp|AGPUUSDTM": {
+    "venue": "kucoin",
+    "base": "AGPU",
+    "kind": "perp",
+    "instrument": "AGPUUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-09-23T09:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 1575,
+    "missing_hours": 0
+  },
+  "kucoin|ALAB|perp|ALABUSDTM": {
+    "venue": "kucoin",
+    "base": "ALAB",
+    "kind": "perp",
+    "instrument": "ALABUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-06-16T10:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 3950,
+    "missing_hours": 0
+  },
+  "kucoin|AMAT|perp|AMATUSDTM": {
+    "venue": "kucoin",
+    "base": "AMAT",
+    "kind": "perp",
+    "instrument": "AMATUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-06-08T10:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 4142,
+    "missing_hours": 0
+  },
+  "kucoin|AMD|perp|AMDUSDTM": {
+    "venue": "kucoin",
+    "base": "AMD",
+    "kind": "perp",
+    "instrument": "AMDUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-04-23T09:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 5224,
+    "missing_hours": 23
+  },
+  "kucoin|AMZN|perp|AMZNUSDTM": {
+    "venue": "kucoin",
+    "base": "AMZN",
+    "kind": "perp",
+    "instrument": "AMZNUSDTM",
+    "type": "stocks",
+    "status": "ok",
+    "first": "2026-03-19T09:00:00Z",
+    "last": "2026-11-27T23:00:00Z",
+    "rows": 6026,
+    "missing_hours": 61
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "seed": 20261126,
+ "points_run": 50,
+ "setups": 0,
+ "calls": {
+  "candles": 200,
+  "fetch": 150
+ }
+}

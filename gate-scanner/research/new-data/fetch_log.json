@@ -1,0 +1,166 @@
+{
+  "started": "2026-11-27T09:30:28+0000",
+  "calls": [
+    {
+      "source": "okx-funding-BTC",
+      "status": "OK",
+      "detail": "279 funding points 57901B calls=3 -> okx_funding_BTC.json"
+    },
+    {
+      "source": "okx-funding-ETH",
+      "status": "OK",
+      "detail": "279 funding points 58507B calls=3 -> okx_funding_ETH.json"
+    },
+    {
+      "source": "okx-funding-BNB",
+      "status": "OK",
+      "detail": "279 funding points 56605B calls=3 -> okx_funding_BNB.json"
+    },
+    {
+      "source": "okx-funding-PEPE",
+      "status": "OK",
+      "detail": "279 funding points 56418B calls=3 -> okx_funding_PEPE.json"
+    },
+    {
+      "source": "okx-funding-SOL",
+      "status": "OK",
+      "detail": "279 funding points 57929B calls=3 -> okx_funding_SOL.json"
+    },
+    {
+      "source": "okx-funding-LINK",
+      "status": "OK",
+      "detail": "279 funding points 57254B calls=3 -> okx_funding_LINK.json"
+    },
+    {
+      "source": "okx-oi-BTC",
+      "status": "OK",
+      "detail": "1500 daily OI points 140025B calls=15"
+    },
+    {
+      "source": "okx-oi-ETH",
+      "status": "OK",
+      "detail": "1500 daily OI points 136398B calls=15"
+    },
+    {
+      "source": "okx-oi-BNB",
+      "status": "OK",
+      "detail": "1500 daily OI points 86730B calls=15"
+    },
+    {
+      "source": "okx-oi-PEPE",
+      "status": "OK",
+      "detail": "1500 daily OI points 134880B calls=15"
+    },
+    {
+      "source": "okx-oi-SOL",
+      "status": "OK",
+      "detail": "1500 daily OI points 137066B calls=15"
+    },
+    {
+      "source": "okx-oi-LINK",
+      "status": "OK",
+      "detail": "1500 daily OI points 136020B calls=15"
+    },
+    {
+      "source": "vision-funding-BTC",
+      "status": "OK",
+      "detail": "2373 rows from 26/27 monthly zips, miss=1"
+    },
+    {
+      "source": "vision-funding-ETH",
+      "status": "OK",
+      "detail": "2373 rows from 26/27 monthly zips, miss=1"
+    },
+    {
+      "source": "vision-funding-BNB",
+      "status": "OK",
+      "detail": "2373 rows from 26/27 monthly zips, miss=1"
+    },
+    {
+      "source": "vision-funding-PEPE",
+      "status": "FAIL",
+      "detail": "0 rows from 0/27 monthly zips, miss=27"
+    },
+    {
+      "source": "vision-funding-SOL",
+      "status": "OK",
+      "detail": "2373 rows from 26/27 monthly zips, miss=1"
+    },
+    {
+      "source": "vision-funding-LINK",
+      "status": "OK",
+      "detail": "2373 rows from 26/27 monthly zips, miss=1"
+    },
+    {
+      "source": "coinmetrics-btc",
+      "status": "OK",
+      "detail": "817 rows 480523B"
+    },
+    {
+      "source": "coinmetrics-eth",
+      "status": "OK",
+      "detail": "817 rows 477180B"
+    },
+    {
+      "source": "blockchain-n-unique-addresses",
+      "status": "OK",
+      "detail": "1627 points 48108B"
+    },
+    {
+      "source": "blockchain-hash-rate",
+      "status": "OK",
+      "detail": "1634 points 65111B"
+    },
+    {
+      "source": "blockchain-transactions-per-second",
+      "status": "OK",
+      "detail": "1500 points 52067B"
+    },
+    {
+      "source": "blockchain-n-transactions",
+      "status": "OK",
+      "detail": "1630 points 47987B"
+    },
+    {
+      "source": "fear-greed",
+      "status": "OK",
+      "detail": "3218 daily rows 303573B"
+    },
+    {
+      "source": "defillama-stablecoins",
+      "status": "OK",
+      "detail": "3286 daily rows 1372005B"
+    },
+    {
+      "source": "bykaranteli-premium-daily.csv",
+      "status": "OK",
+      "detail": "358973B, 6623 lines"
+    },
+    {
+      "source": "bykaranteli-cot-weekly.csv",
+      "status": "OK",
+      "detail": "149568B, 1249 lines"
+    },
+    {
+      "source": "bykaranteli-liquidations-daily.csv",
+      "status": "OK",
+      "detail": "3009290B, 51986 lines"
+    },
+    {
+      "source": "bykaranteli-daily-symbols.csv",
+      "status": "OK",
+      "detail": "88663B, 1394 lines"
+    },
+    {
+      "source": "bykaranteli-venue-markets-daily.csv",
+      "status": "OK",
+      "detail": "3286146B, 43135 lines"
+    },
+    {
+      "source": "okx-liquidation-probe",
+      "status": "FAIL",
+      "detail": "HTTP 400 body=b''"
+    }
+  ],
+  "finished": "2026-11-27T09:44:25+0000"
+}

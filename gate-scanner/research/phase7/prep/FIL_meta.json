@@ -1,0 +1,14 @@
+{
+ "coin": "FIL",
+ "n_1h": 19608,
+ "n_15m": 78432,
+ "n_daily": 817,
+ "n_4h": 4902,
+ "n_train": 7176,
+ "frozen_acc": 0.5388191538819154,
+ "frozen_base": 0.5495118549511855,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 1.0537348771322286e-11,
+ "ml_edge_ok": true,
+ "prep_seconds": 4.0
+}

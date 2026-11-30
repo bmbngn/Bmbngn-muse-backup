@@ -1,0 +1,19 @@
+{
+ "coin": "TAO",
+ "evals": 49152,
+ "events": 745,
+ "fail_anchor": 27915,
+ "fail_conf": 44189,
+ "fail_exp": 1080,
+ "fail_ratio": 32894,
+ "fail_bias": 6124,
+ "fail_reversal": 313,
+ "fail_late": 9539,
+ "long": 687,
+ "short": 58,
+ "events_fail_ev": 0,
+ "events_ob_used": 47,
+ "events_ob_gap": 598,
+ "seconds": 14.4,
+ "evals_15m": 49152
+}

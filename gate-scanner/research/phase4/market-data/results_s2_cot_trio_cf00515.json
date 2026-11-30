@@ -1,0 +1,50 @@
+{
+ "strategy": "s2_cot_trio",
+ "kind": "s2",
+ "life_threshold": 0.0515,
+ "signals_total": 2872,
+ "candidates_slot": 2872,
+ "dropped_no_bars": 0,
+ "skips": {
+  "cap4": 31,
+  "zombie": 2821
+ },
+ "stopped_all_lives_burned": false,
+ "lives_used": 1,
+ "lives": [
+  {
+   "life": 1,
+   "final_capital_net": 0.483561,
+   "burned": false,
+   "stranded_zombie": true,
+   "trades": 20,
+   "win_rate": 0.25,
+   "max_dd_pct": 55.0,
+   "gross_usd": -0.469291,
+   "fees_usd": 0.047148,
+   "funding_usd": 0.0,
+   "net_usd": -0.516439
+  }
+ ],
+ "total_final_net_across_lives": 0.483561,
+ "trades": 20,
+ "wins": 5,
+ "win_rate": 0.25,
+ "max_dd_pct": 55.0,
+ "gross_usd": -0.469291,
+ "fees_usd": 0.047148,
+ "funding_usd": 0.0,
+ "net_usd": -0.516439,
+ "liquidations": 0,
+ "sl_exits": 8,
+ "stops_tightened": 20,
+ "accounting_verification": [
+  {
+   "life": 1,
+   "sum_net": -0.516439,
+   "final_minus_1": -0.516439,
+   "residual": 0.0,
+   "ok_4dp": true
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "coin": "INJ",
+ "evals": 49152,
+ "events": 605,
+ "fail_anchor": 32271,
+ "fail_conf": 44827,
+ "fail_exp": 40,
+ "fail_ratio": 31979,
+ "fail_bias": 6883,
+ "fail_reversal": 614,
+ "fail_late": 6320,
+ "long": 398,
+ "short": 207,
+ "events_fail_ev": 0,
+ "events_ob_used": 8,
+ "events_ob_gap": 384,
+ "seconds": 14.9,
+ "evals_15m": 49152
+}

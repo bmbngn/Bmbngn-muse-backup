@@ -1,0 +1,17 @@
+{
+ "slice": "100:150",
+ "n_shape": 33,
+ "n_full": 2,
+ "occurrences": [
+  {
+   "coin": "JASMY",
+   "date_utc": "2024-10-20 14:30",
+   "outcome_pct": -0.6636038795303634
+  },
+  {
+   "coin": "AXL",
+   "date_utc": "2026-04-21 00:30",
+   "outcome_pct": -1.6501650165016517
+  }
+ ]
+}

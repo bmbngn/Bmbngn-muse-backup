@@ -1,0 +1,19 @@
+{
+ "coin": "PENDLE",
+ "evals": 49152,
+ "events": 1237,
+ "fail_anchor": 25971,
+ "fail_conf": 43092,
+ "fail_exp": 28,
+ "fail_ratio": 32145,
+ "fail_bias": 7574,
+ "fail_reversal": 471,
+ "fail_late": 6389,
+ "long": 428,
+ "short": 809,
+ "events_fail_ev": 0,
+ "events_ob_used": 66,
+ "events_ob_gap": 1056,
+ "seconds": 14.7,
+ "evals_15m": 49152
+}

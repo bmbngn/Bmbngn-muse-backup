@@ -1,0 +1,123 @@
+{
+  "dayblock": {
+    "V0_BASE": {
+      "auc": 0.5159,
+      "dayblock_ci95": [
+        0.4787,
+        0.551
+      ],
+      "n_days": 390,
+      "n_rows": 2340
+    },
+    "V2_BASE+MKT": {
+      "auc": 0.56,
+      "dayblock_ci95": [
+        0.513,
+        0.6064
+      ],
+      "n_days": 390,
+      "n_rows": 2340
+    },
+    "V3_BASE+FUND+MKT": {
+      "auc": 0.5595,
+      "dayblock_ci95": [
+        0.5158,
+        0.6045
+      ],
+      "n_days": 390,
+      "n_rows": 2340
+    }
+  },
+  "singles": [
+    {
+      "feature": "adr_chg1_lag1",
+      "logreg_auc": 0.4999,
+      "ci95": [
+        0.4601,
+        0.5395
+      ],
+      "n": 810
+    },
+    {
+      "feature": "adr_chg7_lag1",
+      "logreg_auc": 0.5139,
+      "ci95": [
+        0.4778,
+        0.5503
+      ],
+      "n": 800
+    },
+    {
+      "feature": "tx_chg1_lag1",
+      "logreg_auc": 0.4865,
+      "ci95": [
+        0.4446,
+        0.5256
+      ],
+      "n": 810
+    },
+    {
+      "feature": "CapMVRVCur_lag1",
+      "logreg_auc": 0.4802,
+      "ci95": [
+        0.4463,
+        0.5205
+      ],
+      "n": 810
+    },
+    {
+      "feature": "mvrv_chg1_lag1",
+      "logreg_auc": 0.4689,
+      "ci95": [
+        0.4296,
+        0.503
+      ],
+      "n": 810
+    },
+    {
+      "feature": "netflow_usd_lag1",
+      "logreg_auc": 0.4905,
+      "ci95": [
+        0.4572,
+        0.5326
+      ],
+      "n": 810
+    },
+    {
+      "feature": "splyex_chg7_lag1",
+      "logreg_auc": 0.4935,
+      "ci95": [
+        0.4605,
+        0.539
+      ],
+      "n": 800
+    },
+    {
+      "feature": "oi_chg1",
+      "logreg_auc": 0.6266,
+      "ci95": [
+        0.559,
+        0.6862
+      ],
+      "n": 270
+    },
+    {
+      "feature": "oi_chg7",
+      "logreg_auc": 0.5904,
+      "ci95": [
+        0.5309,
+        0.6601
+      ],
+      "n": 270
+    },
+    {
+      "feature": "okx_fund",
+      "logreg_auc": 0.4676,
+      "ci95": [
+        0.3924,
+        0.5336
+      ],
+      "n": 270
+    }
+  ]
+}

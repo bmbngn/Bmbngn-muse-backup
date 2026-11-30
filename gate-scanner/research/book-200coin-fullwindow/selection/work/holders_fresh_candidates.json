@@ -1,0 +1,90 @@
+{
+ "1000SATS": {},
+ "ACE": {
+  "56": "0xc27a719105a987b4c34116223cae8bd8f4b5def4"
+ },
+ "ACM": {
+  "8453": "0x886edf4ce5d879667bb62271bb9d59227b689cdc"
+ },
+ "AI": {
+  "56": "0xbda011d7f8ec00f66c1923b049b94c67d148d8b2"
+ },
+ "ARK": {},
+ "BAR": {
+  "8453": "0x110a0fc65a0f78840f4b4a04a42e8c285e424553"
+ },
+ "CELO": {
+  "42220": "0x471ece3750da237f93b8e339c536989b8978a438"
+ },
+ "CITY": {
+  "8453": "0x02300475d1edd5b2e88efdebd3ffb549110d8aa6"
+ },
+ "CKB": {},
+ "CTK": {},
+ "DGB": {},
+ "DYDX": {},
+ "DYM": {},
+ "EGLD": {},
+ "FIDA": {},
+ "FLOW": {},
+ "FLUX": {
+  "1": "0x469eda64aed3a3ad6f868c44564291aa415cb1d9",
+  "42161": "0xf80d589b3dbe130c270a69f1a69d050f268786df"
+ },
+ "GAS": {},
+ "GLMR": {
+  "8453": "0xb3846fd356c2149ee8d30b0449088dc74e265459"
+ },
+ "GNS": {
+  "137": "0xe5417af564e4bfda1c483642db72007871397896",
+  "8453": "0xfb1aaba03c31ea98a3eec7591808acb1947ee7ac",
+  "42161": "0x18c11fd286c5ec11c3b683caa813b77f5163a122"
+ },
+ "HIVE": {},
+ "IOTX": {
+  "1": "0x6fb3e0a217407efff7ca062d46c26e5d60a14d69",
+  "8453": "0xbcbaf311cec8a4eac0430193a528d9ff27ae38c1"
+ },
+ "JOE": {
+  "43114": "0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd",
+  "42161": "0x371c7ec6d8039ff7933a2aa28eb827ffe1f52f07",
+  "56": "0x371c7ec6d8039ff7933a2aa28eb827ffe1f52f07",
+  "5000": "0x371c7ec6d8039ff7933a2aa28eb827ffe1f52f07"
+ },
+ "JUV": {
+  "8453": "0x68504b889978f8f2a7ff0e29cdd8830856e4dcba"
+ },
+ "KSM": {},
+ "LUNA": {},
+ "MANTA": {},
+ "MBL": {},
+ "MEME": {
+  "1": "0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74"
+ },
+ "MINA": {},
+ "MOVR": {
+  "8453": "0x43feb74608334dda8c1a6500d185cfc3ea962b83"
+ },
+ "MTL": {},
+ "ONG": {},
+ "ONT": {},
+ "ORDI": {},
+ "OSMO": {},
+ "PSG": {
+  "8453": "0xdd15623d107c639af0c5127affa26d3f20327ec8"
+ },
+ "QI": {
+  "43114": "0x8729438eb15e2c8b576fcc6aecda6a148776c0f5"
+ },
+ "QTUM": {},
+ "RONIN": {},
+ "RVN": {},
+ "SC": {},
+ "STEEM": {},
+ "TFUEL": {},
+ "VTHO": {},
+ "XAI": {
+  "42161": "0x4cb9a7ae498cedcbb5eae9f25736ae7d428c9d66"
+ },
+ "XNO": {}
+}

@@ -1,0 +1,141 @@
+Loading 15m data for 24 coins ...
+  BTC: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  ETH: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  BNB: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  PEPE: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  SOL: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  LINK: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  TAO: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  RENDER: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  FET: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  AXS: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  SAND: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  IMX: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  ARB: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  OP: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  STRK: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  PENDLE: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  QNT: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  POLYX: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  FIL: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  AR: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  THETA: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  UNI: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  AAVE: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+  INJ: 78432 bars, 2024-09-01 00:00:00+00:00 -> 2026-11-26 23:45:00+00:00
+Raw signals (18-coin universe): 2368
+  BNB: 15
+  TAO: 124
+  RENDER: 130
+  FET: 135
+  AXS: 147
+  SAND: 134
+  IMX: 125
+  ARB: 144
+  OP: 138
+  STRK: 258
+  PENDLE: 112
+  QNT: 93
+  POLYX: 132
+  FIL: 156
+  AR: 184
+  THETA: 120
+  AAVE: 86
+  INJ: 135
+{
+  "strategy": {
+    "label": "full Sep 2024-Nov 2026",
+    "start_time": "2024-09-01 01:00:00+00:00",
+    "end_time": "2026-11-25 23:45:00+00:00",
+    "final_equity": 13.3657,
+    "return_pct": 33.66,
+    "max_drawdown_pct": -7.02,
+    "trades": 902,
+    "wins": 500,
+    "win_rate_pct": 55.43,
+    "stop_exits": 93,
+    "time_exits": 809,
+    "kill_switch_fired": false,
+    "kill_time": null,
+    "skipped_held": 630,
+    "skipped_cap": 382,
+    "skipped_cap_midloop": 454,
+    "skipped_risk_valve": 0,
+    "skipped_cash": 0,
+    "total_fees_usd": 1.6522,
+    "avg_pnl_per_trade_usd": 0.00373,
+    "avg_ret_per_trade_pct_notional": 0.3155,
+    "signals_raw_in_range": 2368,
+    "signals_categorized": 2368,
+    "signals_uncategorized": 0,
+    "uncategorized_sample": []
+  },
+  "strategy_second_half": {
+    "label": "second half Jul 2025-Nov 2026",
+    "start_time": "2025-07-01 00:00:00+00:00",
+    "end_time": "2026-11-25 23:45:00+00:00",
+    "final_equity": 12.4754,
+    "return_pct": 24.75,
+    "max_drawdown_pct": -6.99,
+    "trades": 547,
+    "wins": 308,
+    "win_rate_pct": 56.31,
+    "stop_exits": 60,
+    "time_exits": 487,
+    "kill_switch_fired": false,
+    "kill_time": null,
+    "skipped_held": 400,
+    "skipped_cap": 158,
+    "skipped_cap_midloop": 215,
+    "skipped_risk_valve": 0,
+    "skipped_cash": 0,
+    "total_fees_usd": 1.0057,
+    "avg_pnl_per_trade_usd": 0.00453,
+    "avg_ret_per_trade_pct_notional": 0.4193,
+    "signals_raw_in_range": 1320,
+    "signals_categorized": 1320,
+    "signals_uncategorized": 0,
+    "uncategorized_sample": []
+  },
+  "controls_full_window": {
+    "buy_hold_BTC_10usd": 10.2405,
+    "buy_hold_equal_weight_24_10usd": 4.7079,
+    "buy_hold_equal_weight_24_per_coin_final_usd": {
+      "BTC": 0.4267,
+      "ETH": 0.2804,
+      "BNB": 0.4334,
+      "PEPE": 0.1906,
+      "SOL": 0.2167,
+      "LINK": 0.3427,
+      "TAO": 0.2692,
+      "RENDER": 0.1078,
+      "FET": 0.04,
+      "AXS": 0.056,
+      "SAND": 0.0538,
+      "IMX": 0.0282,
+      "ARB": 0.0917,
+      "OP": 0.0203,
+      "STRK": 0.0363,
+      "PENDLE": 0.1624,
+      "QNT": 0.9671,
+      "POLYX": 0.0502,
+      "FIL": 0.0638,
+      "AR": 0.0441,
+      "THETA": 0.0449,
+      "UNI": 0.3324,
+      "AAVE": 0.306,
+      "INJ": 0.1431
+    }
+  },
+  "controls_second_half": {
+    "buy_hold_BTC_10usd": 5.6326,
+    "buy_hold_equal_weight_24_10usd": 4.3186
+  },
+  "notes": {
+    "first_close_ts": "2024-09-01 00:00:00+00:00",
+    "last_close_ts": "2026-11-25 23:45:00+00:00",
+    "bars_per_coin": 78336,
+    "second_half_start_idx": 29088,
+    "second_half_start_time": "2025-07-01 00:00:00+00:00"
+  }
+}

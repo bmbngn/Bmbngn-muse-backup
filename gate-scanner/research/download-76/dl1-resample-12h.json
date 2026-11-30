@@ -1,0 +1,184 @@
+{
+  "HYPE": {
+    "bars_12h": 126,
+    "first": "2026-09-24 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 27
+  },
+  "TRX": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "ZEC": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "SUI": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "ASTER": {
+    "bars_12h": 831,
+    "first": "2025-10-06 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 38
+  },
+  "WLFI": {
+    "bars_12h": 901,
+    "first": "2025-09-01 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 39
+  },
+  "ONDO": {
+    "bars_12h": 1187,
+    "first": "2025-04-11 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 44
+  },
+  "WLD": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "SHIB": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "PUMP": {
+    "bars_12h": 881,
+    "first": "2025-09-11 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 39
+  },
+  "JUP": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "MORPHO": {
+    "bars_12h": 837,
+    "first": "2025-10-03 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 38
+  },
+  "ENA": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "KITE": {
+    "bars_12h": 775,
+    "first": "2025-11-03 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 37
+  },
+  "SKY": {
+    "bars_12h": 870,
+    "first": "2025-09-17 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 39
+  },
+  "NIGHT": {
+    "bars_12h": 519,
+    "first": "2026-03-11 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 33
+  },
+  "PENGU": {
+    "bars_12h": 1417,
+    "first": "2024-12-17 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 48
+  },
+  "TRUMP": {
+    "bars_12h": 1352,
+    "first": "2025-01-19 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 47
+  },
+  "VET": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "FLOKI": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "W": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "BONK": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "ZK": {
+    "bars_12h": 1632,
+    "first": "2024-09-01 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": false,
+    "files": 51
+  },
+  "VIRTUAL": {
+    "bars_12h": 1187,
+    "first": "2025-04-11 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 44
+  },
+  "PNUT": {
+    "bars_12h": 1490,
+    "first": "2024-11-11 00:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 49
+  },
+  "HAEDAL": {
+    "bars_12h": 1107,
+    "first": "2025-05-21 12:00",
+    "last": "2026-11-25 12:00",
+    "partial_first_bucket": true,
+    "files": 43
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "gate_long_per_fold": [
+    {
+      "fold": 0.5,
+      "test_range": [
+        "2025-10-14",
+        "2026-01-02"
+      ],
+      "n_days": 81,
+      "n_rows": 486,
+      "auc": 0.5011
+    },
+    {
+      "fold": 0.6,
+      "test_range": [
+        "2026-01-04",
+        "2026-03-25"
+      ],
+      "n_days": 81,
+      "n_rows": 486,
+      "auc": 0.4574
+    },
+    {
+      "fold": 0.7,
+      "test_range": [
+        "2026-03-26",
+        "2026-06-14"
+      ],
+      "n_days": 81,
+      "n_rows": 486,
+      "auc": 0.498
+    },
+    {
+      "fold": 0.8,
+      "test_range": [
+        "2026-06-16",
+        "2026-09-04"
+      ],
+      "n_days": 81,
+      "n_rows": 486,
+      "auc": 0.4554
+    },
+    {
+      "fold": 0.9,
+      "test_range": [
+        "2026-09-06",
+        "2026-11-25"
+      ],
+      "n_days": 81,
+      "n_rows": 486,
+      "auc": 0.575
+    }
+  ],
+  "gate_same_window_per_fold": [
+    {
+      "fold": 0.5,
+      "test_range": [
+        "2026-10-07",
+        "2026-10-15"
+      ],
+      "n_days": 9,
+      "n_rows": 54,
+      "auc": 0.6937
+    },
+    {
+      "fold": 0.6,
+      "test_range": [
+        "2026-10-16",
+        "2026-10-24"
+      ],
+      "n_days": 9,
+      "n_rows": 54,
+      "auc": 0.4676
+    },
+    {
+      "fold": 0.7,
+      "test_range": [
+        "2026-10-26",
+        "2026-11-03"
+      ],
+      "n_days": 9,
+      "n_rows": 54,
+      "auc": 0.4848
+    },
+    {
+      "fold": 0.8,
+      "test_range": [
+        "2026-11-05",
+        "2026-11-13"
+      ],
+      "n_days": 9,
+      "n_rows": 54,
+      "auc": 0.6331
+    },
+    {
+      "fold": 0.9,
+      "test_range": [
+        "2026-11-15",
+        "2026-11-23"
+      ],
+      "n_days": 9,
+      "n_rows": 54,
+      "auc": 0.6897
+    }
+  ],
+  "lagged_model_coef": -0.13424457475324236,
+  "lagged_model_intercept": 0.189287770518759,
+  "lagged_fresh_2026_11_25": [
+    {
+      "coin": "BNB",
+      "oi_chg1_lag1": 0.020365102267350554,
+      "p_lagged": 0.5401048331753124,
+      "y_fresh": 1,
+      "position": "NONE"
+    },
+    {
+      "coin": "BTC",
+      "oi_chg1_lag1": 0.015129208844653963,
+      "p_lagged": 0.5426257196103814,
+      "y_fresh": 1,
+      "position": "NONE"
+    },
+    {
+      "coin": "ETH",
+      "oi_chg1_lag1": -0.04739512520261435,
+      "p_lagged": 0.5725249357897401,
+      "y_fresh": 0,
+      "position": "NONE"
+    },
+    {
+      "coin": "LINK",
+      "oi_chg1_lag1": 0.005956084014290042,
+      "p_lagged": 0.5470369009937563,
+      "y_fresh": 1,
+      "position": "NONE"
+    },
+    {
+      "coin": "PEPE",
+      "oi_chg1_lag1": 0.07603028472666562,
+      "p_lagged": 0.5132026475359587,
+      "y_fresh": 0,
+      "position": "NONE"
+    },
+    {
+      "coin": "SOL",
+      "oi_chg1_lag1": 0.028443731770390723,
+      "p_lagged": 0.5362112921407486,
+      "y_fresh": 1,
+      "position": "NONE"
+    }
+  ],
+  "lagged_pending_2026_11_26": [
+    {
+      "coin": "BNB",
+      "oi_chg1_lag1": 0.00449093335936146,
+      "p_lagged": 0.5477407986359955,
+      "position": "NONE"
+    },
+    {
+      "coin": "BTC",
+      "oi_chg1_lag1": 0.05315747550503547,
+      "p_lagged": 0.5242749342699831,
+      "position": "NONE"
+    },
+    {
+      "coin": "ETH",
+      "oi_chg1_lag1": -0.002077255966901448,
+      "p_lagged": 0.5508939470318631,
+      "position": "NONE"
+    },
+    {
+      "coin": "LINK",
+      "oi_chg1_lag1": 0.06455043003160266,
+      "p_lagged": 0.5187621258838456,
+      "position": "NONE"
+    },
+    {
+      "coin": "PEPE",
+      "oi_chg1_lag1": -0.03521270333948234,
+      "p_lagged": 0.5667337245399986,
+      "position": "NONE"
+    },
+    {
+      "coin": "SOL",
+      "oi_chg1_lag1": -0.05539739698690793,
+      "p_lagged": 0.5763183250675336,
+      "position": "NONE"
+    }
+  ]
+}

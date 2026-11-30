@@ -1,0 +1,14 @@
+{
+ "coin": "BNB",
+ "n_1h": 19584,
+ "n_15m": 78336,
+ "n_daily": 816,
+ "n_4h": 4896,
+ "n_train": 7176,
+ "frozen_acc": 0.49604834960483496,
+ "frozen_base": 0.5597396559739655,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 2.5721647034515627e-12,
+ "ml_edge_ok": false,
+ "prep_seconds": 4.2
+}

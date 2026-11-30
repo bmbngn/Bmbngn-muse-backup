@@ -1,0 +1,19 @@
+{
+ "coin": "AAVE",
+ "evals": 49152,
+ "events": 0,
+ "fail_anchor": 23515,
+ "fail_conf": 49152,
+ "fail_exp": 2584,
+ "fail_ratio": 31849,
+ "fail_bias": 7222,
+ "fail_reversal": 406,
+ "fail_late": 7152,
+ "long": 0,
+ "short": 0,
+ "events_fail_ev": 0,
+ "events_ob_used": 0,
+ "events_ob_gap": 0,
+ "seconds": 14.1,
+ "evals_15m": 49152
+}

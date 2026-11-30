@@ -1,0 +1,49 @@
+{
+ "strategy": "smoke-coinopen",
+ "lives": [
+  {
+   "life": 1,
+   "start": 1.0,
+   "final": 1.005723945321379,
+   "trades": 1,
+   "wins": 1,
+   "fees_usd": 0.003,
+   "funding_usd": 0.0,
+   "gross_usd": 0.008723945321379212,
+   "net_usd": 0.005723945321379209,
+   "max_dd_pct": 0.0,
+   "min_equity": 1.0,
+   "end_reason": "window_end",
+   "accounting_err": 1.1102230246251565e-16
+  }
+ ],
+ "counters": {
+  "events": 2,
+  "outside_window": 0,
+  "no_entry_candle": 0,
+  "entry_mismatch": 0,
+  "no_data": 0,
+  "traded": 1,
+  "skipped_coin_open": 1,
+  "skipped_cooldown": 0,
+  "skipped_cap4": 0,
+  "skipped_min_notional": 0,
+  "skipped_lives_out": 0,
+  "sl_capped_all": 0,
+  "sl_capped_traded": 0,
+  "liquidations": 0,
+  "funded_trades": 0,
+  "data_end_exits": 0
+ },
+ "total_final": 1.005723945321379,
+ "lives_used": 1,
+ "lives_burned": 0,
+ "total_deployed_usd": 1.0,
+ "return_on_deployed_pct": 0.5723945321379098,
+ "total_fees_usd": 0.003,
+ "total_funding_usd": 0.0,
+ "total_gross_usd": 0.008723945321379212,
+ "total_net_usd": 0.005723945321379209,
+ "liq_source": "phase4/liquidation.py (imported)",
+ "curve_points": 512
+}

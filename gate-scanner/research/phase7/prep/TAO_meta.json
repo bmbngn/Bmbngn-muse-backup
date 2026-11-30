@@ -1,0 +1,14 @@
+{
+ "coin": "TAO",
+ "n_1h": 19608,
+ "n_15m": 78432,
+ "n_daily": 817,
+ "n_4h": 4902,
+ "n_train": 7176,
+ "frozen_acc": 0.5192933519293352,
+ "frozen_base": 0.6094839609483961,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 4.68247662865906e-12,
+ "ml_edge_ok": true,
+ "prep_seconds": 4.0
+}

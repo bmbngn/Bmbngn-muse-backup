@@ -1,0 +1,19 @@
+{
+ "coin": "SOL",
+ "evals": 49152,
+ "events": 1199,
+ "fail_anchor": 21475,
+ "fail_conf": 43313,
+ "fail_exp": 13018,
+ "fail_ratio": 31717,
+ "fail_bias": 11005,
+ "fail_reversal": 357,
+ "fail_late": 5927,
+ "long": 683,
+ "short": 516,
+ "events_fail_ev": 0,
+ "events_ob_used": 176,
+ "events_ob_gap": 755,
+ "seconds": 14.7,
+ "evals_15m": 49152
+}

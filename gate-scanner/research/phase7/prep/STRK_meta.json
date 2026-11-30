@@ -1,0 +1,14 @@
+{
+ "coin": "STRK",
+ "n_1h": 19608,
+ "n_15m": 78432,
+ "n_daily": 817,
+ "n_4h": 4902,
+ "n_train": 7176,
+ "frozen_acc": 0.503486750348675,
+ "frozen_base": 0.5355648535564854,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 8.363087999896379e-12,
+ "ml_edge_ok": true,
+ "prep_seconds": 3.8
+}

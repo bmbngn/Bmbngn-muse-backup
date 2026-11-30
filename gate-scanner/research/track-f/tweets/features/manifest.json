@@ -1,0 +1,47 @@
+{
+ "sources": {
+  "elon": {
+   "file": "elon_all_tweets.csv",
+   "origin": "github.com/cmj/elontweets",
+   "handle": "@elonmusk",
+   "platform": "X",
+   "rows_raw": 111222,
+   "rows_kept": 62260,
+   "range": [
+    "2024-08-25 00:01:30+00:00",
+    "2026-11-26 21:24:34+00:00"
+   ]
+  },
+  "trump": {
+   "file": "trump_truth_social.parquet",
+   "origin": "huggingface.co/datasets/chrissoria/trump-truth-social",
+   "handle": "@realDonaldTrump",
+   "platform": "Truth Social (NOT X)",
+   "rows_raw": 38198,
+   "rows_kept": 16768,
+   "range": [
+    "2024-08-25 10:30:53.670000+00:00",
+    "2026-11-26 12:38:16.931000+00:00"
+   ]
+  }
+ },
+ "crypto_regex": "\\b(bitcoin|btc|dogecoin|doge|ethereum|eth|crypto|blockchain|binance|bnb|solana|sol|xrp|coinbase|defi|nft|memecoin|satoshi|hodl)\\b",
+ "window": [
+  "2024-08-25",
+  "2026-11-27"
+ ],
+ "accounts": {
+  "elon": {
+   "posts_in_test_window_2024-09-01_to_2026-11-27": 61836,
+   "crypto_posts_in_window": 1136,
+   "mean_compound_in_window": 0.09466724842786789,
+   "posts_per_day_mean": 75.68665850673194
+  },
+  "trump": {
+   "posts_in_test_window_2024-09-01_to_2026-11-27": 16535,
+   "crypto_posts_in_window": 48,
+   "mean_compound_in_window": 0.20301060378551483,
+   "posts_per_day_mean": 20.238678090575274
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "slice": "150:200",
+ "n_shape": 23,
+ "n_full": 1,
+ "occurrences": [
+  {
+   "coin": "LSK",
+   "date_utc": "2026-01-13 08:45",
+   "outcome_pct": -0.9615384615384625
+  }
+ ]
+}

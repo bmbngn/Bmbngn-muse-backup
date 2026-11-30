@@ -1,0 +1,17 @@
+{
+ "slice": "50:100",
+ "n_shape": 21,
+ "n_full": 2,
+ "occurrences": [
+  {
+   "coin": "SHIB",
+   "date_utc": "2025-03-16 16:30",
+   "outcome_pct": -0.2943340691685034
+  },
+  {
+   "coin": "TWT",
+   "date_utc": "2026-05-06 12:45",
+   "outcome_pct": -1.8481407258962312
+  }
+ ]
+}

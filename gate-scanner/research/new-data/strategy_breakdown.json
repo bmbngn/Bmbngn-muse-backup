@@ -1,0 +1,71 @@
+{
+  "V0_BASE": {
+    "variant": "V0_BASE",
+    "total_net_return_pct": -49.87,
+    "n_days": 390,
+    "top5_days_share_of_total": -0.856,
+    "bottom5_days_sum_pct": -38.01,
+    "best_day_pct": 11.72,
+    "worst_day_pct": -11.44,
+    "per_fold_net_pct": {
+      "0.5": -17.85,
+      "0.6": 12.74,
+      "0.7": -14.65,
+      "0.8": -21.58,
+      "0.9": -8.53
+    },
+    "dsr": {
+      "strategy_days": 390,
+      "net_sharpe_ann": -0.958,
+      "net_mean_day_pct": -0.1279,
+      "dsr_N50": 0.0,
+      "dsr_N200": 0.0
+    }
+  },
+  "V2_BASE+MKT": {
+    "variant": "V2_BASE+MKT",
+    "total_net_return_pct": 47.55,
+    "n_days": 390,
+    "top5_days_share_of_total": 0.929,
+    "bottom5_days_sum_pct": -44.53,
+    "best_day_pct": 11.72,
+    "worst_day_pct": -11.44,
+    "per_fold_net_pct": {
+      "0.5": 23.27,
+      "0.6": 28.32,
+      "0.7": 29.34,
+      "0.8": -16.69,
+      "0.9": -16.69
+    },
+    "dsr": {
+      "strategy_days": 390,
+      "net_sharpe_ann": 0.746,
+      "net_mean_day_pct": 0.1219,
+      "dsr_N50": 1.0,
+      "dsr_N200": 1.0
+    }
+  },
+  "V3_BASE+FUND+MKT": {
+    "variant": "V3_BASE+FUND+MKT",
+    "total_net_return_pct": 66.55,
+    "n_days": 390,
+    "top5_days_share_of_total": 0.72,
+    "bottom5_days_sum_pct": -42.3,
+    "best_day_pct": 11.72,
+    "worst_day_pct": -11.44,
+    "per_fold_net_pct": {
+      "0.5": 15.74,
+      "0.6": 50.01,
+      "0.7": 24.6,
+      "0.8": -15.44,
+      "0.9": -8.36
+    },
+    "dsr": {
+      "strategy_days": 390,
+      "net_sharpe_ann": 1.087,
+      "net_mean_day_pct": 0.1706,
+      "dsr_N50": 1.0,
+      "dsr_N200": 1.0
+    }
+  }
+}

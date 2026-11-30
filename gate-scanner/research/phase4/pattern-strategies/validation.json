@@ -1,0 +1,42 @@
+{
+ "s4_channel_fade": {
+  "strategy": "s4",
+  "signals": 206,
+  "phase2_signals": 206,
+  "count_match": true,
+  "replay_mismatches_vs_phase2": 4,
+  "liquidations_in_signals": 0,
+  "unexplained_mismatches": 0,
+  "capped_signals": 4
+ },
+ "s5_triple_sweep": {
+  "strategy": "s5",
+  "signals": 9801,
+  "phase2_signals": 9801,
+  "count_match": true,
+  "replay_mismatches_vs_phase2": 0,
+  "liquidations_in_signals": 0,
+  "unexplained_mismatches": 0,
+  "capped_signals": 0
+ },
+ "s6_mom24_fade": {
+  "strategy": "s6",
+  "signals": 1921,
+  "phase2_signals": 1921,
+  "count_match": true,
+  "replay_mismatches_vs_phase2": 0,
+  "liquidations_in_signals": 0,
+  "unexplained_mismatches": 0,
+  "capped_signals": 0
+ },
+ "s7_downside_rank": {
+  "strategy": "s7",
+  "signals": 1004,
+  "phase2_signals": 1004,
+  "count_match": true,
+  "replay_mismatches_vs_phase2": 476,
+  "liquidations_in_signals": 0,
+  "unexplained_mismatches": 0,
+  "capped_signals": 0
+ }
+}

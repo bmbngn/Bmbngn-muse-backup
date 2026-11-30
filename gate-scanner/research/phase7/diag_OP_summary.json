@@ -1,0 +1,19 @@
+{
+ "coin": "OP",
+ "evals": 49152,
+ "events": 0,
+ "fail_anchor": 29893,
+ "fail_conf": 49152,
+ "fail_exp": 113,
+ "fail_ratio": 31738,
+ "fail_bias": 6580,
+ "fail_reversal": 449,
+ "fail_late": 6130,
+ "long": 0,
+ "short": 0,
+ "events_fail_ev": 0,
+ "events_ob_used": 0,
+ "events_ob_gap": 0,
+ "seconds": 14.5,
+ "evals_15m": 49152
+}

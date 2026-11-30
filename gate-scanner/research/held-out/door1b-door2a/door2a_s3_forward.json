@@ -1,0 +1,195 @@
+{
+ "strategy": "S3 ASTER 12h next-4 LOGREG_PC forward test (DOOR 2a)",
+ "design_file": "workerB3_s3_design.md (frozen before backtest); A2 loader/resampler/feats_w1/fit_lr imported verbatim",
+ "method": "Full B3 walk-forward rerun on extended data (ASTER 1h through 2026-11-27 23:00 UTC), then forward slice = trades whose entry decision falls at a 12h close on/after 2026-11-26 00:00 UTC. Monthly expanding-window refits, no lookahead (train rows j+4 <= i), 2% sizing, 0.15% round-trip fee, max 1 concurrent, hold exactly 4 bars. NO rule changed, tuned, or re-derived.",
+ "data": {
+  "location": "~/workspace/gate-scanner/research/data/aster_klines1h/ (daily zips 2026-11-26 and 2026-11-27 added; 2026-11-28 daily zip 404 on Binance Vision \u2014 not published yet)",
+  "bars_12h_total": 835,
+  "first_12h_bar_open": "2025-10-06 12:00:00+00:00",
+  "last_12h_bar_open": "2026-11-27 12:00:00+00:00",
+  "last_12h_bar_close": "2026-11-28 00:00:00+00:00",
+  "valid_feature_rows": 811,
+  "n_model_fits_full_rerun": 11,
+  "fit_log": [
+   {
+    "fit_bar_open": "2026-01-28 00:00:00+00:00",
+    "month": "2026-01",
+    "n_train_rows": 200
+   },
+   {
+    "fit_bar_open": "2026-02-01 00:00:00+00:00",
+    "month": "2026-02",
+    "n_train_rows": 208
+   },
+   {
+    "fit_bar_open": "2026-03-01 00:00:00+00:00",
+    "month": "2026-03",
+    "n_train_rows": 264
+   },
+   {
+    "fit_bar_open": "2026-04-02 00:00:00+00:00",
+    "month": "2026-04",
+    "n_train_rows": 328
+   },
+   {
+    "fit_bar_open": "2026-05-02 00:00:00+00:00",
+    "month": "2026-05",
+    "n_train_rows": 388
+   },
+   {
+    "fit_bar_open": "2026-06-01 00:00:00+00:00",
+    "month": "2026-06",
+    "n_train_rows": 448
+   },
+   {
+    "fit_bar_open": "2026-07-01 00:00:00+00:00",
+    "month": "2026-07",
+    "n_train_rows": 508
+   },
+   {
+    "fit_bar_open": "2026-08-02 00:00:00+00:00",
+    "month": "2026-08",
+    "n_train_rows": 572
+   },
+   {
+    "fit_bar_open": "2026-09-01 00:00:00+00:00",
+    "month": "2026-09",
+    "n_train_rows": 632
+   },
+   {
+    "fit_bar_open": "2026-10-01 00:00:00+00:00",
+    "month": "2026-10",
+    "n_train_rows": 692
+   },
+   {
+    "fit_bar_open": "2026-11-02 00:00:00+00:00",
+    "month": "2026-11",
+    "n_train_rows": 756
+   }
+  ],
+  "full_rerun_final_equity": 10.0795,
+  "full_rerun_trades": 151,
+  "b3_reference_full_window": {
+   "final_capital": 10.0794,
+   "trades": 150,
+   "live_accuracy": 0.6467,
+   "auc": 0.6271
+  },
+  "kill_switch_fired": false,
+  "open_position_at_data_end": false,
+  "last_3_trades_full_rerun": [
+   {
+    "entry_open": "2026-11-20 00:00:00+00:00",
+    "entry_close": "2026-11-20 12:00:00+00:00",
+    "exit_open": "2026-11-22 00:00:00+00:00",
+    "exit_close": "2026-11-22 12:00:00+00:00",
+    "direction": "SHORT",
+    "prob_up": 0.4574,
+    "predicted_up": false,
+    "actual_up_next4": false,
+    "correct": true,
+    "entry_price": 0.5063,
+    "exit_price": 0.504,
+    "notional_usd": 0.2015,
+    "equity_before": 10.0765,
+    "gross_ret_pct": 0.4563,
+    "net_ret_pct": 0.3063,
+    "pnl_usd": 0.0006,
+    "equity_after": 10.0771
+   },
+   {
+    "entry_open": "2026-11-22 00:00:00+00:00",
+    "entry_close": "2026-11-22 12:00:00+00:00",
+    "exit_open": "2026-11-24 00:00:00+00:00",
+    "exit_close": "2026-11-24 12:00:00+00:00",
+    "direction": "SHORT",
+    "prob_up": 0.3608,
+    "predicted_up": false,
+    "actual_up_next4": false,
+    "correct": true,
+    "entry_price": 0.504,
+    "exit_price": 0.4977,
+    "notional_usd": 0.2015,
+    "equity_before": 10.0771,
+    "gross_ret_pct": 1.2658,
+    "net_ret_pct": 1.1158,
+    "pnl_usd": 0.0022,
+    "equity_after": 10.0794
+   },
+   {
+    "entry_open": "2026-11-24 00:00:00+00:00",
+    "entry_close": "2026-11-24 12:00:00+00:00",
+    "exit_open": "2026-11-26 00:00:00+00:00",
+    "exit_close": "2026-11-26 12:00:00+00:00",
+    "direction": "SHORT",
+    "prob_up": 0.4749,
+    "predicted_up": false,
+    "actual_up_next4": false,
+    "correct": true,
+    "entry_price": 0.4977,
+    "exit_price": 0.4966,
+    "notional_usd": 0.2016,
+    "equity_before": 10.0794,
+    "gross_ret_pct": 0.2215,
+    "net_ret_pct": 0.0715,
+    "pnl_usd": 0.0001,
+    "equity_after": 10.0795
+   }
+  ]
+ },
+ "forward_window": {
+  "entry_decisions_from_close": "2026-11-26 00:00 UTC",
+  "entry_bars_in_window": [
+   {
+    "bar_open": "2026-11-25 12:00:00+00:00",
+    "bar_close": "2026-11-26 00:00:00+00:00",
+    "valid_features": true,
+    "exit_bar_exists": true,
+    "close_price": 0.4939
+   },
+   {
+    "bar_open": "2026-11-26 00:00:00+00:00",
+    "bar_close": "2026-11-26 12:00:00+00:00",
+    "valid_features": true,
+    "exit_bar_exists": false,
+    "close_price": 0.4966
+   },
+   {
+    "bar_open": "2026-11-26 12:00:00+00:00",
+    "bar_close": "2026-11-27 00:00:00+00:00",
+    "valid_features": true,
+    "exit_bar_exists": false,
+    "close_price": 0.5002
+   },
+   {
+    "bar_open": "2026-11-27 00:00:00+00:00",
+    "bar_close": "2026-11-27 12:00:00+00:00",
+    "valid_features": true,
+    "exit_bar_exists": false,
+    "close_price": 0.5094
+   },
+   {
+    "bar_open": "2026-11-27 12:00:00+00:00",
+    "bar_close": "2026-11-28 00:00:00+00:00",
+    "valid_features": true,
+    "exit_bar_exists": false,
+    "close_price": 0.5048
+   }
+  ],
+  "equity_base_usd": 10.0794,
+  "equity_base_at_close": "2026-11-25 12:00:00+00:00",
+  "forward_trades": [],
+  "n_forward_trades": 0,
+  "forward_final_equity": 10.0794,
+  "forward_return_pct_on_base": 0.0,
+  "forward_final_equity_normalised_to_10usd": 10.0,
+  "forward_correct_count": 0,
+  "forward_accuracy_counts": "no forward trades \u2014 no accuracy to report",
+  "forward_majority_baseline_always_down_share": null,
+  "forward_excess_over_majority_pp": null,
+  "forward_auc": null,
+  "forward_auc_note": "AUC not computable: fewer than 2 forward trades / single class",
+  "forward_wins_count": 0,
+  "forward_mean_net_per_trade_pct": null
+ }
+}

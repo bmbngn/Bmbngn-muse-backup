@@ -1,0 +1,14 @@
+{
+ "coin": "POLYX",
+ "n_1h": 19608,
+ "n_15m": 78432,
+ "n_daily": 817,
+ "n_4h": 4902,
+ "n_train": 7176,
+ "frozen_acc": 0.5239423523942353,
+ "frozen_base": 0.5113900511390052,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 8.427036846114788e-12,
+ "ml_edge_ok": true,
+ "prep_seconds": 3.8
+}

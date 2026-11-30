@@ -1,0 +1,92 @@
+{
+ "cat1": [
+  "DEXE",
+  "NMR",
+  "EGLD",
+  "ARKM",
+  "QTUM",
+  "DYDX",
+  "GAS",
+  "FTT",
+  "CELO",
+  "TFUEL",
+  "ACH",
+  "ORDI",
+  "MINA",
+  "KSM",
+  "EDU",
+  "DGB"
+ ],
+ "cat2": [
+  "XNO",
+  "ADX",
+  "PHA",
+  "STEEM",
+  "QKC",
+  "PUNDIX",
+  "ONG",
+  "ARK",
+  "KNC",
+  "T",
+  "ONT",
+  "MTL",
+  "TRB",
+  "PEOPLE",
+  "ARPA",
+  "POWR",
+  "PORTO",
+  "MBL",
+  "LAZIO",
+  "ALPINE"
+ ],
+ "cat3": [
+  "HIVE",
+  "LUNA",
+  "BAND"
+ ],
+ "cat4": [
+  "MEME",
+  "JOE",
+  "ZIL",
+  "TKO",
+  "ILV",
+  "XAI",
+  "ALT",
+  "BLUR",
+  "WOO",
+  "ALICE"
+ ],
+ "cat5": [
+  "AI",
+  "OGN",
+  "QI",
+  "AUDIO",
+  "SPELL",
+  "CYBER",
+  "SKL",
+  "RLC",
+  "COTI",
+  "UMA"
+ ],
+ "cat6": [
+  "DYM",
+  "ASTR",
+  "API3",
+  "MOVR",
+  "CELR",
+  "RAD",
+  "MANTA",
+  "GLMR",
+  "ACE",
+  "SC"
+ ],
+ "reserve_fill": [
+  "BEL",
+  "FLUX",
+  "IOTX",
+  "LSK",
+  "1000SATS",
+  "CTSI",
+  "FLOW"
+ ]
+}

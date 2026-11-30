@@ -1,0 +1,86 @@
+{
+  "big_down|m15|hgb": {
+    "pooled_auc_replicated": 0.6633,
+    "per_coin_test_auc": {
+      "pepe": 0.581,
+      "sol": 0.6052,
+      "link": 0.6042,
+      "btc": 0.6493,
+      "eth": 0.5968,
+      "bnb": 0.6944
+    },
+    "mean_within_coin_auc": 0.6218,
+    "coin_base_rate_only_auc": 0.6286,
+    "train_base_rates": {
+      "pepe": 0.2889,
+      "sol": 0.2156,
+      "link": 0.2315,
+      "btc": 0.0764,
+      "eth": 0.1695,
+      "bnb": 0.0969
+    }
+  },
+  "big_down|m15+h4|logreg": {
+    "pooled_auc_replicated": 0.5502,
+    "per_coin_test_auc": {
+      "pepe": 0.5808,
+      "sol": 0.5234,
+      "link": 0.5083,
+      "btc": 0.6335,
+      "eth": 0.532,
+      "bnb": 0.6633
+    },
+    "mean_within_coin_auc": 0.5736,
+    "coin_base_rate_only_auc": 0.6286,
+    "train_base_rates": {
+      "pepe": 0.2889,
+      "sol": 0.2156,
+      "link": 0.2315,
+      "btc": 0.0764,
+      "eth": 0.1695,
+      "bnb": 0.0969
+    }
+  },
+  "big_up|m15+h1|hgb": {
+    "pooled_auc_replicated": 0.6444,
+    "per_coin_test_auc": {
+      "pepe": 0.5452,
+      "sol": 0.6204,
+      "link": 0.5572,
+      "btc": 0.6316,
+      "eth": 0.6447,
+      "bnb": 0.5363
+    },
+    "mean_within_coin_auc": 0.5892,
+    "coin_base_rate_only_auc": 0.6359,
+    "train_base_rates": {
+      "pepe": 0.2364,
+      "sol": 0.2071,
+      "link": 0.2227,
+      "btc": 0.0875,
+      "eth": 0.1671,
+      "bnb": 0.098
+    }
+  },
+  "dir24|h1+h4|hgb": {
+    "pooled_auc_replicated": 0.5483,
+    "per_coin_test_auc": {
+      "pepe": 0.5789,
+      "sol": 0.5321,
+      "link": 0.5463,
+      "btc": 0.5257,
+      "eth": 0.5863,
+      "bnb": 0.5145
+    },
+    "mean_within_coin_auc": 0.5473,
+    "coin_base_rate_only_auc": 0.5179,
+    "train_base_rates": {
+      "pepe": 0.4633,
+      "sol": 0.4892,
+      "link": 0.4827,
+      "btc": 0.5111,
+      "eth": 0.507,
+      "bnb": 0.5203
+    }
+  }
+}

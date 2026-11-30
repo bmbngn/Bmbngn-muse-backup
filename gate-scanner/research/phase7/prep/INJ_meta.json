@@ -1,0 +1,14 @@
+{
+ "coin": "INJ",
+ "n_1h": 19608,
+ "n_15m": 78432,
+ "n_daily": 817,
+ "n_4h": 4902,
+ "n_train": 7176,
+ "frozen_acc": 0.5258019525801952,
+ "frozen_base": 0.5671780567178056,
+ "model": "frozen-ens-xgb+lgb+logreg",
+ "feat_maxdiff": 3.637978807091713e-12,
+ "ml_edge_ok": true,
+ "prep_seconds": 4.0
+}

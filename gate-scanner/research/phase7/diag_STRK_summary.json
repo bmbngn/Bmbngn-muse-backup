@@ -1,0 +1,19 @@
+{
+ "coin": "STRK",
+ "evals": 49152,
+ "events": 1788,
+ "fail_anchor": 27652,
+ "fail_conf": 43945,
+ "fail_exp": 58,
+ "fail_ratio": 31696,
+ "fail_bias": 5414,
+ "fail_reversal": 443,
+ "fail_late": 7507,
+ "long": 1383,
+ "short": 405,
+ "events_fail_ev": 0,
+ "events_ob_used": 316,
+ "events_ob_gap": 1045,
+ "seconds": 15.1,
+ "evals_15m": 49152
+}

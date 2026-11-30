@@ -1,0 +1,19 @@
+{
+ "coin": "FET",
+ "evals": 49152,
+ "events": 350,
+ "fail_anchor": 38607,
+ "fail_conf": 46297,
+ "fail_exp": 301,
+ "fail_ratio": 30654,
+ "fail_bias": 2751,
+ "fail_reversal": 679,
+ "fail_late": 5933,
+ "long": 190,
+ "short": 160,
+ "events_fail_ev": 0,
+ "events_ob_used": 9,
+ "events_ob_gap": 208,
+ "seconds": 14.3,
+ "evals_15m": 49152
+}
