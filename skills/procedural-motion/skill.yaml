@@ -1,0 +1,5 @@
+name: "procedural-motion"
+title: "Procedural Motion"
+description: "Animate still images with code-drawn motion (steam, pours, stir cues, zoom) using only PIL + numpy + ffmpeg — no cloud, no tokens, no account. Built for cooking videos after video generation was blocked."
+category: "Work and knowledge"
+include_in_prompt: true

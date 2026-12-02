@@ -3,10 +3,10 @@
 Snapshot of the bundle pushed to `bmbngn/Bmbngn-muse-backup` (branch `main`).
 Assembled from `~/workspace/` on 2026-11-30. Text only, no secrets.
 
-## Contents (1,126 files, 14.21 MiB)
+## Contents (1,129 files, 14.22 MiB)
 
 - `README.md` (1 file) — what each folder is and the headline verdict.
-- `skills/` (11 files, 0.08 MiB) — `trading-research-brain` (new, authored for this backup), `model_validation_harness`, `gate-futures-scanner`, `binance-futures-scanner`, `paper_runner_trading`. Install by copying each folder into the new agent's custom skills directory and reading its `SKILL.md`.
+- `skills/` (14 files, 0.09 MiB) — `trading-research-brain` (new, authored for this backup), `model_validation_harness`, `gate-futures-scanner`, `binance-futures-scanner`, `paper_runner_trading`, `procedural-motion` (added 2026-12-02: animate stills with PIL + numpy + ffmpeg, no cloud — built for cooking videos after video generation was blocked). Install by copying each folder into the new agent's custom skills directory and reading its `SKILL.md`.
 - `gate-scanner/` (875 files, 8.73 MiB) — scanner code, tests, and the `research/` archive (final report, Flores harness, held-out tests, bake-offs, pattern census, literature thread). Venvs excluded.
 - `binance-scanner/` (4 files, 0.05 MiB) — scanner code and tests. Venv excluded.
 - `paper-scanner/` (27 files, 0.30 MiB) — paper trading engine, trade logs, Robinhood detective notes.
