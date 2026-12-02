@@ -3,9 +3,10 @@
 Snapshot of the bundle pushed to `bmbngn/Bmbngn-muse-backup` (branch `main`).
 Assembled from `~/workspace/` on 2026-11-30. Text only, no secrets.
 
-## Contents (1,129 files, 14.22 MiB)
+## Contents (1,134 files, 15.08 MiB)
 
 - `README.md` (1 file) — what each folder is and the headline verdict.
+- `thahawiyah/` (5 files, 0.85 MiB) — added 2026-12-02: Book 2 manuscript on Murjiah/Khawarij/Iman (`buku-murjiah-khawarij-iman.md`, 217 pp, 105,385 words), the Fauzan–Albani video-verification correction log, the expansion-revision log, the verification report, and a folder README. The rendered PDF (4.2 MB, binary) is excluded by the text-only rule; the manuscript carries the full text.
 - `skills/` (14 files, 0.09 MiB) — `trading-research-brain` (new, authored for this backup), `model_validation_harness`, `gate-futures-scanner`, `binance-futures-scanner`, `paper_runner_trading`, `procedural-motion` (added 2026-12-02: animate stills with PIL + numpy + ffmpeg, no cloud — built for cooking videos after video generation was blocked). Install by copying each folder into the new agent's custom skills directory and reading its `SKILL.md`.
 - `gate-scanner/` (875 files, 8.73 MiB) — scanner code, tests, and the `research/` archive (final report, Flores harness, held-out tests, bake-offs, pattern census, literature thread). Venvs excluded.
 - `binance-scanner/` (4 files, 0.05 MiB) — scanner code and tests. Venv excluded.
@@ -40,6 +41,7 @@ Assembled from `~/workspace/` on 2026-11-30. Text only, no secrets.
 
 - `paper-state.json` (2.4 MB) — live paper-trading state snapshot. Left out to stay under the 16 MiB push cap. The trade logs (`paper-trades.jsonl`, `radar-trades.jsonl`) are included and the state rebuilds from them.
 - v2 book PDF (34 MB, binary) and v2 book HTML source (38 MB) — too large and binary. The v2 words are backed up as `book-manuscript-v2.md`.
+- Book 2 (Thahawiyah) PDF (4.2 MB, binary) — same rule. The words are backed up as `thahawiyah/buku-murjiah-khawarij-iman.md`.
 - Raw candle/feature data (gigabytes) — re-fetchable from the code and method notes.
 - All `venv/` directories (multiple GB) — rebuild per README.
 

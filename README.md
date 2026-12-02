@@ -22,6 +22,7 @@ The two open doors both closed on held-out tests (2026-11-28). The later-legs cr
 - `paper-scanner/` — paper trading engine, trade logs, and the Robinhood detective notes.
 - `trend-radar/` — trend radar script, state, and trade logs.
 - `book/` — the sellable book words: v2 manuscript (`book-manuscript-v2.md`), v1 manuscript, and the full v1 book as HTML (`what-25-million-candles-taught-us-v1.html`). Plus the v2 conditions, results summaries, and feature notes.
+- `thahawiyah/` — Book 2 (Indonesian): Murjiah, Khawarij, iman, udzur bil jahil, and the Albani–Fauzan dispute — full manuscript (217 pp, 105,385 words) plus the video-verification report and the correction/expansion logs. Added 2026-12-02.
 - `BACKUP-MANIFEST.md` — exact file list summary, what was excluded and why.
 
 ## How to install the skills in a new agent
@@ -34,7 +35,7 @@ Create a venv and install `xgboost==2.1.3`, `lightgbm==4.7.0`, `scikit-learn`, a
 
 ## What is NOT in this backup (and why)
 
-Raw candle and feature data are too large for this route (gigabytes of `.npz` feature files and candle zips). The code and method notes here are enough to re-fetch and re-run. The v2 book PDF (34 MB, binary) and the v2 HTML source (38 MB) are also too large for this route. The live paper-trading state snapshot (`paper-state.json`, 2.4 MB) was left out to stay under the 16 MiB push cap; the trade logs are included. Large research result dumps (multi-MB JSON worker outputs) were left out; the reports that interpret them are included. See `BACKUP-MANIFEST.md` for the full exclusion list.
+Raw candle and feature data are too large for this route (gigabytes of `.npz` feature files and candle zips). The code and method notes here are enough to re-fetch and re-run. The v2 book PDF (34 MB, binary) and the v2 HTML source (38 MB) are also too large for this route. The Book 2 (Thahawiyah) PDF (4.2 MB, binary) is excluded by the same text-only rule; its manuscript is backed up under `thahawiyah/`. The live paper-trading state snapshot (`paper-state.json`, 2.4 MB) was left out to stay under the 16 MiB push cap; the trade logs are included. Large research result dumps (multi-MB JSON worker outputs) were left out; the reports that interpret them are included. See `BACKUP-MANIFEST.md` for the full exclusion list.
 
 ## Cash and safety rules (standing)
 
